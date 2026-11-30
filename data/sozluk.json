@@ -940,6 +940,27 @@
         "faiz",
         "vadeprimi"
       ]
+    },
+    "ortulu-sikilasma": {
+      "name": "Örtülü sıkılaşma",
+      "cat": "Merkez bankaları",
+      "learned": "2026-11-30",
+      "def": "Merkez bankasının politika faizini değiştirmeden, bankaların ucuz fonlama kanalını kapatıp onları daha pahalı kanala yönlendirerek sistemdeki fiili faizi yükseltmesi. Türkiye'de genelde haftalık repo ihalelerine ara verilip fonlamanın gecelik borç verme faizine kaydırılmasıyla yapılır.",
+      "analogy": "Market etiketteki fiyatı değiştirmiyor, ama ucuz kasayı kapatıp herkesi pahalı kasaya gönderiyor; sonuçta herkes daha çok ödüyor.",
+      "chain": [
+        "Ucuz fonlama kanalı kapanır",
+        "Bankalar pahalı kanaldan borçlanır",
+        "Fiili fonlama maliyeti yükselir",
+        "TL pahalanır, kur baskısı azalır",
+        "Banka marjı daralır"
+      ],
+      "quote": "TCMB 26 Kasım'da haftalık repo ihalelerine ara verdi; fonlama %36 yerine %39'luk gecelik faize kaydı, banka endeksi ertesi sabah gün içinde ≈%5,6 düştü.",
+      "rule": "Duruşu politika faizinden değil fonlama maliyetinden oku; ucuz kanal kapandıysa faiz aynı kalsa da para politikası sıkılaşmıştır.",
+      "related": [
+        "faiz",
+        "risk-primi",
+        "reel"
+      ]
     }
   }
 }
