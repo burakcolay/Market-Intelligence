@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "about": {
     "NVDA": "Yapay zekâ veri merkezlerinin çipini yapıyor. Gelirin büyük kısmı bulut şirketlerine ve büyük teknoloji firmalarına sattığı grafik işlemcileri ve bunları birbirine bağlayan ağ ürünlerinden geliyor; oyun kartları artık küçük bir parça.",
     "AAPL": "iPhone başta olmak üzere Mac, iPad, saat ve kulaklık satıyor. Gelirin yarıdan fazlası iPhone'dan, en hızlı büyüyen ve en kârlı kısım ise App Store, iCloud ve ödeme gibi hizmetlerden geliyor.",
@@ -253,6 +253,11 @@
     ],
     "GOOGL": [
       {
+        "date": "2026-11-30",
+        "title": "Alphabet +%7,35 ile Wall Street'in yükselişini taşıdı; Musk, Google'ın SpaceX'ten daha fazla hesaplama kapasitesi istediğini yazdı",
+        "why": "Hisse 25 Kasım'da 52 haftanın dibindeydi; yapay zekâ talebinin sürdüğü okuması ve büyük teknolojiye dönen para sert geri alımı getirdi, ama açıklama şirketlerce teyit edilmedi."
+      },
+      {
         "date": "2026-10-29",
         "title": "Alphabet %12,6 düşerek tarihinin en sert günlük kaybını yaşadı; yaklaşık 500 milyar $ piyasa değeri silindi",
         "why": "Serbest nakit akışı eksiye döndü, arama geliri büyümesi yavaşladı; Goldman Sachs ve JPMorgan hedef fiyatlarını indirdi."
@@ -276,11 +281,6 @@
         "date": "2026-10-14",
         "title": "Google Gemini 4'ün yeni 'Argon' sürümünü kullanıma açtı",
         "why": "Yapay zekâ model yarışında ürün hızı bulut ve arama gelirinin korunması için kritik; finansal etki henüz belirsiz."
-      },
-      {
-        "date": "2026-10-12",
-        "title": "Alphabet, Gemini 4'ün yeni bir sürümünü ('Carbon') şirket içinde test ediyor (Business Insider)",
-        "why": "Yapay zekâ model yarışında ürün çıkış hızı bulut ve arama gelirinin korunması için kritik."
       }
     ],
     "TSLA": [
@@ -411,6 +411,11 @@
       }
     ],
     "SPCX": [
+      {
+        "date": "2026-11-30",
+        "title": "Musk: Google, SpaceX'ten daha fazla hesaplama kapasitesi kiralamak istiyor",
+        "why": "Google zaten Ekim 2026'dan itibaren aylık 920 milyon $ ödüyor; ek talep teyit edilirse SpaceX'in hesaplama işinin gelir görünürlüğü artar. Ayrıntı verilmedi (Reuters aktarımı)."
+      },
       {
         "date": "2026-10-22",
         "title": "SpaceX yaklaşık yüzde 9 düştü",

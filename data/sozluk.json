@@ -961,6 +961,27 @@
         "risk-primi",
         "reel"
       ]
+    },
+    "sistematik-fonlar": {
+      "name": "Sistematik fonlar",
+      "cat": "Piyasa psikolojisi",
+      "learned": "2026-12-01",
+      "def": "Alım satım kararını yatırımcının yorumuyla değil, önceden yazılmış kurallarla veren fonlar: oynaklık hedefleyen fonlar, trend takip eden vadeli işlem fonları (CTA) ve risk paritesi fonları. Haberi değil, fiyatı ve oynaklığı izlerler; oynaklık artınca hisse payını azaltır, düşünce artırırlar.",
+      "analogy": "Termostat gibi: hava soğuyunca kimse söylemeden kombiyi yakar, ısınınca kapatır; neden soğuduğuyla ilgilenmez.",
+      "chain": [
+        "Oynaklık yükselir",
+        "Kural satış emri verir",
+        "Satış fiyatı düşürür",
+        "Oynaklık durulunca kural geri alır",
+        "Toparlanma akışla başlar"
+      ],
+      "quote": "Goldman'a göre Kasım'daki yapay zekâ satışında yaklaşık 285 milyar dolarlık sistematik satış geldi; 30 Kasım'da VIX 22'ye inerken Nasdaq 100 yükseldi, küçük şirketler yerinde saydı.",
+      "rule": "Sert düşüşten sonraki ilk toparlanmayı önce akışla açıkla; kalıcı olduğunu ancak genişleyen katılım gösterir.",
+      "related": [
+        "vix",
+        "piyasa-genisligi",
+        "kaldirac-cozulmesi"
+      ]
     }
   }
 }
