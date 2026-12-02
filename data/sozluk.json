@@ -982,6 +982,27 @@
         "piyasa-genisligi",
         "kaldirac-cozulmesi"
       ]
+    },
+    "hisse-risk-primi": {
+      "name": "Hisse risk primi",
+      "cat": "Piyasa psikolojisi",
+      "learned": "2026-12-02",
+      "def": "Hisselerin beklenen getirisi ile risksiz devlet tahvili faizi arasındaki fark. En basit hesabı: hisse kâr getirisi (fiyat/kazanç oranının tersi) eksi 10 yıllık tahvil faizi. Yatırımcının risk almak için istediği ek ödülü gösterir.",
+      "analogy": "Riskli bir işe ancak güvenli işe göre belirgin daha yüksek maaşla girersin; maaş farkı kapandıkça riskli işte kalmanın gerekçesi zayıflar.",
+      "chain": [
+        "Tahvil faizi yükselir",
+        "Hisse fiyatı da yükselir",
+        "Kâr getirisi ile faiz farkı daralır",
+        "Hisseler kötü habere hassaslaşır"
+      ],
+      "quote": "1 Aralık'ta ABD 10 yıllık faizi 13 bp yükselip %5,05'e çıkarken Nasdaq 100 %1,69 yükseldi; haber aktarımlarına göre prim 2002'den beri en düşük seviyeler civarında.",
+      "rule": "Faiz ve hisseler birlikte yükseliyorsa prim inceliyor demektir; ince primde rallinin yükünü faizin yönü ve kâr beklentisi birlikte taşır.",
+      "related": [
+        "risk-primi",
+        "carpan-daralmasi",
+        "vadeprimi",
+        "faiz"
+      ]
     }
   }
 }
