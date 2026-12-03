@@ -1003,6 +1003,26 @@
         "vadeprimi",
         "faiz"
       ]
+    },
+    "manset-riski": {
+      "name": "Manşet riski",
+      "cat": "Piyasa psikolojisi",
+      "learned": "2026-12-03",
+      "def": "Şirketin kârını hemen değiştirmeyen ama değiştirebilecek haberlerin (soruşturma, yasak, dava, siyasi açıklama) yarattığı risk. Ölçülemediği için piyasa bunu hisse fiyatına bir belirsizlik iskontosu olarak yansıtır.",
+      "analogy": "Ev sağlam, kirası düzenli; ama tapuda bir dava açıldı. Dava bitene kadar kimse evi tam fiyatına almaz.",
+      "chain": [
+        "Hukuki ya da siyasi haber çıkar",
+        "Kâra etkisi ölçülemez",
+        "Piyasa belirsizlik iskontosu ister",
+        "Hisse kâr değişmeden düşer"
+      ],
+      "quote": "2 Aralık'ta milletvekili eleştirileri ve soruşturma haberleriyle Nvidia %3,2, çip ETF'si SOXX %2,6 düştü; aynı gün sağlık sektörü %1,7 yükseldi.",
+      "rule": "Kâr beklentisi değişmeden haberle düşen hisseyi manşet riski olarak oku; belirsizliği bitirecek olayın tarihini bul, o güne kadar hisse kötü habere daha hassastır.",
+      "related": [
+        "kilit-yonetici-riski",
+        "sektor-rotasyonu",
+        "risk-primi"
+      ]
     }
   }
 }
