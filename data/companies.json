@@ -416,8 +416,31 @@
       },
       "next": {
         "period": "Mali 2026 4. çeyrek",
-        "date": "2026-12-10",
-        "time": "after"
+        "date": "2026-12-09",
+        "time": "after",
+        "eps_est": 3.79,
+        "rev_est": 35.03,
+        "known": [
+          "Şirketin kendi gelir rehberliği ≈34,8 milyar $",
+          "Önceki çeyrekte yarı iletken geliri bir yılda iki katından fazla büyüdü",
+          "OpenAI'ın gelir hedefinin altında kaldığı haberi (WSJ aktarımı) yapay zekâ müşterilerinin harcama gücünü sorguluyor",
+          "Perşembe çip endeksi sert yükseldi, Broadcom sınırlı arttı"
+        ],
+        "watch": [
+          "Yapay zekâ çip gelirinin büyüme hızı ve gelecek çeyrek rehberliği",
+          "Büyük müşterilerin (özel çip siparişleri) sipariş görünürlüğü; OpenAI bağlantılı siparişlere dair yorum",
+          "Altyapı yazılımı (VMware) gelirinin istikrarı ve brüt marj"
+        ],
+        "sources": [
+          {
+            "name": "Broadcom yatırımcı ilişkileri (4. çeyrek açıklama tarihi)",
+            "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+          },
+          {
+            "name": "Benzinga kazanç tahminleri (haber aktarımı)",
+            "url": "https://www.benzinga.com/quote/AVGO/earnings-forecasts"
+          }
+        ]
       },
       "analysts": {
         "buy": 54,

@@ -1,0 +1,126 @@
+{
+  "id": "2026-W49",
+  "range": "Hafta 49 · 30 Kasım – 4 Aralık 2026",
+  "headline": "Yapay zekâ haftası iki yüzlü kapandı: çipler ve Nasdaq 100 güçlü yükseldi, faiz yeniden %5'e yerleşti; hafta sonunda kuantum uyarısı Bitcoin'i çökertti, OpenAI'ın gelir açığı yapay zekâ harcamasının geri dönüşünü sorgulattı",
+  "lede": "Hafta, önceki haftanın dipten dönüşünün teyidiyle başladı: Nasdaq 100 Alphabet ve çiplerle yükselmeye devam etti, faiz güçlü talep ve Hürmüz'deki mayınlarla yeniden yüzde beşin üstüne çıktı ve orada kaldı. Ortada Nvidia hukuki baskıyla sarsıldı, para önce savunmacılara kaçtı, Huang'ın Senato ifadesi yeni kısıt getirmeyince çiplere geri döndü. Perşembe aynı manşet iki dünyayı ayırdı: kuantum sonrası şifreleme çağrısı siber güvenliği uçurdu, Bitcoin'i iki yılın dibine itti. Gece OpenAI'ın gelir hedefinin altında kaldığı haberi vadelileri düşürdü. Türkiye'de enflasyon beklentiye uydu ama yıllık oran yeniden yüzde otuzun üstüne çıktı ve BIST haftanın kazancının çoğunu son gün geri verdi. Haftanın kapanışını bugünkü ABD istihdam verisi belirleyecek.",
+  "source": "Haftalık değişimler Borsa MCP (yfinance): ABD 25 Kasım – 3 Aralık kapanışı (W48'e girmeyen 27 Kasım yarım günü dahil; cuma seansı dahil değil); STOXX 600 ve BIST 100 26 Kasım – 3 Aralık kapanışı (STOXX başlangıcı önceki dosyadan türetildi, yaklaşık); Nikkei 26 Kasım kapanışından 4 Aralık sabahına (≈07:00 TSİ); Brent, altın ve Bitcoin 27 Kasım sabahından 4 Aralık sabahına. SOX ve Strategy 27 Kasım kapanışından. Bigdata.com kredi tükendiği için bu hafta kullanılamadı; haberler web aramasından.",
+  "kpis": [
+    {
+      "name": "S&P 500",
+      "chg": 3.11
+    },
+    {
+      "name": "Nasdaq 100",
+      "chg": 6.0
+    },
+    {
+      "name": "Nikkei 225",
+      "chg": 5.1
+    },
+    {
+      "name": "STOXX 600",
+      "chg": 3.09
+    },
+    {
+      "name": "BIST 100",
+      "chg": 1.35
+    },
+    {
+      "name": "Brent",
+      "chg": -0.25
+    },
+    {
+      "name": "Altın",
+      "chg": 1.49
+    },
+    {
+      "name": "Bitcoin",
+      "chg": -15.35
+    }
+  ],
+  "days": [
+    {
+      "day": "Pzt",
+      "date": "30 Kas",
+      "title": "Rallinin yükünü Alphabet çekti, dolar 19 ayın zirvesinde",
+      "text": "Nasdaq 100 yükselişini sürdürdü ama taban daraldı: yükü neredeyse tek başına Alphabet taşıdı, savunmacılar satıldı. Fed'in Aralık artırımından şüphe kalmayınca dolar güçlendi, altın geriledi. Türkiye'de TCMB'nin haftalık repo ihalesine ara vermesinin etkisi bankalarda sürdü."
+    },
+    {
+      "day": "Sal",
+      "date": "1 Ara",
+      "title": "Faiz yeniden %5'in üstünde, Nasdaq 100 çiplerle yükseldi",
+      "text": "İmalat ISM'inde fiyat baskısı geriledi, ama güçlü yeni siparişler, açık iş ilanları ve Hürmüz'de tankerlerin mayına çarpmasıyla on yıllık faiz yüzde beşi aştı. Nasdaq 100 buna aldırmadı. Türkiye'de üçüncü çeyrek büyümesi beklentiyi aştı, BIST yükseldi. Gece Huang eleştirileri ve Warren Buffett'ın ölüm haberi geldi."
+    },
+    {
+      "day": "Çar",
+      "date": "2 Ara",
+      "title": "Nvidia'ya hukuki baskı, para savunmacılara ve bankalara",
+      "text": "Milletvekili eleştirileri ve soruşturma haberleri Nvidia'yı ve çipleri düşürdü; sağlık, kamu hizmetleri ve bankalar yükseldi, Dow yedinci gün artıda kapattı. Petrol üçüncü gün yükseldi, altın dolar ve faize rağmen çıktı. BIST'te enflasyon öncesi bankalara alım geldi."
+    },
+    {
+      "day": "Per",
+      "date": "3 Ara",
+      "title": "Kuantum uyarısı: siber güvenlik uçtu, Bitcoin iki yılın dibine indi",
+      "text": "Büyük teknoloji şirketlerinin kuantum sonrası şifreleme çağrısı Palo Alto ve CrowdStrike'ı çift haneli yükseltti, Bitcoin ve kripto hisselerini çökertti. Huang Senato'da yeni kısıt sinyali vermedi; Nvidia geride kaldı, diğer çipler sert yükseldi. Türkiye'de enflasyon beklentiye uydu ama yıllık oran %30'u aştı, BIST günün dibinde kapandı."
+    },
+    {
+      "day": "Cum",
+      "date": "4 Ara",
+      "title": "OpenAI'ın gelir açığı ve istihdam verisi",
+      "text": "Gece OpenAI'ın gelirinin iç hedefinin belirgin altında kaldığı ve halka arzın ertelendiği haberiyle Nasdaq 100 vadelisi düştü; Asya yükselişle açıp döndü. Bugün 16:30'daki istihdam ve ücret verisi, haftanın yapay zekâ kaynaklı satışla mı yoksa faiz rahatlamasıyla mı kapanacağını belirleyecek."
+    }
+  ],
+  "winners": [
+    {
+      "name": "Çip endeksi SOX (27 Kas kapanışından)",
+      "v": "+%8,88"
+    },
+    {
+      "name": "Nasdaq 100",
+      "v": "+%6,00"
+    },
+    {
+      "name": "Nikkei 225",
+      "v": "+%5,10"
+    }
+  ],
+  "losers": [
+    {
+      "name": "Bitcoin",
+      "v": "−%15,35"
+    },
+    {
+      "name": "Strategy (MSTR, 27 Kas kapanışından)",
+      "v": "−%13,06"
+    }
+  ],
+  "learned": [
+    "ortulu-sikilasma",
+    "sistematik-fonlar",
+    "hisse-risk-primi",
+    "manset-riski",
+    "kuyruk-riski"
+  ],
+  "next": [
+    {
+      "when": "9 Ara 22:00",
+      "title": "FOMC faiz kararı ve Powell",
+      "why": "25 bp artırım fiyatlı; asıl soru 'son artırım' sinyali. Uzun faiz ve NQ için haftanın belirleyicisi."
+    },
+    {
+      "when": "9 Ara (kapanış sonrası)",
+      "title": "Broadcom bilançosu",
+      "why": "OpenAI haberinden sonra yapay zekâ talebinin ilk gerçek testi; çip zincirinin yönü."
+    },
+    {
+      "when": "10 Ara 14:00",
+      "title": "TCMB faiz kararı",
+      "why": "Kasım enflasyonu sonrası örtülü sıkılığın süresi; bankalar için kilit."
+    },
+    {
+      "when": "10 Ara 16:30",
+      "title": "ABD TÜFE (Kasım)",
+      "why": "Fed kararının ertesi günü enflasyon; 2027 faiz beklentisini oynatır."
+    }
+  ]
+}

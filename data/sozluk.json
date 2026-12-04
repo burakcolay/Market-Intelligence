@@ -1023,6 +1023,26 @@
         "sektor-rotasyonu",
         "risk-primi"
       ]
+    },
+    "kuyruk-riski": {
+      "name": "Kuyruk riski",
+      "cat": "Piyasa psikolojisi",
+      "learned": "2026-12-04",
+      "def": "Olasılığı çok düşük görülen ama gerçekleşirse bir varlığın değerini çok büyük ölçüde (sıfıra yakın) düşürebilecek risk. Adını, olası sonuçların dağılımındaki uç bölgelerden (kuyruklardan) alır. Piyasa bu riski olasılığı değiştiğinde, gerçekleşmeden önce fiyatlar.",
+      "analogy": "Deprem olmadı, ama evin tam altından geçen fay hattının haritası yayımlandı. Ev aynı ev; ama alıcı artık daha az ödemek ister.",
+      "chain": [
+        "Uzak bir tehdit manşete taşınır",
+        "Sıfıra yakın olasılık küçük ama gerçek olur",
+        "Beklenen değer düşer",
+        "Varlık olay gerçekleşmeden satılır"
+      ],
+      "quote": "3 Aralık'ta büyük teknoloji şirketlerinin kuantum sonrası şifreleme çağrısıyla Bitcoin bir günde ≈%12,5 düşüp iki yılın dibine indi; aynı gün Palo Alto %14, CrowdStrike %13,5 yükseldi.",
+      "rule": "Uzak bir tehdit haberiyle sert düşen varlıkta olasılığın gerçekten mi değiştiğini, yoksa sadece konuşulur mu olduğunu sor; riski somutlaştıracak tarih ya da teknik adım yoksa ilk tepki çoğu zaman abartılıdır.",
+      "related": [
+        "manset-riski",
+        "risk-primi",
+        "kapitulasyon"
+      ]
     }
   }
 }
