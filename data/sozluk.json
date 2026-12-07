@@ -1043,6 +1043,27 @@
         "risk-primi",
         "kapitulasyon"
       ]
+    },
+    "kotu-haber-iyi-haber": {
+      "name": "Kötü haber iyi haberdir",
+      "cat": "Piyasa psikolojisi",
+      "learned": "2026-12-07",
+      "def": "Zayıf bir ekonomik verinin, merkez bankasının faizi daha az artıracağı ya da daha erken indireceği beklentisiyle tahvil faizlerini düşürüp hisseleri yükseltmesi durumu. Etki doğrudan değil, faiz kanalı üzerinden gelir; merkez bankasının adımı zaten kesin fiyatlıysa, hisseleri faiz dışı bir haber sürüklüyorsa ya da zayıflık kâr kaygısına dönüşecek kadar derinse çalışmaz.",
+      "analogy": "Ateşin düştü diye doktor ilacı azaltacak; ama hastalık başka bir yerden ilerliyorsa bu sevinilecek bir haber değil.",
+      "chain": [
+        "Veri zayıf gelir",
+        "Faiz beklentisi düşer",
+        "Tahvil faizi geriler",
+        "Değerleme baskısı azalır",
+        "Hisseler yükselir — sorun faizse"
+      ],
+      "quote": "4 Aralık'ta ABD'de istihdam beklenmedik biçimde 6 bin azaldı ve 10 yıllık faiz geriledi; buna rağmen Nasdaq 100 ≈%2,6 düştü, çünkü Fed artırımı zaten fiyatlıydı ve satışı Nvidia'nın rapor gecikmesi ile OpenAI haberi sürüklüyordu.",
+      "rule": "Zayıf veriden sonra faizle hisselerin aynı yöne gidip gitmediğine bak: faiz düşüp hisseler yükseliyorsa kötü haber iyi haberdir; faiz düşüp hisseler de düşüyorsa piyasa ya büyümeden korkuyor ya da başka bir hikâyeyle meşgul.",
+      "related": [
+        "nfp",
+        "faiz",
+        "fiyatlanmis-beklenti"
+      ]
     }
   }
 }
