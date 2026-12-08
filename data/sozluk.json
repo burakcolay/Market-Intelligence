@@ -1064,6 +1064,27 @@
         "faiz",
         "fiyatlanmis-beklenti"
       ]
+    },
+    "anlasma-primi": {
+      "name": "Anlaşma primi",
+      "cat": "Piyasa psikolojisi",
+      "learned": "2026-12-08",
+      "def": "Bir şirketin hisse fiyatına, henüz gerçekleşmemiş bir birleşme, satın alma ya da büyük anlaşmanın olasılığı nedeniyle eklenen kısım. Anlaşma ihtimali arttıkça büyür; görüşmeler bitince olasılık sıfıra iner ve prim genellikle tek seansta fiyattan silinir.",
+      "analogy": "Piyango bileti çekilişten önce değerlidir; çekiliş iptal edilince elinde yalnızca kâğıt kalır.",
+      "chain": [
+        "Anlaşma görüşmesi başlar",
+        "Olasılık fiyata eklenir",
+        "Prim kademeli büyür",
+        "Görüşme biter",
+        "Prim tek seansta silinir"
+      ],
+      "quote": "7 Aralık'ta Tesla ile SpaceX birleşme görüşmelerini değerleme anlaşmazlığıyla sonlandırdı; Tesla'nın iki ayda biriken birleşme primi tek günde silindi ve hisse ≈%10,4 düştü.",
+      "rule": "Anlaşma beklentisiyle yükselen bir hissede, yükselişin anlaşmadan önceki fiyata göre ne kadarının olasılık primi olduğunu hesapla: görüşme biterse o kısım günler içinde değil, tek seansta silinir.",
+      "related": [
+        "fiyatlanmis-beklenti",
+        "kilit-yonetici-riski",
+        "risk-primi"
+      ]
     }
   }
 }

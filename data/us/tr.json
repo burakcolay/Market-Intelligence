@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "about": {
     "NVDA": "Yapay zekâ veri merkezlerinin çipini yapıyor. Gelirin büyük kısmı bulut şirketlerine ve büyük teknoloji firmalarına sattığı grafik işlemcileri ve bunları birbirine bağlayan ağ ürünlerinden geliyor; oyun kartları artık küçük bir parça.",
     "AAPL": "iPhone başta olmak üzere Mac, iPad, saat ve kulaklık satıyor. Gelirin yarıdan fazlası iPhone'dan, en hızlı büyüyen ve en kârlı kısım ise App Store, iCloud ve ödeme gibi hizmetlerden geliyor.",
@@ -130,6 +130,11 @@
   "news": {
     "MU": [
       {
+        "date": "2026-12-07",
+        "title": "Bernstein Micron'un notunu Çinli bulut talebindeki zayıflık gerekçesiyle indirdi; hisse ≈−%6,7",
+        "why": "Çip satışına yönetişimin yanında talep kaygısı ekledi; Broadcom bilançosu ilk teyit noktası."
+      },
+      {
         "date": "2026-12-01",
         "title": "Micron çip rallisinde +%6,0 ile öne çıktı",
         "why": "Yapay zekâ bellek talebinin sürdüğü fiyatlanıyor; Kore'nin rekor çip ihracatı bu okumayı destekliyor."
@@ -153,14 +158,14 @@
         "date": "2026-11-16",
         "title": "Micron yeni ihracat kuralıyla ≈%5 düştü",
         "why": "Yüksek bant genişlikli bellek talebi Asya'daki yapay zekâ veri merkezlerine bağlı; kural bu siparişlerin takvimini sorgulatıyor."
-      },
-      {
-        "date": "2026-11-11",
-        "title": "Micron açılış öncesi ≈%7 yükseldi",
-        "why": "CoreWeave'in sermaye harcamasını artırması ve TSMC'nin güçlü ekim geliri, yapay zekâ sunucularındaki bellek talebinin sürdüğünü gösterdi."
       }
     ],
     "NVDA": [
+      {
+        "date": "2026-12-07",
+        "title": "Nvidia rapor son günü öncesi ≈−%5,7 düştü; UBS, Citigroup ve Baird hedef fiyat indirdi",
+        "why": "Şirket geçmiş tablolarda hata olmadığını söylüyor; 9 Aralık'taki 10-Q bunu teyit ederse belirsizlik primi geri verilebilir."
+      },
       {
         "date": "2026-12-04",
         "title": "Nvidia 3. çeyrek raporunu süresinde veremeyeceğini bildirdi, iç kontrollerde önemli zayıflık açıkladı; hisse ≈−%7,8",
@@ -185,11 +190,6 @@
         "date": "2026-11-24",
         "title": "Nvidia, Huang'ın dönüşüne iki partiden gelen eleştiriyle ertesi gün ≈%6 geriledi",
         "why": "Pazartesi sıçramasının önemli kısmı açığa satış kapatmasıydı; kurulun iç soruşturması sürüyor, liderlik sorusu tamamen kapanmadı."
-      },
-      {
-        "date": "2026-11-23",
-        "title": "Nvidia kurulu Jensen Huang'ı oybirliğiyle CEO olarak geri getirdi; hisse 2003'ten beri en iyi gününü yaşadı",
-        "why": "İki haftalık liderlik belirsizliği kapandı; kurul ABD hükümetinden ulusal güvenlik riski olmadığına dair görüş aldığını açıkladı."
       }
     ],
     "INTC": [
@@ -289,6 +289,11 @@
       }
     ],
     "TSLA": [
+      {
+        "date": "2026-12-07",
+        "title": "Tesla ve SpaceX birleşme görüşmelerini değerlemede anlaşamayınca sonlandırdı; hisse ≈−%10,4",
+        "why": "İki ayda fiyata eklenen birleşme primi tek günde silindi; şirketin kendi işinde değişen bir şey yok, hisse artık temeline göre yeniden fiyatlanacak."
+      },
       {
         "date": "2026-10-22",
         "title": "Tesla yüzde 3,1 düştü: düzeltilmiş kâr beklentinin üstünde, gelir altında, yatırım planı düşürüldü",
