@@ -1085,6 +1085,26 @@
         "kilit-yonetici-riski",
         "risk-primi"
       ]
+    },
+    "nokta-grafigi": {
+      "name": "Nokta grafiği (dot plot)",
+      "cat": "Merkez bankaları",
+      "learned": "2026-12-09",
+      "def": "Fed'in yılda dört kez faiz kararıyla birlikte yayımladığı grafik: her üye, önümüzdeki yılların sonunda politika faizinin nerede olması gerektiğini düşündüğünü bir noktayla işaretler. Noktaların medyanı kurulun beklediği faiz yolu olarak okunur; ama bir taahhüt değil, o günkü tahmindir.",
+      "analogy": "Hava tahmini gibi: yarın için yön söyler, ama garanti vermez ve hava değişince tahmin de değişir.",
+      "chain": [
+        "Karar önceden fiyatlanır",
+        "Piyasa noktalara bakar",
+        "Medyan önceki grafikle kıyaslanır",
+        "Faiz ve dolar yeni yola uyum sağlar"
+      ],
+      "quote": "9 Aralık'ta Fed'in artırımı ≈%94 olasılıkla fiyatlıydı; piyasanın asıl beklediği, eylülde 2027 için ek artırım göstermeyen medyanın yukarı kayıp kaymayacağıydı.",
+      "rule": "Fed kararı fiyatlıysa haber nokta grafiğindedir: 2027 medyanını bir önceki grafikle karşılaştır, sonra faiz ve doların tepkisiyle piyasanın bunu nasıl okuduğunu teyit et.",
+      "related": [
+        "fiyatlanmis-beklenti",
+        "karsi-oy",
+        "sahin"
+      ]
     }
   }
 }
