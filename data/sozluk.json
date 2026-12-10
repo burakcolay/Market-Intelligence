@@ -1105,6 +1105,26 @@
         "karsi-oy",
         "sahin"
       ]
+    },
+    "geri-alim": {
+      "name": "Hisse geri alımı (buyback)",
+      "cat": "Piyasa psikolojisi",
+      "learned": "2026-12-10",
+      "def": "Şirketin kendi hisselerini piyasadan satın alması. Alınan hisseler genellikle iptal edilir; dolaşımdaki hisse sayısı azalır ve aynı kâr daha az hisseye bölündüğü için hisse başı kâr yükselir. Nakdi hissedara temettü yerine fiyat üzerinden geri vermenin yoludur.",
+      "analogy": "Pastayı büyütmeden dilim sayısını azaltmak gibi: her dilim büyür, ama pasta aynı kalır.",
+      "chain": [
+        "Şirket hissesini geri alır",
+        "Dolaşımdaki hisse azalır",
+        "Hisse başı kâr yükselir",
+        "Piyasaya sürekli bir alıcı eklenir"
+      ],
+      "quote": "9 Aralık'ta Micron, devlet desteğindeki iki yıllık geri alım kısıtının bitmesiyle ≈%11 yükseldi; aynı akşam Broadcom bilançosuyla büyük bir geri alım açıkladı.",
+      "rule": "Geri alım haberinde üç şeye bak: programın piyasa değerine oranı, parasının serbest nakit akışından mı borçtan mı geldiği ve hisse başı kâr artışının ne kadarının yalnızca azalan hisse sayısından geldiği.",
+      "related": [
+        "serbest-nakit-akisi",
+        "kar-kalitesi",
+        "rehberlik"
+      ]
     }
   }
 }

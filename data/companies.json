@@ -402,52 +402,34 @@
         ]
       },
       "last": {
-        "period": "Mali 2026 3. çeyrek",
-        "date": "2026-09-02",
-        "eps": {
-          "act": 3.32,
-          "est": 3.22
-        },
-        "rev": {
-          "act": 29.59,
-          "est": 29.24
-        },
-        "note": "Kâr ve gelir beklentiyi hafif aştı; yarı iletken geliri bir yılda iki katından fazla büyüdü."
-      },
-      "next": {
         "period": "Mali 2026 4. çeyrek",
         "date": "2026-12-09",
-        "time": "after",
-        "eps_est": 3.79,
-        "rev_est": 35.03,
-        "known": [
-          "Şirketin kendi gelir rehberliği ≈34,8 milyar $",
-          "Önceki çeyrekte yarı iletken geliri bir yılda iki katından fazla büyüdü",
-          "OpenAI'ın gelir hedefinin altında kaldığı haberi (WSJ aktarımı) yapay zekâ müşterilerinin harcama gücünü sorguluyor",
-          "Hisse 4 Aralık'ta ≈−%7,8; Nvidia'nın rapor gecikmesi ve OpenAI haberiyle çip endeksi −%6,4 (Borsa MCP)"
-        ],
-        "watch": [
-          "Yapay zekâ çip gelirinin büyüme hızı ve gelecek çeyrek rehberliği",
-          "Büyük müşterilerin (özel çip siparişleri) sipariş görünürlüğü; OpenAI bağlantılı siparişlere dair yorum",
-          "Altyapı yazılımı (VMware) gelirinin istikrarı ve brüt marj"
-        ],
-        "sources": [
-          {
-            "name": "Broadcom yatırımcı ilişkileri (4. çeyrek açıklama tarihi)",
-            "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
-          },
-          {
-            "name": "Benzinga kazanç tahminleri (haber aktarımı)",
-            "url": "https://www.benzinga.com/quote/AVGO/earnings-forecasts"
-          }
-        ]
+        "eps": {
+          "act": 3.91,
+          "est": 3.79
+        },
+        "rev": {
+          "act": 35.4,
+          "est": 35.03
+        },
+        "note": "Gelir bir yılda ≈%97 büyüdü, yapay zekâ çip geliri 22,3 milyar $ ile kendi rehberliğini (21,7) aştı. 1. çeyrek için 38,7 milyar $ gelir ve 26,0 milyar $ yapay zekâ geliri rehberliği verdi (beklenti ≈37,0); temettü 0,72 $'a çıktı, geri alım açıklandı. Hisse kapanış sonrası ≈+%4 (haber aktarımı); Asya çipleri ertesi sabah yükseldi."
       },
       "analysts": {
         "buy": 54,
         "hold": 6,
         "sell": 0,
         "target": 509.61
-      }
+      },
+      "sources": [
+        {
+          "name": "Broadcom · 4. çeyrek ve 2026 mali yıl sonuçları",
+          "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+        },
+        {
+          "name": "Benzinga · Broadcom Posts Q4 Double Beat, Strong Outlook",
+          "url": "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars"
+        }
+      ]
     }
   }
 }

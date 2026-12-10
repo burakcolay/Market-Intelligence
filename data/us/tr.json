@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "about": {
     "NVDA": "Yapay zekâ veri merkezlerinin çipini yapıyor. Gelirin büyük kısmı bulut şirketlerine ve büyük teknoloji firmalarına sattığı grafik işlemcileri ve bunları birbirine bağlayan ağ ürünlerinden geliyor; oyun kartları artık küçük bir parça.",
     "AAPL": "iPhone başta olmak üzere Mac, iPad, saat ve kulaklık satıyor. Gelirin yarıdan fazlası iPhone'dan, en hızlı büyüyen ve en kârlı kısım ise App Store, iCloud ve ödeme gibi hizmetlerden geliyor.",
@@ -130,6 +130,11 @@
   "news": {
     "MU": [
       {
+        "date": "2026-12-09",
+        "title": "Micron +%11: CHIPS Act desteğindeki iki yıllık geri alım kısıtı sona erdi",
+        "why": "Ekimde genişletilen geri alım programı kullanılabilir hale geldi; bilanço 17 Aralık'ta."
+      },
+      {
         "date": "2026-12-07",
         "title": "Bernstein Micron'un notunu Çinli bulut talebindeki zayıflık gerekçesiyle indirdi; hisse ≈−%6,7",
         "why": "Çip satışına yönetişimin yanında talep kaygısı ekledi; Broadcom bilançosu ilk teyit noktası."
@@ -153,14 +158,14 @@
         "date": "2026-11-24",
         "title": "Micron pazartesi ≈%19 yükseldikten sonra salı ≈%11 düştü",
         "why": "Bellek tarafındaki hareket şirkete özgü bir haberden değil, yapay zekâ sepetindeki pozisyon salınımından geliyor."
-      },
-      {
-        "date": "2026-11-16",
-        "title": "Micron yeni ihracat kuralıyla ≈%5 düştü",
-        "why": "Yüksek bant genişlikli bellek talebi Asya'daki yapay zekâ veri merkezlerine bağlı; kural bu siparişlerin takvimini sorgulatıyor."
       }
     ],
     "NVDA": [
+      {
+        "date": "2026-12-09",
+        "title": "Nvidia 3. çeyrek 10-Q'sunu uzatılmış süre içinde teslim etti; geçmiş tablolarda hata yok, iç kontroldeki önemli zayıflık sürüyor",
+        "why": "Rakamların düzeltilmesi riski kalktı; yönetişim soruşturması ve zayıflığın giderilmesi açık soru olarak kaldı."
+      },
       {
         "date": "2026-12-07",
         "title": "Nvidia rapor son günü öncesi ≈−%5,7 düştü; UBS, Citigroup ve Baird hedef fiyat indirdi",
@@ -185,11 +190,6 @@
         "date": "2026-11-25",
         "title": "Nvidia gümrük vergisi önerisi ve sıcak enflasyon verisiyle gün içinde ≈%9 düştü, günü ≈%3,9 kayıpla kapattı",
         "why": "Önerilen vergiler çiplerin üretildiği Tayvan ve Kore'yi kapsıyor; endeks dönerken Nvidia'nın geride kalması yapay zekâ sepetine şüphenin sürdüğünü gösteriyor."
-      },
-      {
-        "date": "2026-11-24",
-        "title": "Nvidia, Huang'ın dönüşüne iki partiden gelen eleştiriyle ertesi gün ≈%6 geriledi",
-        "why": "Pazartesi sıçramasının önemli kısmı açığa satış kapatmasıydı; kurulun iç soruşturması sürüyor, liderlik sorusu tamamen kapanmadı."
       }
     ],
     "INTC": [
@@ -226,6 +226,11 @@
     ],
     "AVGO": [
       {
+        "date": "2026-12-09",
+        "title": "Broadcom: yapay zekâ çip geliri 22,3 milyar $, 1. çeyrek gelir rehberliği 38,7 milyar $; hisse kapanış sonrası ≈+%4",
+        "why": "Yapay zekâ harcamasının yavaşladığı kaygısına şimdilik karşı kanıt; geri alım ve temettü artışı da açıklandı."
+      },
+      {
         "date": "2026-12-01",
         "title": "Broadcom +%5,4: 9 Aralık bilançosu öncesi çip rallisinin öncülerinden",
         "why": "Özel yapay zekâ çipi talebine güven artıyor; bilançodaki rehberlik rallinin sürmesi için kritik."
@@ -249,11 +254,6 @@
         "date": "2026-10-22",
         "title": "Broadcom yüzde 4,3 düştü",
         "why": "Yapay zekâ çipi ve ağ ekipmanı gelirine bağlı; çip satışının parçası."
-      },
-      {
-        "date": "2026-10-12",
-        "title": "Broadcom da yapay zekâ genişlemesinin sermaye kısıtına takılabileceğini söyledi, hisse %1,9 düştü",
-        "why": "Yapay zekâ çip talebi büyük bulut yatırımlarına bağlı; finansman sorusu talebin hızını belirler."
       }
     ],
     "GOOGL": [
@@ -322,6 +322,11 @@
     ],
     "MSFT": [
       {
+        "date": "2026-12-09",
+        "title": "Microsoft −%4: AB Azure'u 'kapı bekçisi' saydı, analist kesinti ve yapay zekâ ürünleri konusunda uyardı",
+        "why": "Bulutta düzenleme riski yeniden fiyatlandı; salıki yükseliş geri verildi."
+      },
+      {
         "date": "2026-12-01",
         "title": "Microsoft çip rallisi gününde −%2,4 geriledi",
         "why": "Piyasa yapay zekâ harcamasını yapan tarafta daha seçici; yüksek faiz yatırım harcamasının geri dönüş süresini sorgulatıyor. Belirgin bir şirket haberi bulunamadı."
@@ -345,11 +350,6 @@
         "date": "2026-10-22",
         "title": "Microsoft yüzde 2,2 düştü",
         "why": "Yapay zekâ satışının parçası; 28 Ekim bilançosunda harcama ve nakit akışı rehberliği izlenecek."
-      },
-      {
-        "date": "2026-10-13",
-        "title": "Microsoft neredeyse bir yıl sonra rekor kapanış yaptı",
-        "why": "Temmuz bilançosundaki hızlı bulut büyümesi hisseyi toparladı; ama yılbaşından bu yana Nasdaq 100'ün gerisinde."
       }
     ],
     "AAPL": [
