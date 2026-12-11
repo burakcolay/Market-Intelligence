@@ -1,0 +1,139 @@
+{
+  "id": "2026-W50",
+  "range": "Hafta 50 · 7 – 11 Aralık 2026",
+  "headline": "Fed sert konuştu, piyasa bir gün umursamadı; ertesi gün yapay zekânın finansmanı çatırdadı: Nasdaq 100 ve Asya haftayı sert düşüşle kapatıyor, sığınak yalnızca dolar",
+  "lede": "Hafta, Nvidia'nın rapor gecikmesi ve Tesla ile SpaceX'in birleşme görüşmelerinin bitmesiyle satışla başladı. Salı Microsoft endeksi toparladı ama çipler satılmaya devam etti. Çarşamba Fed faizi artırdı ve gelecek yıl iki artırım daha gösterdi; Warsh'ın 'kredi koşulları zaten sıkılaştı' sözüyle faiz düştü, çipler toparlandı, Broadcom gece güçlü sonuç verdi. Perşembe aynı kredi sıkılığının faturası geldi: Nscale finansman bulamadığı için Anthropic'in dev veri merkezinin inşaatını durdurdu, enflasyon da rahatlatmadı. Wall Street kasımdan beri en sert gününü yaşadı, dolar sert güçlendi, altın ve Bitcoin düştü. Cuma sabahı Kore'de devre kesici çalıştı. TCMB faizi beklendiği gibi sabit tuttu; Borsa İstanbul haftayı dış piyasalara göre daha sakin geçirdi.",
+  "source": "Haftalık değişimler Borsa MCP (yfinance): ABD 4 – 10 Aralık kapanışı (cuma seansı dahil değil); STOXX 600 ve BIST 100 4 – 10 Aralık kapanışı; Nikkei 4 Aralık kapanışından 11 Aralık sabahına (≈07:00 TSİ); Brent ve altın vadelileri 4 Aralık kapanışından 11 Aralık sabahına; Bitcoin 4 Aralık sabahından 11 Aralık sabahına. Şirket değişimleri 4 – 10 Aralık kapanışı. Bigdata.com kredi tükendiği için bu hafta kullanılamadı; haberler web aramasından.",
+  "kpis": [
+    {
+      "name": "S&P 500",
+      "chg": -3.43
+    },
+    {
+      "name": "Nasdaq 100",
+      "chg": -3.4
+    },
+    {
+      "name": "Nikkei 225",
+      "chg": -3.29
+    },
+    {
+      "name": "STOXX 600",
+      "chg": -1.34
+    },
+    {
+      "name": "BIST 100",
+      "chg": -0.76
+    },
+    {
+      "name": "Brent",
+      "chg": -3.65
+    },
+    {
+      "name": "Altın",
+      "chg": -3.11
+    },
+    {
+      "name": "Bitcoin",
+      "chg": -11.63
+    }
+  ],
+  "days": [
+    {
+      "day": "Pzt",
+      "date": "7 Ara",
+      "title": "Satış Nvidia'dan Tesla'ya yayıldı",
+      "text": "Nvidia'nın çeyrek raporunu erteleme kaygısı ikinci güne taşındı, Tesla ile SpaceX birleşme görüşmelerini bitirince Tesla aylardır fiyatladığı umudu tek günde geri verdi. Satış küçük şirketlere ve Borsa İstanbul'a da yayıldı; Fed haftasına kırılgan girildi."
+    },
+    {
+      "day": "Sal",
+      "date": "8 Ara",
+      "title": "Microsoft endeksi taşıdı, çipler üçüncü gün düştü",
+      "text": "Endeks toparlandı ama yükü çipler değil Microsoft ve yazılım taşıdı; para teknolojiden çıkmadı, içinde yer değiştirdi. Nvidia'ya Çin'e çip kaçırma davasında yeni suçlamalar geldi."
+    },
+    {
+      "day": "Çar",
+      "date": "9 Ara",
+      "title": "Fed iki artırım daha gösterdi, faiz yine de düştü",
+      "text": "Fed faizi %4,00–4,25'e çıkardı, 2027 için iki artırım daha gösterdi. Warsh'ın kredi sıkılığı vurgusuyla on yıllık faiz %5'in altına indi, çipler toparlandı, Microsoft düştü. Nvidia raporunu geçmişe dokunmadan teslim etti; Broadcom gece beklentiyi aştı. BIST Aselsan öncülüğünde yükseldi."
+    },
+    {
+      "day": "Per",
+      "date": "10 Ara",
+      "title": "Yapay zekâ finansmanı çatırdadı, enflasyon kurtarmadı",
+      "text": "Nscale, Anthropic için kurduğu veri merkezinin inşaatını finansman bulunana kadar durdurdu; çipler, Caterpillar ve büyük teknoloji birlikte satıldı. Kasım enflasyonu beklentiye uygun geldi ama Fed'in yolunu yumuşatmadı. Dow kasımdan beri en kötü gününü yaşadı; dolar yükseldi, altın ve Bitcoin düştü. TCMB faizi %36'da sabit tuttu."
+    },
+    {
+      "day": "Cum",
+      "date": "11 Ara",
+      "title": "Asya'nın çip ayağı çöktü",
+      "text": "Kore'de satış devre kesicisi açılışın ilk dakikalarında çalıştı, Tayvan ve Japonya sert düştü; SoftBank en ağır kaybedenlerden. Bugün ABD'de veri yok; Fed konuşmacılarının ocak artırımına dair tonu ve yeni bir finansman haberi gelip gelmediği haftanın kapanışını belirleyecek."
+    }
+  ],
+  "winners": [
+    {
+      "name": "Meta (META)",
+      "v": "+%3,78"
+    },
+    {
+      "name": "Broadcom (AVGO)",
+      "v": "+%1,73"
+    },
+    {
+      "name": "BIST 100 (en az kaybeden endeks)",
+      "v": "−%0,76"
+    }
+  ],
+  "losers": [
+    {
+      "name": "Tesla (TSLA)",
+      "v": "−%15,29"
+    },
+    {
+      "name": "Bitcoin",
+      "v": "−%11,63"
+    },
+    {
+      "name": "Caterpillar (CAT)",
+      "v": "−%9,59"
+    },
+    {
+      "name": "Nvidia (NVDA)",
+      "v": "−%9,54"
+    }
+  ],
+  "learned": [
+    "kotu-haber-iyi-haber",
+    "anlasma-primi",
+    "nokta-grafigi",
+    "geri-alim",
+    "finansal-kosullar"
+  ],
+  "next": [
+    {
+      "when": "15 Ara 16:30",
+      "title": "ABD ÜFE (Kasım)",
+      "why": "Fiyat baskısının boru hattında sürüp sürmediği; ocak artırımı beklentisini oynatır."
+    },
+    {
+      "when": "16 Ara 16:30",
+      "title": "ABD perakende satışlar (Kasım)",
+      "why": "Talep yavaşlarsa Fed'in ocakta durma gerekçesi güçlenir; büyüme kaygısı finansman kaygısıyla birleşebilir."
+    },
+    {
+      "when": "17 Ara",
+      "title": "ECB, İngiltere Merkez Bankası ve TCMB toplantı özeti",
+      "why": "ECB gevşerse Fed ile ayrışma büyür, dolar güçlenir; TCMB özetinde repo ihalesi dili."
+    },
+    {
+      "when": "17 Ara (kapanış sonrası)",
+      "title": "Micron bilançosu",
+      "why": "Nscale'den sonra yapay zekâ talebi ve sipariş görünümüne ilk şirket cevabı."
+    },
+    {
+      "when": "18 Ara",
+      "title": "Japonya Merkez Bankası kararı",
+      "why": "Artırım yeni bir likidite şoku yaratıp teknoloji ve kripto satışını derinleştirebilir."
+    }
+  ]
+}

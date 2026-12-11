@@ -1125,6 +1125,28 @@
         "kar-kalitesi",
         "rehberlik"
       ]
+    },
+    "finansal-kosullar": {
+      "name": "Finansal koşullar",
+      "cat": "Merkez bankaları",
+      "learned": "2026-12-11",
+      "def": "Şirketlerin ve hanelerin paraya ne kadar kolay ve ne kadar ucuza ulaşabildiğinin toplam ölçüsü. Politika faizinin yanında uzun vadeli faiz, şirket tahvillerinin risk primi, hisse fiyatları, dolar ve bankaların kredi verme isteği birlikte değerlendirilir. Merkez bankası faizi değiştirmese bile bu göstergeler sıkılaşırsa ekonomi frene basılmış gibi yavaşlar.",
+      "analogy": "Fren aynı fren: yokuş aşağı hızlanan arabayı yavaşlatır, ama yokuş yukarı tırmanan arabanın motorunu boğar. Sıkılaşmanın iyi mi kötü mü olduğu, hangi yolda basıldığına bağlıdır.",
+      "chain": [
+        "Kredi ve risk primleri sıkılaşır",
+        "Borçla büyüyen şirketler finansman bulamaz",
+        "Yatırım ve siparişler yavaşlar",
+        "Enflasyon ve büyüme birlikte soğur",
+        "Merkez bankası artırım ihtiyacını yeniden tartar"
+      ],
+      "quote": "9 Aralık'ta Warsh'ın 'yapay zekâ tarafında kredi koşulları sıkılaştı' sözü faizi düşürdü; 10 Aralık'ta Nscale'in finansman bulamayıp Anthropic için kurduğu veri merkezinin inşaatını durdurmasıyla aynı sıkılık Nasdaq 100'ü %3'ün üzerinde düşürdü.",
+      "rule": "Finansal koşullar sıkılaşıyor haberinde iki soruyu sor: nerede sıkılaşıyor ve kim ödüyor? Sıkılık enflasyonu besleyen alandaysa faiz için iyi, büyümenin motorundaysa önce hisseler için kötüdür.",
+      "related": [
+        "risk-primi",
+        "yeniden-finansman",
+        "nokta-grafigi",
+        "sahin"
+      ]
     }
   }
 }
