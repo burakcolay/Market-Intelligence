@@ -1147,6 +1147,28 @@
         "nokta-grafigi",
         "sahin"
       ]
+    },
+    "jeopolitik-risk-primi": {
+      "name": "Jeopolitik risk primi",
+      "cat": "Piyasa psikolojisi",
+      "learned": "2026-12-14",
+      "def": "Bir varlığın fiyatına savaş, yaptırım ya da abluka gibi olayların arzı kesme ihtimali nedeniyle eklenen kısım. Petrolde, bugünkü arz-talebin haklı çıkaracağı fiyat ile piyasa fiyatı arasındaki farktır. Olasılığa bağlıdır: savaş sürse bile barış ihtimali artarsa erir, fiziksel arz değişmese bile tehdit büyürse şişer.",
+      "analogy": "Fırtına uyarısı verilince şemsiye pahalanır; uyarı kalkınca, yağmur yağmadan da ucuzlar.",
+      "chain": [
+        "Savaş arzı tehdit eder",
+        "Fiyata sigorta primi eklenir",
+        "Barış olasılığı artar",
+        "Prim erir, petrol düşer",
+        "Enflasyon beklentisi ve faiz geriler"
+      ],
+      "quote": "11 Aralık'ta ABD Temsilciler Meclisi'nin İran savaşını Kongre onayına bağlayan bağlayıcı olmayan oylamasıyla Brent ≈%6 düşüp ağustostan beri en düşük seviyeye indi; aynı gün United ≈%10,8, THY ve Pegasus ≈%6,4 yükseldi, Tüpraş ≈%4,4 düştü.",
+      "rule": "Jeopolitik haberle hareket eden petrolde arz mı değişti, olasılık mı diye sor: yalnızca olasılık değiştiyse hareket primdir ve ilk ters haberde geri döner. Savaş öncesi fiyat, primin ne kadarının kaldığını gösterir.",
+      "related": [
+        "risk-primi",
+        "kuyruk-riski",
+        "manset-riski",
+        "sektor-rotasyonu"
+      ]
     }
   }
 }

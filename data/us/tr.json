@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "about": {
     "NVDA": "Yapay zekâ veri merkezlerinin çipini yapıyor. Gelirin büyük kısmı bulut şirketlerine ve büyük teknoloji firmalarına sattığı grafik işlemcileri ve bunları birbirine bağlayan ağ ürünlerinden geliyor; oyun kartları artık küçük bir parça.",
     "AAPL": "iPhone başta olmak üzere Mac, iPad, saat ve kulaklık satıyor. Gelirin yarıdan fazlası iPhone'dan, en hızlı büyüyen ve en kârlı kısım ise App Store, iCloud ve ödeme gibi hizmetlerden geliyor.",
@@ -125,10 +125,16 @@
     "0001868275-26-000116": "Constellation Energy çeyrekte beklentinin belirgin üstünde kâr açıkladı ve yıl kâr tahminini yükseltti; Google ve Amazon ile uzun vadeli nükleer enerji anlaşmaları, kazancın 2030'lara uzanan görünürlüğünü artırıyor. Yapay zekâ veri merkezlerinin elektrik talebinin doğrudan kazananlarından biri.",
     "0001682852-26-000205": "Moderna'nın hukuk direktörü Shannon Klinger 31 Mart 2027'de emekliye ayrılıyor; şirket halef arıyor. Operasyonu doğrudan etkileyen bir değişiklik değil, ama hukuk direktörünün süren davalar ve patent anlaşmazlıkları sürecinin ortasında ayrılması geçiş döneminde takip edilmeli.",
     "0001104659-26-127163": "Qualcomm 2028'den 2036'ya uzanan beş ayrı vadede tahvil ihraç etti. Borçlanma şirketin finansman ihtiyacını gösteriyor; faizler %5 civarındayken uzun vadeli borç kilitlemek, sermaye harcaması ya da hisse geri alımı için kaynak sağlıyor.",
-    "0001104659-26-127223": "Booking Holdings dört vadede toplam 3,55 milyar euroluk tahvil sattı (2029-2038, %3,95–5,00 kupon). Euro cinsinden borçlanma, Avrupa'daki gelirleriyle kur riskini dengeliyor ve ABD'ye göre daha düşük faizle finansman sağlıyor."
+    "0001104659-26-127223": "Booking Holdings dört vadede toplam 3,55 milyar euroluk tahvil sattı (2029-2038, %3,95–5,00 kupon). Euro cinsinden borçlanma, Avrupa'daki gelirleriyle kur riskini dengeliyor ve ABD'ye göre daha düşük faizle finansman sağlıyor.",
+    "0000909832-26-000181": "Costco ilk çeyrek sonuçlarını açıkladı: kâr ve gelir beklentiyi aştı, ABD'de karşılaştırılabilir satışlar güçlü büyüdü ve üye yenileme oranı yüksek kaldı. Ama kârın bir kısmı gümrük vergisi iadeleri ve özel temettüye bağlı vergi etkisi gibi tek seferlik kalemlerden geldiği için hisse sınırlı tepki verdi."
   },
   "news": {
     "MU": [
+      {
+        "date": "2026-12-11",
+        "title": "Micron ≈+%6,6 yükseldi; bilanço 17 Aralık'ta",
+        "why": "Perşembe açıklanacak bilanço, yapay zekâ bellek talebinin ve finansman kaygısının ilk şirket testi olacak."
+      },
       {
         "date": "2026-12-09",
         "title": "Micron +%11: CHIPS Act desteğindeki iki yıllık geri alım kısıtı sona erdi",
@@ -153,14 +159,14 @@
         "date": "2026-11-25",
         "title": "Micron çarşamba ≈%4,5 düştü; çipler endeksteki toparlanmaya katılmadı",
         "why": "Bellek çiplerinin üretimi büyük ölçüde Asya'da; vergi önerisi tedarik zinciri maliyetini artırma riski taşıyor."
-      },
-      {
-        "date": "2026-11-24",
-        "title": "Micron pazartesi ≈%19 yükseldikten sonra salı ≈%11 düştü",
-        "why": "Bellek tarafındaki hareket şirkete özgü bir haberden değil, yapay zekâ sepetindeki pozisyon salınımından geliyor."
       }
     ],
     "NVDA": [
+      {
+        "date": "2026-12-11",
+        "title": "Nvidia ≈+%1,6 ile çip toparlanmasına sınırlı katıldı",
+        "why": "Finansal raporlamaya dair soruşturma haberleri hisseyi gruptan geride bırakıyor (haber aktarımı)."
+      },
       {
         "date": "2026-12-10",
         "title": "Nvidia −%5,5: desteklediği Nscale, Anthropic veri merkezinin inşaatını finansman bulunana kadar durdurdu",
@@ -185,11 +191,6 @@
         "date": "2026-12-01",
         "title": "ABD'li milletvekilleri Huang'ı kapalı oturumda 'kaçamak' buldu; hisse gün içinde +%2,7 yükselmişti",
         "why": "İhracat kısıtı riskini yeniden gündeme getirdi; vadeliler ve Asya çipleri gece geri çekildi, perşembe Senato ifadesi belirleyici."
-      },
-      {
-        "date": "2026-11-27",
-        "title": "FT: Nvidia Güneydoğu Asya'ya çip sevkiyatını durdurdu; hisse cuma rallisinde geride kaldı",
-        "why": "İhracat kontrolleri şirketin satış coğrafyasını daraltıyor; perşembe Huang'ın Senato ifadesi bu kısıtların yönünü gösterecek."
       }
     ],
     "INTC": [
@@ -226,6 +227,11 @@
     ],
     "AVGO": [
       {
+        "date": "2026-12-11",
+        "title": "Broadcom cuma ≈+%8,7 ile perşembe kaybını fazlasıyla geri aldı",
+        "why": "Çip toparlanmasına öncülük etti; piyasa finansman kaygısından şirketin güçlü talep rehberliğine geri döndü."
+      },
+      {
         "date": "2026-12-10",
         "title": "Broadcom bilanço ertesi gün içi ≈+%9'a çıktı, günü +%2 ile kapattı",
         "why": "Talep tarafındaki güçlü rehberlik, yapay zekâ finansman kaygısının yarattığı genel satışı dengelemedi."
@@ -249,11 +255,6 @@
         "date": "2026-11-13",
         "title": "Broadcom ≈%5 geriledi; çip endeksi günü −%3,4 kapattı",
         "why": "Özel yapay zekâ çiplerinde Nvidia'dan pay alma beklentisiyle yükselmişti; sektör geneline yayılan düzenleme ve teslimat riski bu primi azalttı."
-      },
-      {
-        "date": "2026-11-11",
-        "title": "Broadcom kapanış sonrası ≈%3 yükseldi",
-        "why": "Nvidia'daki belirsizlik büyük bulut şirketlerinin özel tasarım çiplere yönelimini hızlandırabilir beklentisi; Broadcom bu çiplerin ana tasarımcısı."
       }
     ],
     "GOOGL": [
@@ -492,6 +493,11 @@
       }
     ],
     "COST": [
+      {
+        "date": "2026-12-10",
+        "title": "Costco ilk çeyrekte beklentiyi aştı; ABD karşılaştırılabilir satışları ≈%12 arttı",
+        "why": "Kârın bir kısmı gümrük vergisi iadesi gibi tek seferlik kalemlerden geldi; hisse sınırlı tepki verdi (haber aktarımı)."
+      },
       {
         "date": "2026-11-10",
         "title": "Costco hisse başına 30 dolar özel temettü ilan etti",

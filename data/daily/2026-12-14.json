@@ -1,0 +1,3670 @@
+{
+  "date": "2026-12-14",
+  "updated": "07:10",
+  "tickers": [
+    {
+      "name": "S&P 500",
+      "value": "7.066,17",
+      "chg": "▲ %0,28",
+      "tone": "up"
+    },
+    {
+      "name": "Nasdaq 100",
+      "value": "26.312,85",
+      "chg": "▲ %1,28",
+      "tone": "up"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "48.993,88",
+      "chg": "▼ %0,31",
+      "tone": "down"
+    },
+    {
+      "name": "BIST 100",
+      "value": "10.775,95",
+      "chg": "▼ %0,59",
+      "tone": "down"
+    },
+    {
+      "name": "VIX",
+      "value": "23,25",
+      "chg": "▼ %11,36",
+      "tone": "up"
+    },
+    {
+      "name": "ABD 10Y",
+      "value": "%4,88",
+      "chg": "▼ 5 bp",
+      "tone": "up"
+    },
+    {
+      "name": "USD/TRY",
+      "value": "51,21",
+      "chg": "▲ %0,22",
+      "tone": "flat"
+    },
+    {
+      "name": "Ons altın",
+      "value": "3.726",
+      "chg": "▲ %1,64",
+      "tone": "up"
+    },
+    {
+      "name": "Brent",
+      "value": "83,82",
+      "chg": "▼ %5,06",
+      "tone": "up"
+    },
+    {
+      "name": "Bitcoin",
+      "value": "47.347",
+      "chg": "▲ %1,55",
+      "tone": "up"
+    }
+  ],
+  "summary": {
+    "headline": "Barış ihtimali petrolü çökertti, çipler perşembe kaybını geri aldı ama hafta kayıpla bitti; bu akşam yapay zekâ borcunun sınavı Oracle'da",
+    "lede": "Cuma piyasa iki ayrı hikâyeyi aynı anda fiyatladı. ABD Temsilciler Meclisi'nin İran savaşını sınırlayan oylaması barış olasılığını artırınca petrol ağustostan beri en düşük seviyesine indi; enerji hisseleri satılırken havayolları uçtu, faiz iki haftanın dibine geriledi. Perşembe satılan çipler toparlanıp Nasdaq 100'ü taşıdı, ama alım dar kaldı ve endeksler haftayı yine sert kayıpla kapattı. Hafta sonu ABD hükümeti kapanmaktan kurtuldu; bu sabah Asya ve vadeliler yükselişte. Borsa İstanbul'da da aynı petrol hikâyesi THY ile Tüpraş'ı zıt yönlere itti.",
+    "paragraphs": [
+      "Perşembe 'satış ikinci gün sürer mi' diye sormuştuk. Sürmedi, ama tepki de geniş tabana yayılmadı. Cuma alımı neredeyse yalnızca yapay zekâ çiplerine geldi: çip endeksi perşembe kaybının neredeyse tamamını geri aldı, Broadcom ve Micron sert yükseldi. Dow ise üçüncü gün geriledi. Yani para genel olarak risk almadı; en çok cezalandırılan temaya geri döndü. Piyasa Nscale haberini 'bütün model çöküyor' yerine 'finansmanı zayıf bir halka koptu' diye okumaya başladı, ama bunu düşük bir inançla yapıyor. Asıl sınav bu akşam Oracle'ın bilançosu.",
+      "Günün en büyük hareketi petroldeydi. ABD Temsilciler Meclisi İran'la savaşı Kongre onayına bağlayan bağlayıcı olmayan bir kararı kıl payı kabul etti (haber aktarımı). Bu barışı getirmiyor, ama barış olasılığını artırıyor. Petrol fiyatının içinde, savaş sürerken arzın kesilme ihtimaline karşı ödenen bir [[jeopolitik-risk-primi|jeopolitik risk primi]] var; olasılık değişince prim eriyor. Bir analistin ifadesiyle piyasa barışı değil, barışın olasılığını fiyatlıyor (haber aktarımı). Zincir hızlı çalıştı: petrol düştü, enflasyon beklentisi geriledi, uzun vadeli faiz iki haftanın dibine indi.",
+      "Aynı hareket sektörleri ikiye böldü. Enerji S&P 500'ün en kötü sektörü oldu; Avrupa'da enerji devleri endeksleri aşağı çekti. Yakıtın en büyük gider kalemlerinden biri olduğu havayolları ise sert yükseldi; United S&P 500'ün en çok kazananı oldu. Borsa İstanbul'da aynı ayrışma birebir görüldü: THY ve Pegasus endeksin en çok yükselenleri, Tüpraş ve petrokimya en çok düşenleri. Bu bir ülke değil, bir maliyet hikâyesi: emtiayı gider olarak taşıyan kazandı, ürün olarak satan kaybetti.",
+      "Fed cephesinde değişen bir şey yok. Waller ocakta bir artırımı desteklediğini, Cook sıkılaştırmanın yeterli olmadığını, Goolsbee enflasyondaki ilerlemenin durduğunu söyledi (haber aktarımı). Faizin buna rağmen düşmesi önemli: tahvil piyasası o gün Fed'in sözlerinden çok petrolün enflasyona etkisine baktı. Bu ayrışma uzun sürmez; ya petrol düşüşü verilere yansıyıp Fed'in tonunu yumuşatır ya da Fed çekirdek enflasyonda ısrar edip faizi yeniden yukarı iter. Hafta sonu geçici bütçe imzalandı ve hükümet mart ortasına kadar finanse edildi; takvimden bir risk düştü.",
+      "Bu sabah Asya, cuma ABD'de başlayan çip toparlanmasını izliyor; Japonya ve Kore öncülüğünde yükseliş var, ABD vadelileri de artıda. Bitcoin hafta sonunu dar bir aralıkta geçirdi; ETF'ler haftayı girişle kapattı ama girişin tamamı haftanın başındaydı. Bugün ABD'de önemli veri yok. Gece yarısı TSİ civarında gelecek Oracle bilançosu, yapay zekâ altyapısının borçla finanse edilmesi sorusuna haftanın ilk somut cevabı olacak; perşembe Micron ikinci cevabı verecek."
+    ],
+    "read_min": 5
+  },
+  "impact": [
+    {
+      "market": "Emtia ve döviz",
+      "trigger": "Haber · 11 Aralık",
+      "title": "Barış olasılığı petrolü çökertti: enerji satıldı, havayolları uçtu, faiz geriledi",
+      "summary": "ABD Temsilciler Meclisi'nin İran savaşını Kongre onayına bağlayan bağlayıcı olmayan oylaması barış olasılığını artırdı; petroldeki savaş primi eridi. Aynı hareket enerji üreticilerini düşürürken yakıtı gider olarak taşıyan havayollarını yükseltti ve faizi aşağı çekti.",
+      "chain": [
+        "Meclis savaşı sınırlamaya oy verdi",
+        "Barış olasılığı arttı",
+        "Petroldeki risk primi eridi",
+        "Enerji düştü, havayolları yükseldi",
+        "Enflasyon beklentisi ve faiz geriledi"
+      ],
+      "groups": [
+        {
+          "name": "Enerji üreticileri",
+          "tickers": [
+            "XLE",
+            "BP",
+            "SHEL"
+          ],
+          "move": "S&P enerji −%4,81 · Brent −%6,0",
+          "tone": "down",
+          "priced": "Savaş kaynaklı arz kesintisi olasılığının azalması; ABD stoklarındaki artış ve Uluslararası Enerji Ajansı'nın arz fazlası tahmini (haber aktarımı).",
+          "question": "Barış çabası somutlaşacak mı? Belirsiz; Hürmüz Boğazı'ndan akışın normale dönüp dönmediği cevaplayacak.",
+          "flow": "Petrol primi eridiğinde para genellikle enerjiden yakıt maliyetinden kazanan gruplara (havayolu, kimya, taşımacılık) ve enerji ithalatçısı piyasalara kayar.",
+          "counter": "Fiyat hâlâ savaş öncesinin üzerinde; barış çabasında tek bir aksama primi hızla geri getirir ve enerji hisseleri en hızlı toparlanan grup olur."
+        },
+        {
+          "name": "Havayolları",
+          "tickers": [
+            "UAL",
+            "DAL",
+            "AAL",
+            "THYAO",
+            "PGSUS"
+          ],
+          "move": "United +%10,81 · THY +%6,37 · Pegasus +%6,36",
+          "tone": "up",
+          "priced": "Yakıt maliyetinin düşmesiyle marj genişlemesi; yakıt havayollarının en büyük gider kalemlerinden biri.",
+          "question": "Düşük petrol marja mı kalacak, bilet fiyatlarına mı yansıyacak? Belirsiz; şirketlerin yakıt korunma oranları belirleyici.",
+          "counter": "Yakıt fiyatını önceden sabitlemiş şirketler düşüşten gecikmeli yararlanır; petrol düşüşü küresel büyüme yavaşlığının işaretiyse yolcu talebi de zayıflar."
+        },
+        {
+          "name": "ABD tahvilleri",
+          "tickers": [
+            "^TNX",
+            "TLT"
+          ],
+          "move": "10Y −5 bp · %4,88",
+          "tone": "up",
+          "priced": "Enerji fiyatlarının önümüzdeki aylarda manşet enflasyonu aşağı çekeceği.",
+          "question": "Fed petrol düşüşünü dikkate alacak mı? Belirsiz; üyeler cuma çekirdek enflasyona odaklandıklarını gösterdi.",
+          "counter": "Fed'in hedefi çekirdek enflasyon; petrol düşüşü çekirdeği hemen etkilemez. Ocak artırımı masada kalırsa faizdeki düşüş kalıcı olmayabilir."
+        }
+      ],
+      "checks": [
+        "Salı ABD üretici fiyatlarında enerji kalemi",
+        "Çarşamba haftalık ABD ham petrol stokları",
+        "ABD-İran görüşmelerine dair resmi açıklamalar",
+        "Havayollarının yakıt korunma (hedge) oranları"
+      ],
+      "sources": [
+        {
+          "name": "Business Standard (Reuters aktarımı)",
+          "url": "https://www.business-standard.com/amp/markets/commodities/oil-prices-fall-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-126121100092_1.html"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/analysis/oil-plunges-over-5-on-fragile-us-iran-war-vote-as-equities-rebound-yields-ease-and-bitcoin-hovers-near-46-700-202612111809"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/sp500-open-correction-line-oil-airlines-december-11-2026"
+        },
+        {
+          "name": "Borsa MCP (yfinance)"
+        }
+      ]
+    },
+    {
+      "market": "ABD",
+      "trigger": "Sektör hareketi · 11 Aralık kapanışı",
+      "title": "Çipler perşembe satışını geri aldı, ama alım dar kaldı; sınav Oracle'da",
+      "summary": "Perşembe Nscale'in finansman sorunuyla satılan çipler cuma güçlü toparlandı; Broadcom ve Micron öndeydi. Ama Dow ve küçük şirketler düşmeye devam etti; piyasa riski genel olarak artırmadı, kararı bu akşamki Oracle bilançosuna bıraktı.",
+      "chain": [
+        "Perşembe satışı aşırı bulundu",
+        "Talep kanıtına geri dönüldü",
+        "Çipler toparlandı",
+        "Geniş piyasa katılmadı"
+      ],
+      "groups": [
+        {
+          "name": "Yapay zekâ çipleri",
+          "tickers": [
+            "AVGO",
+            "MU",
+            "AMD",
+            "NVDA",
+            "SOX"
+          ],
+          "move": "Broadcom +%8,72 · Micron +%6,62 · AMD +%3,15 · Nvidia +%1,56 · SOX +%4,24",
+          "tone": "up",
+          "priced": "Nscale'in finansman sorununun tek şirketle sınırlı kalacağı; Broadcom'un güçlü rehberliğinin yeniden öne çıkması.",
+          "question": "Toparlanma Oracle ve Micron bilançolarına kadar dayanır mı? Belirsiz; iki bilanço da finansman sorusuna cevap verecek.",
+          "flow": "Sert satışın ardından ilk alım genellikle nakdi güçlü, talebi kanıtlanmış isimlere gelir; finansman sorusu çözülürse para sonra borçla büyüyen bulut şirketlerine yayılır.",
+          "counter": "Alım dar tabanlı; perşembe dibi yeniden test edilebilir. Nvidia'daki soruşturma haberleri grubun en büyük ağırlığını sınırlıyor."
+        },
+        {
+          "name": "Borçla büyüyen yapay zekâ bulutu",
+          "tickers": [
+            "ORCL",
+            "MSFT"
+          ],
+          "move": "Oracle +%0,43 · Microsoft −%0,38",
+          "tone": "flat",
+          "priced": "Borçla finanse edilen veri merkezi yatırımının geri dönüşünün belirsizliği; Oracle bilançosu öncesi bekle-gör.",
+          "question": "Oracle'ın sipariş defteri gelire ne hızla dönecek, ne kadar yeni borç ve hisse ihracı gerekecek? Cevap bu akşam.",
+          "counter": "Oracle hissesi son bir yılda çok sert düştüğü için beklenti düşük; sıradan iyi bir bilanço bile güçlü tepki alabilir."
+        },
+        {
+          "name": "Geniş piyasa",
+          "tickers": [
+            "DIA",
+            "IWM"
+          ],
+          "move": "Dow −%0,31 · Russell 2000 −%0,26",
+          "tone": "down",
+          "priced": "Fed'in artırım yolunu koruması ve büyüme kaygısı; alımın yalnızca temaya dönmesi.",
+          "question": "Toparlanma tabana yayılacak mı? Belirsiz; perakende satışlar ve Fed'in tonu belirleyecek.",
+          "counter": "Petrol düşüşü ve gerileyen faiz küçük şirketlerin finansman maliyetini azaltır; faiz düşüşü kalıcı olursa en çok onlar kazanır."
+        }
+      ],
+      "checks": [
+        "Oracle: sipariş defterinin önümüzdeki 12 ayda gelire dönecek kısmı",
+        "Oracle: yatırım harcaması ve finansman planı",
+        "Micron: sipariş görünümü (17 Aralık)",
+        "Çip endeksinin perşembe dibine göre konumu"
+      ],
+      "sources": [
+        {
+          "name": "456x Research (Substack)",
+          "url": "https://456xresearch.substack.com/p/broadcom-closes-869-micron-658-dell"
+        },
+        {
+          "name": "Pomegra (Oracle önizleme)",
+          "url": "https://pomegra.io/news/oracle-q2-fy2027-earnings-can-backlog-calm-ai-fears"
+        },
+        {
+          "name": "CNBC (vadeliler ve haftanın takvimi)",
+          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "Borsa MCP (yfinance)"
+        }
+      ]
+    },
+    {
+      "market": "Türkiye",
+      "trigger": "Haber · Brent düşüşü, 11 Aralık",
+      "title": "Petrol düşüşü Borsa İstanbul'u ikiye böldü: havayolları yukarı, rafineri ve petrokimya aşağı",
+      "summary": "Brent'in sert düşüşü cuma Borsa İstanbul'da hisseleri gelir tablosuna göre ayırdı: yakıtı gider olarak taşıyan THY ve Pegasus günün en çok yükselenleri, petrolü ürün olarak satan Tüpraş ve petrokimya en çok düşenleri oldu. Endeks ise dış satışla ekside kapattı.",
+      "chain": [
+        "Brent sert düştü",
+        "Yakıt maliyeti azalacak",
+        "Havayolları yükseldi",
+        "Rafineri ve petrokimya satıldı"
+      ],
+      "groups": [
+        {
+          "name": "Havayolu ve ulaştırma",
+          "tickers": [
+            "THYAO",
+            "PGSUS",
+            "XULAS"
+          ],
+          "move": "THY +%6,37 · Pegasus +%6,36 · XULAS +%5,88",
+          "tone": "up",
+          "priced": "Yakıt giderinin düşmesiyle marj genişlemesi; gelirlerin büyük kısmı döviz cinsinden olduğu için kur riskine karşı da doğal koruma.",
+          "question": "Petrol bu seviyede kalacak mı? Belirsiz; barış çabasının seyri belirleyici.",
+          "flow": "Petrol düşüşünün sürdüğü dönemlerde para havayollarından sonra genellikle enerji maliyeti yüksek sanayi gruplarına (kimya, cam, çimento) ve cari açık rahatlamasıyla bankalara kayabilir.",
+          "counter": "Yakıt korunması olan şirketler düşüşten gecikmeli yararlanır; petrol düşüşü küresel talep zayıflığının işaretiyse yolcu ve kargo talebi de yavaşlar."
+        },
+        {
+          "name": "Rafineri ve petrokimya",
+          "tickers": [
+            "TUPRS",
+            "PETKM"
+          ],
+          "move": "Tüpraş −%4,44 · kimya-petrol-plastik endeksi −%3,06 (haber aktarımı)",
+          "tone": "down",
+          "priced": "Stok değer kaybı ve ürün fiyatlarının ham petrolle birlikte düşmesi.",
+          "question": "Rafineri marjı (ham petrol ile akaryakıt arasındaki fark) daralacak mı? Belirsiz; ürün fiyatları ham petrolden yavaş düşerse marj genişleyebilir.",
+          "counter": "Rafineri kârını ham petrolün seviyesi değil marj belirler; düşük ham petrol talebi canlandırırsa Tüpraş için ters okuma olumlu olabilir."
+        },
+        {
+          "name": "Bankalar",
+          "tickers": [
+            "XBANK",
+            "GARAN",
+            "AKBNK"
+          ],
+          "move": "XBANK +%0,41 · Garanti +%1,09 · Akbank +%0,71",
+          "tone": "flat",
+          "priced": "Petrol düşüşünün cari açık ve enflasyon görünümüne olumlu etkisi; dış satışta göreli direnç.",
+          "question": "TCMB'nin toplantı özeti ve 2027 metni repo ihalelerine dönüş ya da indirim için sinyal verecek mi? Belirsiz.",
+          "counter": "Küresel satış derinleşirse yabancı en likit hisseler olan bankalardan çıkar; göreli direnç hızla tersine dönebilir."
+        }
+      ],
+      "checks": [
+        "Brent'in savaş öncesi seviyeye uzaklığı",
+        "THY ve Pegasus'un yakıt korunma oranları (faaliyet raporları)",
+        "17 Aralık PPK özetinde enerji riskine yapılan vurgu",
+        "Haftalık yabancı payı ve menkul kıymet istatistikleri"
+      ],
+      "sources": [
+        {
+          "name": "BS Finans",
+          "url": "https://bsfinans.com/thyao-pgsus-ulastirma-brent-dusus-11-aralik-2026/"
+        },
+        {
+          "name": "Paratic",
+          "url": "https://paratic.com/borsa-duserken-havacilik-hisseleri-kanatlandi-thyao-pgsus-tavhl/"
+        },
+        {
+          "name": "Borsa MCP (BIST endeksleri ve hisseler)"
+        }
+      ]
+    }
+  ],
+  "s1": {
+    "mood": "temkinli",
+    "mood_note": "Mod riskten kaçıştan 'temkinli'ye döndü. Korku endeksi geriledi, çipler toparlandı, Asya ve vadeliler bu sabah yükselişte. Ama ralli dar: Dow ve küçük şirketler düştü, S&P 500 üst üste ikinci haftayı sert kayıpla kapattı, kripto korku endeksi aşırı korkuda. Piyasa en kötüsünü fiyatlamayı bıraktı ama iyimserliğe de geçmedi; yönü bu akşamki Oracle bilançosu belirleyecek.",
+    "changes": [
+      {
+        "tag": "DEĞİŞTİ",
+        "tone": "good",
+        "text": "Nasdaq 100 +%1,28 (26.312,85), S&P 500 +%0,28 (7.066,17), Dow −%0,31. SOX +%4,24; Broadcom +%8,72, Micron +%6,62, Nvidia +%1,56."
+      },
+      {
+        "tag": "DEĞİŞTİ",
+        "tone": "bad",
+        "text": "Haftalık: S&P 500 −%3,16, Dow −%3,48, Nasdaq 100 −%2,17, Russell 2000 −%4,57; S&P için üst üste ikinci haftalık kayıp."
+      },
+      {
+        "tag": "YENİ",
+        "tone": "good",
+        "text": "Brent −%6 ile 84,77 $'da kapattı (ağustostan beri en düşük; haftalık ≈−%7,6). ABD Meclisi'nin İran savaşını sınırlayan oylaması barış umudunu artırdı (haber aktarımı). Bu sabah ≈83,8 $."
+      },
+      {
+        "tag": "DEĞİŞTİ",
+        "tone": "good",
+        "text": "10Y %4,88 (−5 bp, iki haftanın dibi); 5Y %4,73, 30Y %5,27. VIX 26,23'ten 23,25'e."
+      },
+      {
+        "tag": "YENİ",
+        "tone": "bad",
+        "text": "Fed: Waller ocak artırımını destekledi; Cook 'yeterince sıkılaştırmadık', Goolsbee 'enflasyonda ilerleme durdu' dedi (haber aktarımı)."
+      },
+      {
+        "tag": "YENİ",
+        "tone": "good",
+        "text": "Senato geçici bütçeyi 82-14 ile geçirdi, Trump cumartesi imzaladı; hükümet 19 Mart'a kadar finanse edildi (haber aktarımı)."
+      },
+      {
+        "tag": "DEĞİŞTİ",
+        "tone": "good",
+        "text": "Asya bu sabah: Nikkei +%2,03, KOSPI +%1,81, TAIEX +%0,95; Hang Seng +%0,33, Şangay yatay. NQ vadelisi ≈+%0,35."
+      },
+      {
+        "tag": "DEĞİŞTİ",
+        "tone": "same",
+        "text": "BIST 100 −%0,59 (10.775,95). THY +%6,37, Pegasus +%6,36, ulaştırma +%5,88; Tüpraş −%4,44, sınai −%2,16. Bankalar +%0,41."
+      },
+      {
+        "tag": "DEĞİŞTİ",
+        "tone": "same",
+        "text": "Bitcoin ≈47.350 $ (dün sabaha göre +%1,5). Spot ETF'ler haftayı ≈+571 mn $ girişle kapattı, altı haftalık çıkış serisi bitti; ama perşembe-cuma ≈−238 mn $ (haber aktarımı)."
+      },
+      {
+        "tag": "DEĞİŞTİ",
+        "tone": "new",
+        "text": "NQ makro rüzgârı 'engel'den 'nötr'e alındı: faiz ve petrol desteğe döndü; Fed'in artırım yolu ve yapay zekâ finansmanı sorusu duruyor."
+      }
+    ],
+    "themes": [
+      {
+        "title": "Barışın olasılığı fiyatlandı",
+        "text": "Petrol barışı değil barış ihtimalini fiyatladı; risk primi eridi, enflasyon beklentisi ve faiz onunla birlikte geriledi."
+      },
+      {
+        "title": "Dar toparlanma",
+        "text": "Alım yalnızca perşembe en çok satılan çiplere geldi; Dow ve küçük şirketler düşmeye devam etti."
+      },
+      {
+        "title": "Sınav Oracle'da",
+        "text": "Yapay zekâ bulutunu borçla büyüten en büyük şirket bu akşam bilanço açıklıyor; finansman sorusunun ilk cevabı."
+      }
+    ]
+  },
+  "s2": {
+    "chain": [
+      "Perşembe satışı aşırı bulundu",
+      "Çipler toparlandı",
+      "Petrol çöktü, enerji satıldı",
+      "Endeks dar yükselişle kapandı"
+    ],
+    "paragraphs": [
+      "Wall Street cuma iki yöne bölündü. Nasdaq 100 çiplerin toparlanmasıyla belirgin yükseldi, S&P 500 hafif artıda kapattı, Dow ise üçüncü gün geriledi. Sektörlerin yarısından biraz fazlası artıda, geri kalanı ekside kapattı. Perşembe hisselerin neredeyse tamamı düşmüştü; cuma tablosu bunun tersi değil, seçici bir alım. Piyasa satışın en sert vurduğu yeri aldı ama genel risk iştahını artırmadı; [[piyasa-genisligi|piyasa genişliği]] zayıf kaldı.",
+      "Çiplerdeki alımın mantığı şu: perşembe satış Nscale'in finansman sorunu yüzünden bütün yapay zekâ zincirine yayılmıştı. Cuma yatırımcı talep tarafındaki kanıta geri döndü. Broadcom, çarşamba akşamı verdiği güçlü rehberliğin ardından perşembe kazancını geri vermişti; cuma bunu fazlasıyla telafi etti. Micron, perşembe açıklayacağı bilanço öncesinde yeniden alıcı buldu. Nvidia daha sınırlı yükseldi; şirketin finansal raporlamasıyla ilgili soruşturmalardan kaynaklanan [[manset-riski|manşet riski]] hâlâ üzerinde.",
+      "Endeksin geri kalanını petrol belirledi. Enerji sektörü ham petrolün sert düşüşüyle en kötü sektör oldu; havayolları ise yakıt maliyetinin düşeceği beklentisiyle yükseldi. Kamu hizmetleri de sert düştü; sebebi haberlerde netleşmedi. Bir olasılık, bu sektörün son dönemde veri merkezlerinin elektrik talebi hikâyesiyle fiyatlanmış olması, ama bu teyit edilmiş değil. İletişim ve teknoloji günün en iyileri oldu.",
+      "Dünle kıyas: perşembe 'Nscale tek şirket mi, bir modelin çatlağı mı' diye sormuştuk. Cuma piyasa ilk cevabı 'şimdilik tek şirket' diye verdi, ama düşük bir inançla: alım dar, haftalık kayıp büyük. Bugün bu soruya yeni bir veri gelecek. Oracle yapay zekâ bulutunu en çok borçla büyüten büyük şirket; bilançoda sipariş defterinin gelire ne hızla döndüğü, harcama planı ve yeni finansman ihtiyacı perşembe sorulan sorunun doğrudan cevabı olacak. Cevap kötü gelirse cuma toparlanması hızla geri verilebilir."
+    ],
+    "sectors": [
+      {
+        "name": "İletişim",
+        "chg": 1.32
+      },
+      {
+        "name": "Teknoloji",
+        "chg": 1.21
+      },
+      {
+        "name": "Tüketici (isteğe bağlı)",
+        "chg": 0.8
+      },
+      {
+        "name": "Sanayi",
+        "chg": 0.66
+      },
+      {
+        "name": "Gayrimenkul",
+        "chg": 0.46
+      },
+      {
+        "name": "Malzeme",
+        "chg": 0.22
+      },
+      {
+        "name": "Sağlık",
+        "chg": -0.1
+      },
+      {
+        "name": "Finans",
+        "chg": -0.66
+      },
+      {
+        "name": "Temel tüketim",
+        "chg": -0.7
+      },
+      {
+        "name": "Kamu hizmetleri",
+        "chg": -2.5
+      },
+      {
+        "name": "Enerji",
+        "chg": -4.81
+      }
+    ]
+  },
+  "s3": {
+    "chain": [
+      "Avrupa ikinci gün geriledi",
+      "Petrol düşüşü enerjiyi vurdu",
+      "Asya çip toparlanmasını izledi",
+      "Japonya ve Kore öncü"
+    ],
+    "cards": [
+      {
+        "label": "STOXX 600",
+        "value": "−0,64%",
+        "sub": "Cuma · 643,67 · haftalık −%1,97",
+        "tone": "down"
+      },
+      {
+        "label": "DAX",
+        "value": "−1,13%",
+        "sub": "Cuma · 25.316",
+        "tone": "down"
+      },
+      {
+        "label": "FTSE 100",
+        "value": "−0,79%",
+        "sub": "Cuma · 10.791 · enerji baskısı",
+        "tone": "down"
+      },
+      {
+        "label": "CAC 40",
+        "value": "−0,37%",
+        "sub": "Cuma · 8.230",
+        "tone": "down"
+      },
+      {
+        "label": "Nikkei 225",
+        "value": "+2,03%",
+        "sub": "Bu sabah · 58.733",
+        "tone": "up"
+      },
+      {
+        "label": "KOSPI",
+        "value": "+1,81%",
+        "sub": "Bu sabah · 5.156 · SK hynix ve Samsung yükselişte (haber aktarımı)",
+        "tone": "up"
+      },
+      {
+        "label": "TAIEX (Tayvan)",
+        "value": "+0,95%",
+        "sub": "Bu sabah · 37.165",
+        "tone": "up"
+      },
+      {
+        "label": "Hang Seng",
+        "value": "+0,33%",
+        "sub": "Bu sabah · 22.300 · Şangay yatay",
+        "tone": "flat"
+      }
+    ],
+    "paragraphs": [
+      "Avrupa cuma ikinci gün düştü ama günün dibinden belirgin toparlanarak kapattı. Sabah, perşembe akşamki ABD satışını ve Asya'daki çöküşü fiyatladı; öğleden sonra ABD'de çipler yükselip petrol düşünce kayıpların bir kısmı geri alındı. Londra'yı enerji devleri aşağı çekti (haber aktarımı). Petrol düşüşü, endeksinde enerji payı yüksek olan İngiltere borsası için kayıp; ama enerji ithal eden Avrupa ekonomileri için orta vadede enflasyon ve büyüme açısından rahatlama demek.",
+      "Asya bu sabah tersine döndü. Japonya ve Kore öncülüğünde, perşembe en çok satılan çip ve yapay zekâ hisseleri alıcı buluyor; SK hynix ve Samsung yükselişte (haber aktarımı). Tayvan daha sınırlı yükseliyor; geçen haftaki kaybın büyüklüğüne göre toparlanma küçük. Hong Kong ve Şangay yine neredeyse yatay: düşüşte olduğu gibi çıkışta da bu bir Çin değil, çip hikâyesi.",
+      "Dünle kıyas: perşembe Asya'daki satışı bir [[yogunlasma|yoğunlaşma]] dersi olarak okumuştuk; aynı yoğunlaşma bugün yukarı yönde çalışıyor. Birkaç çip şirketine bağlı endeksler tek bir iyi ABD seansıyla sert dönebiliyor, bu da toparlanmanın aynı hızla geri verilebileceği anlamına geliyor. Bu hafta perşembe ECB ve İngiltere Merkez Bankası, cuma Japonya Merkez Bankası kararları var. Petrolün düşmesi Avrupa'da enflasyon baskısını azaltıyor; ECB'nin gevşemeye yakın tonunu kolaylaştırabilir."
+    ]
+  },
+  "s4": {
+    "chain": [
+      "Barış olasılığı arttı",
+      "Petrol risk primi eridi",
+      "Enflasyon beklentisi geriledi",
+      "Faiz iki haftanın dibine indi"
+    ],
+    "cards": [
+      {
+        "label": "ABD 10Y",
+        "value": "%4,88",
+        "sub": "Cuma −5 bp · iki haftanın dibi",
+        "tone": "up"
+      },
+      {
+        "label": "ABD 5Y",
+        "value": "%4,73",
+        "sub": "Cuma −4 bp",
+        "tone": "up"
+      },
+      {
+        "label": "ABD 3 aylık bono",
+        "value": "%4,25",
+        "sub": "Yatay",
+        "tone": "flat"
+      },
+      {
+        "label": "Fed politika faizi",
+        "value": "%4,00–4,25",
+        "sub": "Waller ocak artırımını destekliyor (haber aktarımı)",
+        "tone": "down"
+      },
+      {
+        "label": "Dolar endeksi",
+        "value": "105,50",
+        "sub": "Cuma −%0,16 · haftalık ≈+%0,7",
+        "tone": "flat"
+      },
+      {
+        "label": "EUR/USD",
+        "value": "1,0789",
+        "sub": "Bu sabah · dün sabaha göre +0,16%",
+        "tone": "flat"
+      },
+      {
+        "label": "Brent",
+        "value": "83,82 $",
+        "sub": "Vadeli · bu sabah · cuma kapanışı 84,77 $ (−%6,0)",
+        "tone": "up"
+      },
+      {
+        "label": "Ons altın",
+        "value": "3.726 $",
+        "sub": "Vadeli · bu sabah · dün sabaha göre +1,64%",
+        "tone": "up"
+      }
+    ],
+    "paragraphs": [
+      "Petrolün haftalık kaybı yüzde yediyi aştı ve fiyat ağustostan beri en düşük seviyede. Arkada üç etken birleşti: ABD Meclisi'nin oylamasıyla artan barış olasılığı, ABD ham petrol stoklarındaki artış ve Uluslararası Enerji Ajansı'nın arz fazlası tahmini (haber aktarımı). Ama fiyat hâlâ savaş öncesi seviyenin belirgin üzerinde; primin tamamı silinmedi. Hürmüz Boğazı'ndan akış normale dönmedikçe petrol, barış haberlerine iki yönlü sert tepki vermeye devam eder.",
+      "Petrolün düşmesi faizde hemen karşılık buldu. On yıllık faiz iki haftanın en düşük seviyesine indi; tahvil yatırımcısı enerji fiyatlarının önümüzdeki aylarda manşet enflasyonu aşağı çekeceğini fiyatladı. Bu, perşembe 'tahvil sığınak işlevini kaybetti' dediğimiz tablonun ilk kırılması: hisseler yükselirken faiz düştü, yani faiz yeniden hisselere destek veren tarafta. Dikkat edilmesi gereken nokta, bu düşüşü Fed'in değil petrolün getirmesi; Fed üyeleri cuma da artırım yolunu savundu.",
+      "Dolar, yılın en güçlü gününün ardından hafifçe geriledi ama haftayı yükselişle kapattı; bir kaynağa göre 2024'ten beri en uzun yükseliş serisini sürdürüyor (haber aktarımı). Altın bu sabah toparlanıyor, ama perşembe kaybını tamamen geri almış değil. Faizin düşmesi getirisi olmayan metale destek; güçlü dolar ve masada duran Fed artırımları baskı. İkisi şimdilik birbirini dengeliyor.",
+      "Dünle kıyas: perşembe 'izlenecek kanal dolar' demiştik; dolar gücünü korudu ama ivmesini kaybetti. Asıl yeni bilgi petrolden geldi ve hikâyeyi değiştiriyor: enflasyon baskısının dış ayağı zayıflıyor. Bu hafta salı üretici fiyatları ve çarşamba perakende satışlar Fed'in ocak kararını şekillendirecek. Petrolün buradan kalıcı düşüşü, Fed'in artırım yolunu sorgulatacak en güçlü argüman olabilir; ama bunun verilere girmesi aylar alır."
+    ]
+  },
+  "s5": {
+    "chain": [
+      "Petrol sert düştü",
+      "Havayolları yükseldi",
+      "Rafineri ve petrokimya satıldı",
+      "Endeks dış satışla geriledi"
+    ],
+    "cards": [
+      {
+        "label": "BIST 100",
+        "value": "10.775,95",
+        "sub": "Cuma −%0,59 · gün içi 10.662–10.852",
+        "tone": "down"
+      },
+      {
+        "label": "BIST 30",
+        "value": "13.591,05",
+        "sub": "Cuma −%0,45",
+        "tone": "down"
+      },
+      {
+        "label": "Ulaştırma (XULAS)",
+        "value": "36.878,90",
+        "sub": "Cuma +%5,88 · THY ve Pegasus ≈+%6,4",
+        "tone": "up"
+      },
+      {
+        "label": "Banka endeksi (XBANK)",
+        "value": "14.084,57",
+        "sub": "Cuma +%0,41 · göreli direnç",
+        "tone": "flat"
+      },
+      {
+        "label": "Sınai (XUSIN)",
+        "value": "12.703,01",
+        "sub": "Cuma −%2,16 · Tüpraş −%4,44",
+        "tone": "down"
+      },
+      {
+        "label": "USD/TRY",
+        "value": "51,21",
+        "sub": "EUR/TRY 55,27 · Borsa MCP 11 Ara",
+        "tone": "flat"
+      },
+      {
+        "label": "Gram altın",
+        "value": "6.125 TL",
+        "sub": "12 Ara · dün sabaha göre +%0,8",
+        "tone": "up"
+      }
+    ],
+    "paragraphs": [
+      "Borsa İstanbul cuma küresel satışın gecikmeli etkisini yaşadı ve ekside kapattı, ama günün dibinden toparlandı. Endeks rakamının altında petrolün yarattığı keskin bir ayrışma vardı. THY ve Pegasus günün en çok yükselenleri oldu: yakıt, havayollarının en büyük gider kalemlerinden biri ve petrolün düşmesi kâr marjını doğrudan genişletir. Ters tarafta Tüpraş ve petrokimya hisseleri en çok düşenlerdendi (haber aktarımı); rafinerinin stokları ve ürün fiyatları ham petrolle birlikte değer kaybeder.",
+      "Bankalar hafif artıda kapatarak göreli direnç gösterdi; Garanti ve Akbank yükseldi. Dış satış bankalar yerine sanayi ve holdinglere yöneldi: Koç ve Ereğli ekside. Teknoloji endeksi ABD'deki gibi toparlanmadı; Borsa İstanbul'da yapay zekâ zinciri yok, çip toparlanmasının buraya yansıyacağı bir kanal da yok.",
+      "Dünle kıyas: perşembe 'dış satış bugünün sınavı, bankalar göreli dirençli kalır' demiştik; iki tahmin de tuttu. Ama günün hikâyesini petrol yazdı. Türkiye için petrol düşüşünün etkisi hisselerle sınırlı değil: ülke enerjisinin büyük kısmını ithal ediyor, petrolün düşmesi cari açığı ve enflasyonun enerji kalemini rahatlatır. TCMB'nin perşembe karar metninde vurguladığı 'enerji kaynaklı yukarı yönlü risk' bir gün sonra kendiliğinden azaldı.",
+      "Kur sakin, gram altın onsla birlikte toparlanıyor. TCMB'nin aralık Piyasa Katılımcıları Anketi'nde yıl sonu enflasyon beklentisi hafifçe geriledi, büyüme beklentileri ise aşağı çekildi (haber aktarımı). Bu hafta perşembe PPK toplantı özeti, cuma TCMB'nin 2027 Para Politikası Metni geliyor; haftalık repo ihalelerine dönüş sorusunun cevabı bu metinlerde aranacak."
+    ]
+  },
+  "s6": {
+    "paragraph": "Bugün ABD'de önemli bir veri yok; günün olayı ABD kapanışından sonra gelecek Oracle bilançosu (gece yarısı TSİ civarı, saat teyitsiz). Yapay zekâ bulutunu borçla büyüten en büyük şirketin sipariş defteri, harcama planı ve finansman ihtiyacı, perşembe başlayan satışın haklı olup olmadığını tartacak. Hafta yoğun: salı ABD üretici fiyatları, çarşamba perakende satışlar ve öncü PMI'lar, perşembe ECB, İngiltere Merkez Bankası, TCMB toplantı özeti ve Micron bilançosu, cuma Japonya Merkez Bankası ve TCMB'nin 2027 para politikası metni.",
+    "today": [
+      {
+        "time": "10:00",
+        "title": "BIST açılışı",
+        "detail": "Asya'daki toparlanma ve petrol düşüşü sonrası ilk tepki",
+        "impact": "mid"
+      },
+      {
+        "time": "11:00",
+        "title": "Avrupa açılışı",
+        "detail": "Seans · enerji hisselerinde baskı sürüyor mu",
+        "impact": "session"
+      },
+      {
+        "time": "17:30",
+        "title": "ABD açılışı",
+        "detail": "Çip toparlanması ikinci gün sürüyor mu",
+        "impact": "high"
+      },
+      {
+        "time": "18:00",
+        "title": "BIST kapanışı",
+        "detail": "Seans",
+        "impact": "session"
+      },
+      {
+        "time": "00:05",
+        "title": "Oracle bilançosu (kapanış sonrası)",
+        "detail": "Saat teyitsiz · sipariş defteri, harcama ve finansman planı",
+        "impact": "high"
+      }
+    ],
+    "week": [
+      {
+        "when": "Sal 15 Ara · 16:30",
+        "title": "ABD ÜFE (Kasım)",
+        "expect": "Önceki aylık %0,3; bir kaynak aylık düşüş bekliyor (haber aktarımı)"
+      },
+      {
+        "when": "Çar 16 Ara · 16:30",
+        "title": "ABD perakende satışlar (Kasım) · öncü PMI'lar",
+        "expect": "Önceki aylık %0,2; İngiltere TÜFE de aynı gün"
+      },
+      {
+        "when": "Per 17 Ara",
+        "title": "ECB ve İngiltere Merkez Bankası kararları · TCMB PPK özeti",
+        "expect": "Petrol düşüşü ECB'nin gevşemeye yakın tonunu kolaylaştırabilir"
+      },
+      {
+        "when": "Per 17 Ara · kapanış sonrası",
+        "title": "Micron bilançosu",
+        "expect": "Yapay zekâ bellek talebi ve sipariş görünümü"
+      },
+      {
+        "when": "Cum 18 Ara",
+        "title": "Japonya Merkez Bankası kararı · TCMB 2027 Para Politikası Metni",
+        "expect": "BoJ'da artırım masada (haber aktarımı)"
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "ORCL",
+        "when": "14 Ara"
+      },
+      {
+        "ticker": "MU",
+        "when": "17 Ara"
+      }
+    ]
+  },
+  "s7": {
+    "likely": "En olası senaryo: Gün içinde çip toparlanması temkinli biçimde sürer, ama piyasa asıl kararını akşamki Oracle bilançosuna bırakır ve hacim düşük kalır. Petrol düşük seyrettikçe faiz baskısı hafif kalır; bu teknolojiye destek. Borsa İstanbul'da havayolu-rafineri ayrışması sürer, endeks yönünü dış piyasadan alır.",
+    "alternative": "Alternatif: Oracle sipariş defterinin gelire dönüşünde yavaşlık ya da beklenenden büyük yeni borç ihtiyacı gösterirse, perşembe Nscale'le başlayan finansman hikâyesi ikinci ve daha büyük bir dalgaya dönüşür; borçla büyüyen bulut şirketleri ve çipler yeniden satılır. Ters yönde: güçlü sipariş dönüşümü ve net bir finansman planı cuma başlayan toparlanmayı genişletir. Petrol tarafında barış çabasına dair olumsuz bir haber, risk primini hızla geri getirebilir.",
+    "signal": "İzlenecek tek sinyal: Oracle'ın harcama planı ile finansman planının birbirini tutup tutmadığı, yani yatırımın ne kadarının yeni borç ve hisse ihracıyla karşılanacağı. Piyasa artık talebin varlığına değil, bu talebin kimin parasıyla karşılandığına bakıyor.",
+    "views": {
+      "topic": "Yapay zekâ satışı aşırı mı, yoksa finansman sorunu daha yeni mi başlıyor? Oracle sınavı",
+      "bull": [
+        {
+          "text": "Son satış sert ama panik değil; piyasa şirketlerin güçlü sonuçlarını göz ardı etti.",
+          "who": "Capital Research, Corey Johnson (haber aktarımı)",
+          "url": "https://www.tokenpost.com/news/investing/74287"
+        },
+        {
+          "text": "Yapay zekâ hisselerindeki düzeltme aşırı; fiyat ile değer arasındaki en geniş fark Oracle'da.",
+          "who": "HSBC hisse stratejisi ekibi (haber aktarımı, kasım)",
+          "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/11/63237574/hsbc-ai-stocks-buy-dip-oracle-alphabet-vertiv-ge-vernova"
+        },
+        {
+          "text": "Hiper ölçekli bulut şirketlerinin 2027-2028 harcama tahmini korunuyor; düşüş alım fırsatı.",
+          "who": "Morgan Stanley (haber aktarımı)",
+          "url": "https://investinglive.com/stocks/morgan-stanley-says-buy-the-ai-dip-sees-3-4-trillion-in-hyperscaler-spending-through-2028/"
+        }
+      ],
+      "bear": [
+        {
+          "text": "OpenAI hedeflediği finansmanın yalnızca yarısını toplayabildi; Oracle'ın sipariş defterindeki büyük müşterinin ödeme gücü sorgulanmalı.",
+          "who": "Capital Research, Corey Johnson (haber aktarımı)",
+          "url": "https://www.tokenpost.com/news/investing/74287"
+        },
+        {
+          "text": "Merkez bankası tarafında değişim olmadan yapay zekâ düzeltmesi sürebilir; sermaye maliyeti yüksek.",
+          "who": "Goldman Sachs, Christian Mueller-Glissmann (haber aktarımı, kasım)",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-25/goldman-strategist-says-it-s-too-early-to-buy-the-ai-selloff"
+        },
+        {
+          "text": "Fed ocakta artırım yapmalı; enflasyon %2'nin üzerinde kalırsa 2027'de birkaç artırım daha gerekebilir.",
+          "who": "Fed Guvernörü Christopher Waller (haber aktarımı)",
+          "url": "https://www.kucoin.com/news/flash/fed-governor-waller-supports-january-rate-hike-amid-trump-s-demand-for-cuts"
+        }
+      ],
+      "split": "İki taraf aynı veriye farklı yerden bakıyor. Boğalar değerlemeye ve bugünkü sipariş defterine bakıyor: fiyatlar düştü, talep sağlam. Ayılar siparişlerin arkasındaki müşterinin parasına ve sermaye maliyetine bakıyor: sipariş defteri ancak müşteri ödeyebilirse gelire dönüşür, Fed artırım yaparken bu daha zor. Hakem bu akşam Oracle'ın sipariş defterinin önümüzdeki yıl ne kadarının gelire döneceği ve yeni borç ihtiyacı; perşembe Micron'un sipariş görünümü ikinci veri. Not: Bigdata.com kredisi bittiği için görüşler web aramasından derlendi; bazıları kasım tarihli."
+    }
+  },
+  "s8": {
+    "concept": "jeopolitik-risk-primi",
+    "title": "Jeopolitik risk primi: petrol neden barış gelmeden düştü?",
+    "paragraphs": [
+      "Jeopolitik risk primi, bir varlığın fiyatına savaş, yaptırım ya da ablukanın arzı kesme ihtimali nedeniyle eklenen kısımdır. Petrolde bu prim, bugünkü arz ve talebin haklı çıkaracağı fiyat ile piyasada oluşan fiyat arasındaki farktır. Alıcı, yarın arzın kesilmesi ihtimaline karşı bugünden fazladan öder; bir tür sigorta parası.",
+      "Bu primin özelliği olasılığa bağlı olmasıdır. Savaş sürse bile barış ihtimali artarsa prim erir. Cuma tam olarak bu yaşandı: ABD Temsilciler Meclisi'nin İran savaşını Kongre onayına bağlayan kararı bağlayıcı değildi ve çatışmayı bitirmedi, ama barış olasılığını artırdı. Brent tek günde yüzde altı düştü. Yine de fiyat savaş öncesi seviyenin belirgin üzerinde; primin tamamı silinmedi.",
+      "Prim eridiğinde etki zincirleme yayılır. Petrol düşer, manşet enflasyon beklentisi geriler, uzun vadeli faiz iner; enerji hisseleri satılırken yakıtı gider kalemi olan havayolları yükselir. Türkiye gibi enerji ithalatçısı ülkelerde cari açık ve enflasyon görünümü rahatlar. Cuma bunların hepsi aynı gün görüldü: Wall Street'te enerji en kötü sektör, United en çok yükselen hisse; Borsa İstanbul'da THY ve Pegasus en çok yükselen, Tüpraş en çok düşenlerden.",
+      "Bunu piyasada nasıl okursun: Jeopolitik bir haberle sert hareket eden emtiada önce sor: arz fiilen değişti mi, yoksa yalnızca olasılık mı? Fiziksel arz değişmediyse hareket primin şişmesi ya da erimesidir ve ters yönde aynı hızla dönebilir; tek bir olumsuz açıklama primi geri getirir. Primin ne kadarının kaldığını görmek için fiyatı savaş öncesi seviyeyle karşılaştır. Bu primin varlığı, [[risk-primi|risk primi]] kavramının emtiadaki karşılığıdır."
+    ],
+    "rule": "Jeopolitik haberle hareket eden petrolde arz mı değişti, olasılık mı diye sor: yalnızca olasılık değiştiyse hareket primdir ve ilk ters haberde geri döner. Savaş öncesi fiyat, primin ne kadarının kaldığını gösterir."
+  },
+  "news": [
+    {
+      "date": "11 Ara",
+      "region": "ABD",
+      "title": "Nasdaq 100 +%1,28, S&P 500 +%0,28, Dow −%0,31; S&P haftalık −%3,16",
+      "why": "Çipler toparlandı ama alım dar; üst üste ikinci haftalık kayıp."
+    },
+    {
+      "date": "11 Ara",
+      "region": "Emtia",
+      "title": "Brent −%6 ile 84,77 $; ağustostan beri en düşük",
+      "why": "ABD Meclisi'nin İran savaşını sınırlayan oylaması barış olasılığını artırdı (haber aktarımı)."
+    },
+    {
+      "date": "11 Ara",
+      "region": "ABD",
+      "title": "Broadcom +%8,7, Micron +%6,6, çip endeksi +%4,2",
+      "why": "Perşembe satılan çipler, piyasa talep kanıtına geri dönünce alıcı buldu."
+    },
+    {
+      "date": "11 Ara",
+      "region": "ABD",
+      "title": "United +%10,8 ile S&P 500'ün en çok kazananı; enerji sektörü −%4,8",
+      "why": "Petrol düşüşü sektörleri gider ve gelir tarafına göre ikiye böldü."
+    },
+    {
+      "date": "11 Ara",
+      "region": "ABD",
+      "title": "Waller ocak artırımını destekledi; Cook ve Goolsbee de sert tonda",
+      "why": "Fed tarafında rahatlama yok; faizi düşüren petrol oldu (haber aktarımı)."
+    },
+    {
+      "date": "11-12 Ara",
+      "region": "ABD",
+      "title": "Senato geçici bütçeyi geçirdi, Trump imzaladı; hükümet 19 Mart'a kadar finanse",
+      "why": "Hükümet kapanması riski takvimden düştü."
+    },
+    {
+      "date": "14 Ara",
+      "region": "Asya",
+      "title": "Nikkei ≈+%2, KOSPI ≈+%1,8; çip hisseleri toparlanıyor",
+      "why": "Perşembeki çöküşün bir kısmı geri alınıyor."
+    },
+    {
+      "date": "11 Ara",
+      "region": "Türkiye",
+      "title": "THY ve Pegasus +%6,4, Tüpraş −%4,4; BIST 100 −%0,59",
+      "why": "Petrol düşüşü Borsa İstanbul'da da havayolu ile rafineriyi ayırdı."
+    },
+    {
+      "date": "11 Ara",
+      "region": "Türkiye",
+      "title": "TCMB anketi: yıl sonu enflasyon beklentisi %29,93'e geriledi; 2027 büyüme beklentisi %3,8",
+      "why": "Enflasyon beklentisi yavaş iyileşiyor, büyüme tahminleri aşağı (haber aktarımı)."
+    },
+    {
+      "date": "12 Ara",
+      "region": "Kripto",
+      "title": "Spot Bitcoin ETF'leri haftayı ≈+571 mn $ girişle kapattı; altı haftalık çıkış serisi bitti",
+      "why": "Giriş haftanın başında yoğunlaştı; perşembe-cuma çıkış oldu (haber aktarımı)."
+    }
+  ],
+  "faizler": {
+    "kpis": [
+      {
+        "label": "ABD 2 yıllık",
+        "value": "%4,74",
+        "sub": "Haber aktarımı · cuma",
+        "tone": "flat"
+      },
+      {
+        "label": "ABD 10 yıllık",
+        "value": "%4,88",
+        "sub": "Cuma −5 bp · iki haftanın dibi",
+        "tone": "up"
+      },
+      {
+        "label": "5 yıllık",
+        "value": "%4,73",
+        "sub": "Cuma −4 bp",
+        "tone": "up"
+      },
+      {
+        "label": "30 yıllık",
+        "value": "%5,27",
+        "sub": "Cuma −4 bp",
+        "tone": "up"
+      }
+    ],
+    "curve": [
+      {
+        "tenor": "2Y",
+        "now": 4.74,
+        "m1": 4.74
+      },
+      {
+        "tenor": "5Y",
+        "now": 4.73,
+        "m1": 4.89
+      },
+      {
+        "tenor": "10Y",
+        "now": 4.88,
+        "m1": 5.09
+      },
+      {
+        "tenor": "30Y",
+        "now": 5.27,
+        "m1": 5.43
+      }
+    ],
+    "curve_note": "Eğri cuma bütün vadelerde aşağı kaydı ve bu kez sebep net: petrol. Brent'in sert düşüşü enflasyon beklentisini aşağı çekti, on yıllık faiz iki haftanın en düşük seviyesine indi. Perşembeki tablodan farkı şu: hisseler yükselirken faiz düştü, yani tahvil yeniden hisselere destek veren tarafta. Kısa vade ise Fed'in artırım yoluna bağlı kaldı. Beş, on ve otuz yıllık değerler cuma kapanışı (Borsa MCP); iki yıllık değer haber aktarımı; bir ay önceki değerler önceki dosyadan.",
+    "fed": {
+      "rate": "%4,00 – 4,25",
+      "rate_note": "9 Aralık'ta +25 bp. 2027 sonu medyan tahmini %4,625: iki artırım daha. Waller ocak artırımını destekledi; Cook 'yeterince sıkılaştırmadık', Goolsbee 'enflasyonda ilerleme durdu' dedi (haber aktarımı).",
+      "next_meeting": "26-27 Ocak 2027 (kaynaklar arasında tarih farkı var)",
+      "pricing": "Bir kaynağa göre piyasa ocak artırımına ≈%73,5, bir diğerine göre ≈%80 olasılık veriyor; Goldman bir sonraki artırımı mart ayında bekliyor (haber aktarımı). 3 aylık bono %4,25.",
+      "paragraph": "Fed üyeleri cuma aynı yönde konuştu. Waller ocakta bir artırımı desteklediğini ve aralıkta yarım puan yerine çeyrek puanı, piyasa ocak artırımını zaten beklediği için tercih ettiklerini söyledi; Cook sıkılaştırmanın yeterli olmadığını, Goolsbee enflasyondaki ilerlemenin durduğunu vurguladı (haber aktarımı). Buna rağmen faiz düştü, çünkü tahvil piyasası o gün Fed'den çok petrole baktı. Bu ayrışma uzun sürmez: ya petrol düşüşü önümüzdeki enflasyon verilerine yansır ve Fed tonunu yumuşatır, ya da Fed çekirdek enflasyonda ısrar eder ve faiz yeniden yükselir. Salı üretici fiyatları bu yarışın ilk verisi."
+    },
+    "speakers": [
+      {
+        "when": "14 Ara (kapanış sonrası)",
+        "who": "Oracle bilançosu"
+      },
+      {
+        "when": "15 Ara 16:30",
+        "who": "ABD ÜFE (Kasım)"
+      },
+      {
+        "when": "16 Ara 16:30",
+        "who": "ABD perakende satışlar (Kasım) · öncü PMI"
+      },
+      {
+        "when": "17 Ara",
+        "who": "ECB ve İngiltere Merkez Bankası kararları"
+      },
+      {
+        "when": "18 Ara",
+        "who": "Japonya Merkez Bankası kararı"
+      }
+    ],
+    "nq_note": "On yıllık faizin petrolle birlikte gerilemesi NQ için yeniden destek: perşembe çalışmayan dengeleyici cuma geri döndü. Ama bu destek Fed'den değil petrolden geliyor; salı üretici fiyatları ya da Fed konuşmaları faizi yeniden yüzde beşe doğru iterse destek hızla kaybolur."
+  },
+  "kuresel": {
+    "groups": [
+      {
+        "name": "Hisse senetleri",
+        "unit": "pct",
+        "rows": [
+          {
+            "name": "S&P 500",
+            "d1": 0.28,
+            "w1": -3.16,
+            "m1": -7.73,
+            "ytd": 3.22
+          },
+          {
+            "name": "Nasdaq 100",
+            "d1": 1.28,
+            "w1": -2.17,
+            "m1": -9.85,
+            "ytd": 4.19
+          },
+          {
+            "name": "Dow Jones",
+            "d1": -0.31,
+            "w1": -3.48,
+            "m1": -5.78,
+            "ytd": 1.92
+          },
+          {
+            "name": "Russell 2000",
+            "d1": -0.26,
+            "w1": -4.57,
+            "m1": -2.63,
+            "ytd": 6.75
+          },
+          {
+            "name": "STOXX 600",
+            "d1": -0.64,
+            "w1": -1.97,
+            "m1": -0.15,
+            "ytd": 8.58
+          },
+          {
+            "name": "FTSE 100",
+            "d1": -0.79,
+            "w1": -1.69,
+            "m1": -0.82,
+            "ytd": 8.66
+          },
+          {
+            "name": "Nikkei 225",
+            "d1": 2.03,
+            "w1": -2.02,
+            "m1": -9.63,
+            "ytd": 17.28
+          },
+          {
+            "name": "Hang Seng",
+            "d1": 0.33,
+            "w1": 0.12,
+            "m1": -9.37,
+            "ytd": -14.49
+          },
+          {
+            "name": "KOSPI",
+            "d1": 1.81,
+            "w1": -1.63,
+            "m1": -9.39,
+            "ytd": 21.88
+          },
+          {
+            "name": "TAIEX (Tayvan)",
+            "d1": 0.95,
+            "w1": -9.27,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "Türkiye (TUR ETF, $)",
+            "d1": 0.38,
+            "w1": null,
+            "m1": null,
+            "ytd": null
+          }
+        ]
+      },
+      {
+        "name": "ABD tahvil faizleri",
+        "unit": "bp",
+        "rows": [
+          {
+            "name": "2 yıllık (haber aktarımı)",
+            "d1": null,
+            "w1": null,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "5 yıllık",
+            "d1": -4,
+            "w1": -10,
+            "m1": -15,
+            "ytd": null
+          },
+          {
+            "name": "10 yıllık",
+            "d1": -5,
+            "w1": -12,
+            "m1": -21,
+            "ytd": null
+          },
+          {
+            "name": "30 yıllık",
+            "d1": -4,
+            "w1": -10,
+            "m1": -17,
+            "ytd": null
+          }
+        ]
+      },
+      {
+        "name": "Emtia",
+        "unit": "pct",
+        "rows": [
+          {
+            "name": "Brent",
+            "d1": -5.06,
+            "w1": -7.64,
+            "m1": null,
+            "ytd": 32.93
+          },
+          {
+            "name": "Altın",
+            "d1": 1.64,
+            "w1": -1.87,
+            "m1": null,
+            "ytd": -16.05
+          },
+          {
+            "name": "Gümüş",
+            "d1": -1.04,
+            "w1": -3.29,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "Bakır",
+            "d1": -0.68,
+            "w1": -1.17,
+            "m1": null,
+            "ytd": null
+          }
+        ]
+      },
+      {
+        "name": "Döviz ve kripto",
+        "unit": "pct",
+        "rows": [
+          {
+            "name": "USD/TRY",
+            "d1": 0.22,
+            "w1": null,
+            "m1": null,
+            "ytd": 19.09
+          },
+          {
+            "name": "EUR/USD",
+            "d1": 0.16,
+            "w1": -0.76,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "Dolar endeksi",
+            "d1": -0.16,
+            "w1": 0.73,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "Bitcoin",
+            "d1": 1.55,
+            "w1": -0.12,
+            "m1": -37.05,
+            "ytd": -45.9
+          }
+        ]
+      }
+    ],
+    "note": "ABD ve Avrupa satırları cuma (11 Aralık) kapanışı; Asya bu sabahki değer (≈07:00 TSİ, günlük: cuma kapanışına göre). Haftalık değişim ABD ve Avrupa için 4 Aralık kapanışına, Asya için 4 Aralık kapanışından bu sabaha; aylık ve yılbaşı değişimleri önceki dosyadan zincirlenerek hesaplandı (yaklaşık). Tahvil değişimleri cuma kapanışı (Borsa MCP); haftalık 7 Aralık kapanışına, aylık önceki dosyadan zincirleme. Brent ve altın vadelilerinin bu sabahki değeri 11 Aralık sabahına, gümüş ve bakır önceki kapanışa göre; emtia ve döviz haftalıkları 8 Aralık kapanışına göre. Tablonun mesajı: perşembeki satışın bir kısmı geri alındı ama haftalık kayıplar büyük; petrol çöktü, faiz geriledi, dolar yerinde, Asya bu sabah toparlanıyor."
+  },
+  "turkiye": {
+    "kpis": [
+      {
+        "label": "BIST 100",
+        "value": "10.775,95",
+        "sub": "Cuma −%0,59 · ulaştırma ile rafineri ayrıştı",
+        "tone": "down"
+      },
+      {
+        "label": "BIST 30",
+        "value": "13.591,05",
+        "sub": "Cuma −%0,45",
+        "tone": "down"
+      },
+      {
+        "label": "Banka endeksi (XBANK)",
+        "value": "14.084,57",
+        "sub": "Cuma +%0,41 · göreli direnç",
+        "tone": "flat"
+      },
+      {
+        "label": "USD/TRY",
+        "value": "51,21",
+        "sub": "Borsa MCP 11 Ara · yılbaşından ≈+%19,1",
+        "tone": "down"
+      },
+      {
+        "label": "EUR/TRY",
+        "value": "55,27",
+        "sub": "Borsa MCP 11 Ara",
+        "tone": "flat"
+      },
+      {
+        "label": "Gram altın",
+        "value": "6.125 TL",
+        "sub": "Borsa MCP 12 Ara · +%0,8",
+        "tone": "up"
+      },
+      {
+        "label": "Politika faizi",
+        "value": "%36,00",
+        "sub": "10 Ara sabit · koridor %34,5–39",
+        "tone": "flat"
+      },
+      {
+        "label": "TÜFE (yıllık)",
+        "value": "%30,08",
+        "sub": "Kasım · aylık %1,11 (beklenti %1,13) · Ekim %29,77",
+        "tone": "down"
+      },
+      {
+        "label": "Çekirdek TÜFE (B, yıllık)",
+        "value": "%28,17",
+        "sub": "Kasım · aylık %1,04",
+        "tone": "flat"
+      },
+      {
+        "label": "İSO imalat PMI",
+        "value": "46,8",
+        "sub": "Kasım · önceki 47,3 · nisandan beri en düşük",
+        "tone": "down"
+      }
+    ],
+    "reading": {
+      "headline": "Petrol düşüşü Borsa İstanbul'da kazananı ve kaybedeni ayırdı; Türkiye için asıl kazanç hisselerden çok makroda",
+      "paragraphs": [
+        "Cuma Borsa İstanbul küresel satışın gecikmeli etkisini yaşadı ve ekside kapattı. Ama endeks rakamı günün hikâyesini anlatmıyor. Brent'in sert düşüşü hisseleri gider tablosuna göre ayırdı: yakıtı gider olarak taşıyan THY ve Pegasus günün en çok yükselenleri, petrolü ürün olarak satan Tüpraş ve petrokimya en çok düşenleri oldu. Bankalar hafif artıda kalarak dış satışa direndi; perşembe beklediğimiz göreli direnç geldi.",
+        "Türkiye için petrolün anlamı hisse fiyatlarından büyük. Ülke enerjisinin büyük kısmını ithal ediyor; petrol fiyatı cari açığın ve enflasyonun en önemli dış girdilerinden biri. TCMB perşembe karar metninde enerji kaynaklı yukarı yönlü riskleri vurgulamıştı; bir gün sonra bu riskin bir kısmı kendiliğinden azaldı. Petrol bu seviyelerde kalırsa önümüzdeki ayların enflasyonunda akaryakıt kalemi baskı yerine rahatlama sağlar ve [[ortulu-sikilasma|örtülü sıkılaşmanın]] gevşetilmesi için zemin genişler.",
+        "Beklentiler de yavaş iyileşiyor. TCMB'nin aralık anketinde yıl sonu enflasyon beklentisi hafifçe geriledi, ama büyüme beklentileri aşağı çekildi (haber aktarımı). Bu ikili tablo, sıkı para politikasının işlediğini ama faturasının büyümeye kesildiğini gösteriyor; imalat PMI'ı nisandan beri en düşük seviyede.",
+        "Bu hafta iki metin önemli: perşembe PPK toplantı özeti ve cuma TCMB'nin 2027 Para Politikası Metni. Piyasanın sorusu aynı: haftalık repo ihalelerine ne zaman dönülecek? Petroldeki düşüş kalıcı olursa bu soruya erken cevap gelme ihtimali artar. Ama karar metnindeki temkinli dil, TCMB'nin tek haftalık bir petrol hareketine dayanarak adım atmayacağını gösteriyor; belirsiz."
+      ]
+    },
+    "bist": {
+      "title": "BIST100 · son 7 ay (haftalık kapanış, son noktalar günlük, son nokta 11 Aralık kapanışı)",
+      "change_label": "7 ayda −%25,39",
+      "tone": "down",
+      "highlight": {
+        "from": "11 Eyl",
+        "label": "16 Eyl fon krizi"
+      },
+      "points": [
+        {
+          "d": "30 Nis",
+          "v": 14442.56
+        },
+        {
+          "d": "8 May",
+          "v": 15062.65
+        },
+        {
+          "d": "15 May",
+          "v": 14367.6
+        },
+        {
+          "d": "22 May",
+          "v": 13808.2
+        },
+        {
+          "d": "26 May",
+          "v": 13662.75
+        },
+        {
+          "d": "5 Haz",
+          "v": 13694.19
+        },
+        {
+          "d": "12 Haz",
+          "v": 13938.48
+        },
+        {
+          "d": "19 Haz",
+          "v": 14734.5
+        },
+        {
+          "d": "26 Haz",
+          "v": 14274.02
+        },
+        {
+          "d": "3 Tem",
+          "v": 14417.91
+        },
+        {
+          "d": "10 Tem",
+          "v": 14321.19
+        },
+        {
+          "d": "17 Tem",
+          "v": 13981.05
+        },
+        {
+          "d": "24 Tem",
+          "v": 13943.87
+        },
+        {
+          "d": "31 Tem",
+          "v": 13458.1
+        },
+        {
+          "d": "7 Ağu",
+          "v": 13779.39
+        },
+        {
+          "d": "14 Ağu",
+          "v": 14172.26
+        },
+        {
+          "d": "21 Ağu",
+          "v": 14514.82
+        },
+        {
+          "d": "28 Ağu",
+          "v": 14641.56
+        },
+        {
+          "d": "4 Eyl",
+          "v": 14012.42
+        },
+        {
+          "d": "11 Eyl",
+          "v": 14467.25
+        },
+        {
+          "d": "18 Eyl",
+          "v": 13284.42
+        },
+        {
+          "d": "25 Eyl",
+          "v": 12899.35
+        },
+        {
+          "d": "2 Eki",
+          "v": 12270.18
+        },
+        {
+          "d": "9 Eki",
+          "v": 12265.98
+        },
+        {
+          "d": "13 Eki",
+          "v": 12250.68
+        },
+        {
+          "d": "14 Eki",
+          "v": 12118.29
+        },
+        {
+          "d": "15 Eki",
+          "v": 12094.08
+        },
+        {
+          "d": "16 Eki",
+          "v": 11721.72
+        },
+        {
+          "d": "19 Eki",
+          "v": 11430.14
+        },
+        {
+          "d": "20 Eki",
+          "v": 11797.7
+        },
+        {
+          "d": "21 Eki",
+          "v": 11577.12
+        },
+        {
+          "d": "22 Eki",
+          "v": 11220.37
+        },
+        {
+          "d": "27 Eki",
+          "v": 11151.03
+        },
+        {
+          "d": "28 Eki",
+          "v": 11165.44
+        },
+        {
+          "d": "30 Eki",
+          "v": 10759.56
+        },
+        {
+          "d": "2 Kas",
+          "v": 10961.67
+        },
+        {
+          "d": "3 Kas",
+          "v": 11023.55
+        },
+        {
+          "d": "4 Kas",
+          "v": 11478.13
+        },
+        {
+          "d": "5 Kas",
+          "v": 11333.27
+        },
+        {
+          "d": "6 Kas",
+          "v": 11482.6
+        },
+        {
+          "d": "9 Kas",
+          "v": 11712.67
+        },
+        {
+          "d": "10 Kas",
+          "v": 11661.86
+        },
+        {
+          "d": "11 Kas",
+          "v": 11666.42
+        },
+        {
+          "d": "12 Kas",
+          "v": 11811.19
+        },
+        {
+          "d": "13 Kas",
+          "v": 11842.82
+        },
+        {
+          "d": "16 Kas",
+          "v": 11841.81
+        },
+        {
+          "d": "17 Kas",
+          "v": 11661.0
+        },
+        {
+          "d": "18 Kas",
+          "v": 11477.41
+        },
+        {
+          "d": "19 Kas",
+          "v": 11400.09
+        },
+        {
+          "d": "20 Kas",
+          "v": 11131.32
+        },
+        {
+          "d": "23 Kas",
+          "v": 11104.38
+        },
+        {
+          "d": "24 Kas",
+          "v": 10965.93
+        },
+        {
+          "d": "25 Kas",
+          "v": 10655.74
+        },
+        {
+          "d": "26 Kas",
+          "v": 10743.11
+        },
+        {
+          "d": "27 Kas",
+          "v": 10977.01
+        },
+        {
+          "d": "30 Kas",
+          "v": 10944.88
+        },
+        {
+          "d": "1 Ara",
+          "v": 11140.63
+        },
+        {
+          "d": "2 Ara",
+          "v": 11107.58
+        },
+        {
+          "d": "3 Ara",
+          "v": 10888.2
+        },
+        {
+          "d": "4 Ara",
+          "v": 10922.46
+        },
+        {
+          "d": "7 Ara",
+          "v": 10692.37
+        },
+        {
+          "d": "8 Ara",
+          "v": 10665.3
+        },
+        {
+          "d": "9 Ara",
+          "v": 10812.17
+        },
+        {
+          "d": "10 Ara",
+          "v": 10839.46
+        },
+        {
+          "d": "11 Ara",
+          "v": 10775.95
+        }
+      ]
+    },
+    "sectors": [
+      {
+        "name": "Ulaştırma (XULAS)",
+        "chg": 5.88
+      },
+      {
+        "name": "Banka (XBANK)",
+        "chg": 0.41
+      },
+      {
+        "name": "Mali (XUMAL)",
+        "chg": 0.21
+      },
+      {
+        "name": "GYO (XGMYO)",
+        "chg": -0.03
+      },
+      {
+        "name": "Holding (XHOLD)",
+        "chg": -0.23
+      },
+      {
+        "name": "Teknoloji (XUTEK)",
+        "chg": -0.31
+      },
+      {
+        "name": "BIST 30",
+        "chg": -0.45
+      },
+      {
+        "name": "Elektrik (XELKT)",
+        "chg": -0.75
+      },
+      {
+        "name": "Sınai (XUSIN)",
+        "chg": -2.16
+      }
+    ],
+    "sectors_note": "Cuma ayrışma belirgindi ve tek bir nedeni vardı: petrol. Ulaştırma THY ve Pegasus ile günün açık ara en çok kazananıydı; sınai endeksi Tüpraş ve Ereğli'nin düşüşüyle en çok kaybettiren oldu. Bankalar ve mali endeks hafif artıda kalarak dış satışa direndi; holdingler Koç'un düşüşüyle hafif ekside. Teknoloji ve GYO neredeyse yatay. Dağılım, satışın bankalara değil sanayi ve holdinglere yöneldiğini, alımın ise petrol hikâyesine odaklandığını gösteriyor.",
+    "cpi": {
+      "last": "%30,08",
+      "labels": [
+        "Kas 25",
+        "Ara 25",
+        "Oca 26",
+        "Şub 26",
+        "Mar 26",
+        "Nis 26",
+        "May 26",
+        "Haz 26",
+        "Tem 26",
+        "Ağu 26",
+        "Eyl 26",
+        "Eki 26",
+        "Kas 26"
+      ],
+      "values": [
+        31.07,
+        30.89,
+        30.65,
+        31.53,
+        30.87,
+        32.37,
+        32.61,
+        32.11,
+        31.75,
+        31.51,
+        29.73,
+        29.77,
+        30.08
+      ],
+      "note": "Yıllık enflasyon bir yılda yaklaşık bir puan düştü, ama son üç ayda yeniden yüzde otuz civarında sıkıştı. Kasım'da aylık hız ekime göre belirgin yavaşladı; yıllık oranın yükselmesi geçen yılın aynı ayındaki düşük bazdan kaynaklanıyor. Düşüşün yeniden başlaması için Aralık ve Ocak aylık verilerinin düşük gelmesi gerekiyor."
+    },
+    "rates": {
+      "policy": 36,
+      "bonds": [],
+      "cards": [
+        {
+          "label": "Politika faizi",
+          "value": "%36,00",
+          "sub": "10 Aralık'ta sabit · repo ihalesine dönüş netleşmedi",
+          "tone": "flat"
+        },
+        {
+          "label": "Fiili fonlama",
+          "value": "%39'a yakın",
+          "sub": "Gecelik borç verme faizi; 27 Kas ortalama fonlama ≈%38,2 (haber aktarımı)",
+          "tone": "down"
+        },
+        {
+          "label": "Koridor",
+          "value": "%34,5 – 39",
+          "sub": "borçlanma %34,5 · borç verme %39",
+          "tone": "flat"
+        }
+      ],
+      "note": "Borsa MCP bugün de TR tahvil faizi döndürmedi. TCMB 10 Aralık'ta politika faizini %36'da, gecelik borç verme faizini %39'da, borçlanma faizini %34,5'te sabit tuttu (haber aktarımı). Aralık Piyasa Katılımcıları Anketi'nde politika faizi beklentisi %36 (haber aktarımı). 26 Kasım'da ara verilen haftalık repo ihalelerine dönüş netleşmedi. Toplantı özeti 17 Aralık'ta, 2027 Para Politikası Metni 18 Aralık'ta."
+    },
+    "macro": [
+      {
+        "name": "Politika faizi",
+        "period": "10 Ara",
+        "actual": "%36,00",
+        "cons": "%36,00",
+        "prev": "%36,00",
+        "note": "Beklendiği gibi sabit; repo ihalesine dönüş netleşmedi, toplantı özeti 17 Aralık",
+        "tone": "flat"
+      },
+      {
+        "name": "TCMB anketi: yıl sonu TÜFE beklentisi",
+        "period": "Ara",
+        "actual": "%29,93",
+        "cons": "—",
+        "prev": "%30,04",
+        "note": "Hafif geriledi; 2026 büyüme beklentisi %2,8'e, 2027 beklentisi %3,8'e indi (haber aktarımı)",
+        "tone": "good"
+      },
+      {
+        "name": "TÜFE (yıllık)",
+        "period": "Kas",
+        "actual": "%30,08",
+        "cons": "%30,10",
+        "prev": "%29,77",
+        "note": "Beklentiye uygun, ama yıllık oran yeniden %30'un üstünde",
+        "tone": "bad"
+      },
+      {
+        "name": "TÜFE (aylık)",
+        "period": "Kas",
+        "actual": "%1,11",
+        "cons": "%1,13",
+        "prev": "%2,58",
+        "note": "Beklentinin hafif altında; ekime göre belirgin yavaşlama",
+        "tone": "flat"
+      },
+      {
+        "name": "Çekirdek TÜFE (B, yıllık)",
+        "period": "Kas",
+        "actual": "%28,17",
+        "cons": "—",
+        "prev": "—",
+        "note": "Aylık %1,04; ana eğilim yavaş iniyor",
+        "tone": "flat"
+      },
+      {
+        "name": "Yİ-ÜFE (yıllık)",
+        "period": "Kas",
+        "actual": "%28,00",
+        "cons": "—",
+        "prev": "%27,41",
+        "note": "Aylık %1,31; maliyet baskısı hafif arttı",
+        "tone": "bad"
+      },
+      {
+        "name": "GSYH (yıllık)",
+        "period": "3. çeyrek",
+        "actual": "%3,0",
+        "cons": "%2,7",
+        "prev": "%2,3",
+        "note": "Beklentiden güçlü; tüketim ve tarım taşıdı, yatırım −%1,0",
+        "tone": "good"
+      },
+      {
+        "name": "GSYH (çeyreklik, arındırılmış)",
+        "period": "3. çeyrek",
+        "actual": "%0,6",
+        "cons": "—",
+        "prev": "—",
+        "note": "Önceki çeyreğe göre büyüme sürdü",
+        "tone": "good"
+      },
+      {
+        "name": "İSO imalat PMI",
+        "period": "Kas",
+        "actual": "46,8",
+        "cons": "—",
+        "prev": "47,3",
+        "note": "Nisandan beri en düşük; on sektörün tamamında üretim azaldı",
+        "tone": "bad"
+      },
+      {
+        "name": "TCMB haftalık repo ihalesi",
+        "period": "26 Kas",
+        "actual": "Ara verildi",
+        "cons": "—",
+        "prev": "%36,00 ile ihale",
+        "note": "Örtülü sıkılaşma; fonlama %39'luk gecelik faize kaydı",
+        "tone": "bad"
+      },
+      {
+        "name": "İşsizlik oranı",
+        "period": "Eki",
+        "actual": "%8,3",
+        "cons": "—",
+        "prev": "%8,4",
+        "note": "Manşet geriledi ama atıl işgücü %31,6'ya yükseldi; eksik istihdam artıyor",
+        "tone": "flat"
+      },
+      {
+        "name": "Tüketici güveni",
+        "period": "Kas",
+        "actual": "86,8",
+        "cons": "—",
+        "prev": "84,8",
+        "note": "Haber aktarımı; hanehalkı iyimserliği arttı, ama piyasadaki dış satışı dengelemedi",
+        "tone": "good"
+      },
+      {
+        "name": "TCMB yıl sonu enflasyon tahmini",
+        "period": "2026",
+        "actual": "%29,5",
+        "cons": "—",
+        "prev": "%28,0",
+        "note": "Petrol kaynaklı yukarı revizyon; ana eğilim iyileşiyor vurgusu",
+        "tone": "bad"
+      },
+      {
+        "name": "TCMB ara hedef",
+        "period": "2027 sonu",
+        "actual": "%21",
+        "cons": "%23 (piyasa)",
+        "prev": "%15",
+        "note": "Piyasa beklentisine yaklaştı; dezenflasyon daha yavaş",
+        "tone": "bad"
+      },
+      {
+        "name": "Sanayi üretimi (yıllık)",
+        "period": "Eyl",
+        "actual": "%2,6",
+        "cons": "—",
+        "prev": "−%1,7",
+        "note": "Küçülme sona erdi; imalatın toparlanması teyit gerektirir, tek aylık veri",
+        "tone": "good"
+      },
+      {
+        "name": "Cari denge",
+        "period": "Ağu",
+        "actual": "+4,05 mlr $",
+        "cons": "+3,80 mlr $",
+        "prev": "−0,09 mlr $",
+        "note": "Beklentiden iyi; altın ve enerji hariç fazla daha büyük, 12 aylık açık 42,1 mlr $",
+        "tone": "good"
+      },
+      {
+        "name": "Dış ticaret dengesi",
+        "period": "Ağu",
+        "actual": "−5,24 mlr $",
+        "cons": "−5,24 mlr $",
+        "prev": "−7,34 mlr $",
+        "note": "Açık daraldı",
+        "tone": "good"
+      },
+      {
+        "name": "Kapasite kullanımı",
+        "period": "Eyl",
+        "actual": "%74,2",
+        "cons": "—",
+        "prev": "%73,5",
+        "note": "Hafif artış",
+        "tone": "flat"
+      }
+    ],
+    "upcoming": [
+      {
+        "when": "17 Ara",
+        "name": "TCMB PPK toplantı özeti · repo ihalesi ve enerji riski dili"
+      },
+      {
+        "when": "17 Ara",
+        "name": "Konut satışları (Kasım) · haftalık menkul kıymet istatistikleri"
+      },
+      {
+        "when": "18 Ara",
+        "name": "TCMB 2027 Para Politikası Metni · uluslararası yatırım pozisyonu"
+      },
+      {
+        "when": "21 Ara 10:00",
+        "name": "Tüketici güveni ve iş dünyası güveni · önceki 86,8 ve 99,2"
+      }
+    ],
+    "lesson": {
+      "title": "Petrol düşünce neden THY yükselir, Tüpraş düşer?",
+      "paragraphs": [
+        "Aynı haber iki şirketi zıt yöne itiyorsa, sebep çoğu zaman gelir tablosunun neresinde durduklarıdır. Havayolu için petrol bir giderdir: jet yakıtı en büyük maliyet kalemlerinden biridir ve fiyatı düştüğünde bilet fiyatı aynı kaldıkça kâr marjı genişler. Rafineri için ise petrol hem hammadde hem de ürünün fiyat çapasıdır: stoktaki ham petrol ve ürünler değer kaybeder.",
+        "Cuma bu ayrışma ders kitabı gibi yaşandı. Brent tek günde yüzde altı düştü; THY ve Pegasus yüzde altının üzerinde yükseldi, Tüpraş yüzde dörtten fazla düştü. ABD'de United ile enerji sektörü aynı ayrışmayı gösterdi; yani bu bir Türkiye hikâyesi değil, bir maliyet hikâyesi.",
+        "Ama ilk tepki her zaman doğru okuma değildir. Rafineri kârını ham petrolün seviyesi değil, ham petrol ile akaryakıt arasındaki fark, yani rafineri marjı belirler; ürün fiyatları daha yavaş düşerse marj genişleyebilir. Havayolları da yakıtın bir kısmını önceden sabitlenmiş fiyatla alır; düşüşün kâra yansıması aylar sürebilir. Bunu piyasada nasıl okursun: petrol haberinde önce hangi şirket için gider, hangisi için gelir olduğunu ayır; sonra şirketin korunma oranına ve marjına bak."
+      ],
+      "rule": "Emtia haberinde şirketleri gelir tablosuna göre ayır: emtiayı gider olarak taşıyan kazanır, ürün olarak satan kaybeder. Kalıcı etkiyi fiyat seviyesi değil marj ve korunma oranı belirler."
+    },
+    "source": "Borsa MCP (BIST 100, BIST 30, XBANK, XUSIN, XHOLD, XUTEK, XULAS, XUMAL, XGMYO, XELKT 11 Aralık kapanışı; THYAO, PGSUS, TUPRS, ASELS, GARAN, AKBNK, YKBNK, ISCTR, KCHOL, EREGL; USD/TRY ve EUR/TRY 11 Aralık, gram altın 12 Aralık; ekonomik takvim). Sektör sebepleri ve kimya-petrol-plastik endeksi haber aktarımı (Dünya, BS Finans, Paratic). TCMB Piyasa Katılımcıları Anketi haber aktarımı (Yeni Ankara, Dünya, A Haber). TR tahvil faizi alınamadı."
+  },
+  "kripto": {
+    "kpis": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "value": "47.347 $",
+        "sub": "1 günde +%1,5",
+        "tone": "up"
+      },
+      {
+        "code": "ETH",
+        "label": "Ethereum",
+        "value": "1.473 $",
+        "sub": "1 günde +%1,7",
+        "tone": "up"
+      },
+      {
+        "code": "TOTAL",
+        "label": "Toplam piyasa değeri",
+        "value": "≈1,74 tr $",
+        "sub": "CoinGecko · 13 Ara",
+        "tone": "flat"
+      },
+      {
+        "code": "TOTAL2",
+        "label": "Bitcoin hariç",
+        "value": "≈0,80 tr $",
+        "sub": "Hesaplama · yaklaşık",
+        "tone": "flat"
+      },
+      {
+        "code": "BTC.D",
+        "label": "Bitcoin dominansı",
+        "value": "≈%54",
+        "sub": "Hesaplama · 13 Ara",
+        "tone": "flat"
+      },
+      {
+        "code": "USDT.D",
+        "label": "Tether dominansı",
+        "value": "—",
+        "sub": "Stabilcoin toplamı %16,0",
+        "tone": "flat"
+      }
+    ],
+    "fng": {
+      "now": 7,
+      "yesterday": 6,
+      "week": null
+    },
+    "reading": {
+      "headline": "Kripto hafta sonunu sakin geçirdi; ETF'ler haftayı girişle kapattı ama girişin hepsi haftanın başındaydı",
+      "paragraphs": [
+        "Perşembe 'Bitcoin'in yönünü Nasdaq 100 ve dolar belirler' demiştik; cuma bu bağ zayıf çalıştı. Nasdaq 100 toparlanırken Bitcoin yatay kaldı, hafta sonu da dar bir aralıkta hafifçe yükseldi. Dolar ivmesini kaybetti, ama kripto teknolojinin toparlanmasına tam ortak olmadı. Bitcoin'e kaldıraçla maruz kalan Strategy cuma sert düşmeye devam etti; kripto hisseleri coinden zayıf.",
+        "ETF tarafında tablo iki katmanlı. Spot Bitcoin fonları haftayı yaklaşık 571 milyon dolar girişle kapattı ve altı haftalık çıkış serisini bitirdi (haber aktarımı). Bu, kurumsal talebin geri döndüğü yönünde okunabilir. Ama girişin tamamı haftanın başında geldi; Fed kararı ve perşembe satışından sonra perşembe ile cuma toplamda çıkış oldu. Hafta sonu yükselişi ise ETF'lerin kapalı, likiditenin zayıf olduğu günlerde geldi; fazla anlam yüklememek gerekiyor.",
+        "Sektör verisi haftalık bazda ana zincirleri artıya çevirdi; Bitcoin, Ethereum ve BNB'nin ağırlığı nedeniyle Layer 1 grubu haftayı belirgin artıda kapattı, Layer 2 ise geriledi. Stabilcoin payı haftalık bazda azaldı; kenardaki para çok az da olsa içeri dönüyor. [[dominans|Bitcoin dominansı]] yerinde. Bu tablo, döngünün ilk halkasında, yani büyük coinlerde, kırılgan bir dip arayışına işaret ediyor; korku endeksinin on gündür aşırı korkuda olması da aynı şeyi söylüyor.",
+        "Bundan sonra belirleyici yine kriptonun dışında: bu akşam Oracle bilançosu teknoloji risk iştahını, perşembe ve cuma merkez bankaları doları belirleyecek. Japonya Merkez Bankası'nın artırımı, yenle borçlanıp riskli varlık alan pozisyonları çözerse kripto bu kanaldan da baskı görebilir. İzlenecek ilk veri, pazartesi ETF akışının yeniden girişe dönüp dönmediği."
+      ]
+    },
+    "dominance": {
+      "total_label": "≈1,74 tr $ (CoinGecko, 13 Ara)",
+      "btc": 54.3,
+      "usdt": 6.5,
+      "total2_label": "≈0,80 tr $ (hesaplama)"
+    },
+    "dom_cards": [
+      {
+        "code": "BTC.D · ≈%54",
+        "text": "Bitcoin'in yaklaşık piyasa değerinin CoinGecko'nun 13 Aralık akşamki toplamına bölünmesiyle hesaplandı (≈%54,3); haber kaynakları %55,3 civarı veriyor. Yerinde: para kriptonun içinde Bitcoin'den altcoinlere ya da tersine kaymıyor."
+      },
+      {
+        "code": "Stabilcoin payı · %16,0",
+        "text": "CoinGecko sektör verisine göre stabilcoinlerin payı %15,98; haftalık bazda ≈0,7 puan azaldı. Kenardaki para çok az da olsa geri dönüyor. Tether'in tek başına payı ayrı ölçülemedi; grafikteki USDT değeri önceki kayıttan taşındı."
+      },
+      {
+        "code": "TOTAL · ≈1,74 trilyon $",
+        "text": "CoinGecko'nun 13 Aralık akşamki toplamı; 10 Aralık ölçümüne göre ≈−%1."
+      },
+      {
+        "code": "TOTAL2 · ≈0,80 trilyon $",
+        "text": "Toplamdan Bitcoin'in yaklaşık piyasa değeri çıkarılarak hesaplandı."
+      }
+    ],
+    "etf": [
+      {
+        "label": "11 Kasım",
+        "v": -0.2998,
+        "text": "−300 mn $"
+      },
+      {
+        "label": "12 Kasım",
+        "v": -0.2885,
+        "text": "−289 mn $"
+      },
+      {
+        "label": "13 Kasım",
+        "v": -0.1855,
+        "text": "−186 mn $"
+      },
+      {
+        "label": "18 Kasım",
+        "v": -0.3064,
+        "text": "−306 mn $"
+      },
+      {
+        "label": "19 Kasım",
+        "v": -0.5823,
+        "text": "−582 mn $"
+      },
+      {
+        "label": "24 Kasım",
+        "v": -0.57,
+        "text": "−570 mn $"
+      },
+      {
+        "label": "27 Kasım",
+        "v": -0.389,
+        "text": "−389 mn $"
+      },
+      {
+        "label": "30 Kasım",
+        "v": -0.4235,
+        "text": "−424 mn $"
+      },
+      {
+        "label": "2 Aralık",
+        "v": 0.19,
+        "text": "+190 mn $"
+      },
+      {
+        "label": "3 Aralık",
+        "v": -0.7156,
+        "text": "−716 mn $"
+      },
+      {
+        "label": "4 Aralık",
+        "v": -0.5357,
+        "text": "−536 mn $"
+      },
+      {
+        "label": "7 Aralık",
+        "v": 0.214,
+        "text": "+214 mn $"
+      },
+      {
+        "label": "8 Aralık",
+        "v": 0.418,
+        "text": "+418 mn $"
+      },
+      {
+        "label": "9 Aralık",
+        "v": 0.1771,
+        "text": "+177 mn $"
+      },
+      {
+        "label": "10-11 Aralık",
+        "v": -0.238,
+        "text": "−238 mn $ (2 gün)"
+      }
+    ],
+    "etf_note": "Spot Bitcoin ETF'leri 7-11 Aralık haftasını ≈+571 milyon $ net girişle kapattı; altı haftalık çıkış serisi (toplam ≈−7,8 milyar $) sona erdi, girişe Fidelity'nin FBTC fonu öncülük etti (The Block, haber aktarımı). Ancak giriş haftanın başında yoğunlaştı: perşembe ve cuma toplamda ≈−238 milyon $ çıkış oldu; günlük kırılım alınamadığı için grafiğe iki gün tek çubuk olarak eklendi. Aralık ayı toplamı hâlâ ≈−804 milyon $ (haber aktarımı).",
+    "coins": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": "47.347,03",
+        "d1": 1.55,
+        "w1": -0.12,
+        "m1": -37.05,
+        "m3": -39.5,
+        "ytd": -45.9,
+        "y1": -48.92
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": "1.472,57",
+        "d1": 1.67,
+        "w1": 2.11,
+        "m1": -30.92,
+        "m3": -40.3,
+        "ytd": -50.36,
+        "y1": -55.66
+      },
+      {
+        "sym": "BNB",
+        "name": "BNB",
+        "price": "449,64",
+        "d1": 2.11,
+        "w1": -0.21,
+        "m1": -34.85,
+        "m3": -37.79,
+        "ytd": -47.92,
+        "y1": -49.97
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": "57,73",
+        "d1": -0.35,
+        "w1": -2.57,
+        "m1": -33.3,
+        "m3": -43.19,
+        "ytd": -53.63,
+        "y1": -58.14
+      }
+    ],
+    "coins_note": "Dört coinde dün sabaha göre sınırlı hareket; Bitcoin, Ethereum ve BNB hafif artıda, Solana yatay. Haftalık bazda da tablo yatay: çarşamba aşılıp perşembe geri verilen 50 bin dolar hafta sonu yeniden denenmedi. Günlük değişim 11 Aralık sabahki fiyata, haftalık 7 Aralık kapanışına göre; aylık, üç aylık, yılbaşı ve yıllık değişimler önceki dosyadan zincirlenerek hesaplandı (yaklaşık; Borsa MCP, yfinance). BNB fiyatı 12 Aralık kapanışı.",
+    "institutional": [
+      {
+        "v": "≈+571 mn $",
+        "title": "Spot Bitcoin ETF haftalık giriş (7-11 Ara)",
+        "note": "Altı haftalık çıkış serisi bitti; FBTC önde (haber aktarımı)."
+      },
+      {
+        "v": "≈−238 mn $",
+        "title": "Perşembe-cuma ETF çıkışı",
+        "note": "Giriş haftanın başında kaldı (haber aktarımı)."
+      },
+      {
+        "v": "−%6,5",
+        "title": "Strategy (MSTR, 11 Ara)",
+        "note": "Bitcoin'e kaldıraçlı maruziyet; coinden zayıf."
+      },
+      {
+        "v": "−0,7 puan",
+        "title": "Stabilcoin payı (haftalık)",
+        "note": "%16,0; para çok az da olsa içeri dönüyor (CoinGecko, 13 Ara)."
+      }
+    ],
+    "drivers": [
+      {
+        "tag": "Olumlu",
+        "tone": "good",
+        "title": "ETF'ler haftayı girişle kapattı",
+        "note": "Altı haftalık çıkış serisi bitti."
+      },
+      {
+        "tag": "Olumlu",
+        "tone": "good",
+        "title": "Faiz ve petrol geriledi",
+        "note": "Enflasyon beklentisi düştü; riskli varlıklara destek."
+      },
+      {
+        "tag": "Baskı",
+        "tone": "bad",
+        "title": "Fed artırım yolunda",
+        "note": "Waller ocak artırımını destekledi."
+      },
+      {
+        "tag": "Baskı",
+        "tone": "bad",
+        "title": "Aşırı korku sürüyor",
+        "note": "Korku endeksi on gündür 10'un altında (haber aktarımı)."
+      },
+      {
+        "tag": "Belirsiz",
+        "tone": "flat",
+        "title": "Oracle bilançosu ve Japonya Merkez Bankası",
+        "note": "Teknoloji risk iştahı ve yen kanalı belirleyecek."
+      }
+    ],
+    "lesson": {
+      "title": "Hafta sonu fiyat hareketine neden temkinli bakmalı?",
+      "paragraphs": [
+        "Kripto yedi gün yirmi dört saat işlem görür, ama piyasanın en büyük oyuncuları öyle değildir. Spot ETF'ler, kurumsal masalar ve vadeli işlem borsasındaki büyük kurumlar hafta sonu işlem yapmaz. Hafta sonu işlemlerin büyük kısmı bireysel yatırımcılardan ve algoritmalardan gelir; hacim düşer, emir defteri incelir.",
+        "İnce defterde küçük alım ya da satışlar fiyatı daha fazla oynatır. Bu yüzden hafta sonu oluşan bir yükseliş, pazartesi büyük oyuncular masaya döndüğünde ya teyit edilir ya da geri verilir. Bu hafta sonu Bitcoin hafifçe yükseldi, ama işlem hacmi belirgin düştü ve yorumcular yükselişin ETF desteği olmadan geldiğine dikkat çekti (haber aktarımı).",
+        "Bunu piyasada nasıl okursun: Hafta sonu hareketini gördüğünde pazartesi ABD açılışını ve ETF akışını bekle. Hacimle ve ETF girişiyle teyit edilen hareket anlamlıdır; teyit edilmeyen hareket çoğu zaman pazartesi seansında silinir. Aynı mantık bayram ve tatil günleri için de geçerlidir."
+      ],
+      "rule": "Hafta sonu kripto hareketini pazartesi hacim ve ETF akışıyla teyit et; ince likiditede oluşan fiyat kalıcı fiyat değildir."
+    },
+    "sectors_note": "Sektör verisi 13 Aralık akşamı ölçüldü. Haftalık bazda ana zincirler (Layer 1) belirgin artıda; Bitcoin, Ethereum ve BNB'nin ağırlığı bunu taşıyor. Layer 2 grubu ise haftalık ekside: para ilk halkada, büyük coinlerde kalıyor ve henüz küçüklere yayılmıyor. Meme, oyun ve DePIN haftalık hafif artıda ama aylık bazda hepsi yüzde yirminin üzerinde ekside; bu bir rotasyon değil, sert düşüşün ardından genel bir nefes. Stabilcoin payı haftalık bazda azaldı; kenardaki para çok az da olsa geri dönüyor. Tokenize tahvil ve emtia (RWA) aylık bazda en dirençli grup olmayı sürdürüyor."
+  },
+  "makro": {
+    "surprises": [
+      {
+        "name": "ABD TÜFE (Kasım, aylık)",
+        "actual": "−%0,1",
+        "cons": "−%0,1",
+        "prev": "%0,4",
+        "verdict": "Beklentiye paralel",
+        "tone": "flat",
+        "meta": "ABD · Kasım · 10 Ara",
+        "note": "Düşüşü benzin taşıdı; enerji dışında fiyat baskısı sürüyor, piyasa rahatlama görmedi."
+      },
+      {
+        "name": "ABD TÜFE (Kasım, yıllık)",
+        "actual": "%3,7",
+        "cons": "%3,7",
+        "prev": "%3,7",
+        "verdict": "Beklentiye paralel",
+        "tone": "flat",
+        "meta": "ABD · Kasım · 10 Ara",
+        "note": "Yıllık oran yerinde; Fed hedefinin belirgin üzerinde kalmaya devam ediyor."
+      },
+      {
+        "name": "ABD çekirdek TÜFE (Kasım, aylık)",
+        "actual": "%0,2",
+        "cons": "%0,2",
+        "prev": "%0,3",
+        "verdict": "Beklentiye paralel",
+        "tone": "good",
+        "meta": "ABD · Kasım · 10 Ara",
+        "note": "Aylık hız yavaşladı, ama barınma hızlı artıyor; Fed'in artırım yolunu çürütecek kadar düşük değil."
+      },
+      {
+        "name": "ABD çekirdek TÜFE (Kasım, yıllık)",
+        "actual": "%2,9",
+        "cons": "%2,9",
+        "prev": "%2,6",
+        "verdict": "Beklentiye paralel",
+        "tone": "bad",
+        "meta": "ABD · Kasım · 10 Ara",
+        "note": "Yıllık çekirdek oran yükseldi; Fed'in 'enflasyon yüksek kalacak' tahminiyle uyumlu."
+      },
+      {
+        "name": "TCMB politika faizi",
+        "actual": "%36,00",
+        "cons": "%36,00",
+        "prev": "%36,00",
+        "verdict": "Beklentiye paralel",
+        "tone": "flat",
+        "meta": "Türkiye · Aralık · 10 Ara",
+        "note": "Sabit; metin sıkı duruşu korudu, repo ihalesine dönüş netleşmedi."
+      },
+      {
+        "name": "ABD tarım dışı istihdam (Kasım)",
+        "actual": "−6 bin",
+        "cons": "90 bin",
+        "prev": "165 bin",
+        "verdict": "Beklentinin altında",
+        "tone": "flat",
+        "meta": "ABD · Kasım · 4 Ara",
+        "note": "Beklentilerin tamamının altında kaldı ve önceki aylar aşağı revize edildi; faiz geriledi ama Fed'in artırım fiyatlaması değişmedi."
+      },
+      {
+        "name": "ABD işsizlik oranı (Kasım)",
+        "actual": "%4,0",
+        "cons": "%4,1",
+        "prev": "%4,1",
+        "verdict": "Beklentinin altında",
+        "tone": "flat",
+        "meta": "ABD · Kasım · 4 Ara",
+        "note": "İstihdam azalırken işsizliğin düşmesi işgücüne katılımın gerilediğine işaret ediyor; şirketler ne alıyor ne çıkarıyor."
+      },
+      {
+        "name": "ABD ortalama saatlik kazanç (Kasım, yıllık)",
+        "actual": "%3,0",
+        "cons": "—",
+        "prev": "%3,1",
+        "verdict": "Öncekinin altında",
+        "tone": "good",
+        "meta": "ABD · Kasım · 4 Ara",
+        "note": "Ücret artışı yılların en yavaş hızına indi; işgücü piyasasından enflasyon baskısı gelmediğini gösteriyor."
+      },
+      {
+        "name": "ABD ortalama saatlik kazanç (Kasım, aylık)",
+        "actual": "%0,2",
+        "cons": "—",
+        "prev": "—",
+        "verdict": "Ilımlı",
+        "tone": "good",
+        "meta": "ABD · Kasım · 4 Ara",
+        "note": "Aylık hız ılımlı; Fed'in artırım sonrası durması için destekleyici."
+      },
+      {
+        "name": "ABD Michigan tüketici güveni (Aralık, öncü)",
+        "actual": "55,7",
+        "cons": "53,0",
+        "prev": "51,5",
+        "verdict": "Beklentinin üstünde",
+        "tone": "good",
+        "meta": "ABD · Aralık · 4 Ara",
+        "note": "Beklentiler alt endeksi sert yükseldi; tüketici istihdam zayıflığına rağmen daha iyimser."
+      },
+      {
+        "name": "ABD Michigan 1 yıllık enflasyon beklentisi (Aralık, öncü)",
+        "actual": "%3,5",
+        "cons": "%3,5",
+        "prev": "%3,7",
+        "verdict": "Beklentiye paralel",
+        "tone": "good",
+        "meta": "ABD · Aralık · 4 Ara",
+        "note": "Hanelerin kısa vadeli enflasyon beklentisi geriledi; Fed'in izlediği önemli bir gösterge."
+      },
+      {
+        "name": "ABD Michigan 5 yıllık enflasyon beklentisi (Aralık, öncü)",
+        "actual": "%3,2",
+        "cons": "%3,3",
+        "prev": "%3,5",
+        "verdict": "Beklentinin altında",
+        "tone": "good",
+        "meta": "ABD · Aralık · 4 Ara",
+        "note": "Uzun vadeli beklentinin düşmesi enflasyonun kalıcılaştığı kaygısını hafifletiyor."
+      }
+    ],
+    "surprises_note": "Son yedi günün verileri (2-8 Aralık). Salı ABD'de piyasayı oynatan veri açıklanmadı.",
+    "countries": {
+      "ABD": {
+        "charts": [
+          {
+            "type": "bar",
+            "title": "Tarım dışı istihdam",
+            "sub": "Aylık değişim, bin kişi",
+            "unit": "K",
+            "labels": [
+              "Ara 25",
+              "Oca 26",
+              "Şub 26",
+              "Mar 26",
+              "Nis 26",
+              "May 26",
+              "Haz 26",
+              "Tem 26",
+              "Ağu 26",
+              "Eyl 26",
+              "Eki 26",
+              "Kas 26"
+            ],
+            "values": [
+              50,
+              130,
+              -92,
+              178,
+              115,
+              172,
+              57,
+              -23,
+              186,
+              60,
+              165,
+              -6
+            ],
+            "last": "−6K",
+            "trend": "Beklenti ≈90K · çok zayıf",
+            "tone": "flat",
+            "note": "Temmuz'dan beri ilk eksi ve tahminlerin tamamının altında. Eylül ve Ekim toplamda 78 bin aşağı revize edildi; aylık dağılım alınamadığı için grafikteki eski değerler revizyon öncesi. 'Az alım, az çıkarma' dönemi: şirketler çalışan çıkarmıyor ama yeni alımı durdurdu.",
+            "prev": "165K (rev. aşağı)",
+            "next": "Ocak başı"
+          },
+          {
+            "type": "line",
+            "title": "TÜFE (yıllık)",
+            "sub": "Manşet enflasyon",
+            "unit": "%",
+            "target": 2,
+            "target_label": "Fed hedefi %2",
+            "labels": [
+              "Eki 25",
+              "Kas 25",
+              "Ara 25",
+              "Oca 26",
+              "Şub 26",
+              "Mar 26",
+              "Nis 26",
+              "May 26",
+              "Haz 26",
+              "Tem 26",
+              "Ağu 26",
+              "Eyl 26",
+              "Eki 26",
+              "Kas 26"
+            ],
+            "values": [
+              null,
+              2.7,
+              2.7,
+              2.4,
+              2.4,
+              3.3,
+              3.8,
+              4.2,
+              3.5,
+              3.4,
+              3.4,
+              3.7,
+              null,
+              3.7
+            ],
+            "last": "%3,7",
+            "trend": "Beklentiye uygun · yüksek",
+            "tone": "bad",
+            "note": "Kasım'da yıllık oran yerinde kaldı; aylık −%0,1 düşüşü benzin taşıdı. Ekim için yıllık oran yayımlanmadığından grafikte boş. Benzin etkisi azaldıkça manşet yeniden çekirdeğe yaklaşacak.",
+            "prev": "%3,7 (Eylül)",
+            "next": "Ocak ortası (Aralık verisi)"
+          },
+          {
+            "type": "line",
+            "title": "Çekirdek TÜFE (yıllık)",
+            "sub": "Gıda ve enerji hariç",
+            "unit": "%",
+            "target": 2,
+            "target_label": "Fed hedefi %2",
+            "labels": [
+              "Eki 25",
+              "Kas 25",
+              "Ara 25",
+              "Oca 26",
+              "Şub 26",
+              "Mar 26",
+              "Nis 26",
+              "May 26",
+              "Haz 26",
+              "Tem 26",
+              "Ağu 26",
+              "Eyl 26",
+              "Eki 26",
+              "Kas 26"
+            ],
+            "values": [
+              null,
+              2.6,
+              2.6,
+              2.5,
+              2.5,
+              2.6,
+              2.8,
+              2.9,
+              2.6,
+              2.5,
+              2.4,
+              2.6,
+              null,
+              2.9
+            ],
+            "last": "%2,9",
+            "trend": "Beklentiye uygun · yükselişte",
+            "tone": "bad",
+            "note": "Yılın en düşük seviyesinden belirgin yukarı döndü; aylık hız Kasım'da %0,2'ye yavaşladı ama barınma aylık %0,4 (haber aktarımı). Fed'in 'enflasyon yüksek kalacak' tahminini çürütmedi.",
+            "prev": "%2,6 (Eylül)",
+            "next": "Ocak ortası (Aralık verisi)"
+          },
+          {
+            "type": "line",
+            "title": "Çekirdek PCE (yıllık)",
+            "sub": "Fed'in asıl hedef göstergesi",
+            "unit": "%",
+            "target": 2,
+            "target_label": "Fed hedefi %2",
+            "labels": [
+              "Kas 25",
+              "Ara 25",
+              "Oca 26",
+              "Şub 26",
+              "Mar 26",
+              "Nis 26",
+              "May 26",
+              "Haz 26",
+              "Tem 26",
+              "Ağu 26",
+              "Eyl 26",
+              "Eki 26"
+            ],
+            "values": [
+              2.8,
+              3,
+              3.1,
+              3,
+              3.2,
+              3.3,
+              3.4,
+              3.3,
+              3.3,
+              3.0,
+              3.1,
+              3.3
+            ],
+            "last": "%3,3",
+            "trend": "Beklenti %3,2 · beklentinin üstü",
+            "tone": "bad",
+            "note": "Eylül'deki %3,1'den %3,3'e çıktı ve Kasım 2023'ten beri en yüksek seviyede; beklenti %3,2'ydi. Aylık hız %0,3 ile beklentiyle aynı. Manşet PCE %3,8.",
+            "prev": "%3,1",
+            "next": "23 Ara 16:30"
+          },
+          {
+            "type": "line",
+            "title": "Saatlik kazanç (yıllık)",
+            "sub": "Ücret artışı",
+            "unit": "%",
+            "labels": [
+              "Ara 25",
+              "Oca 26",
+              "Şub 26",
+              "Mar 26",
+              "Nis 26",
+              "May 26",
+              "Haz 26",
+              "Tem 26",
+              "Ağu 26",
+              "Eyl 26",
+              "Eki 26",
+              "Kas 26"
+            ],
+            "values": [
+              3.8,
+              3.7,
+              3.8,
+              3.5,
+              3.6,
+              3.4,
+              3.5,
+              3.2,
+              3.1,
+              3.2,
+              3.1,
+              3.0
+            ],
+            "last": "%3,0",
+            "trend": "Yaklaşık altı yılın en yavaşı",
+            "tone": "good",
+            "note": "Ücret artışı yavaşlamayı sürdürdü; aylık %0,2. İşgücü piyasasından enflasyona baskı gelmediğinin en net işareti.",
+            "prev": "%3,1",
+            "next": "Ocak başı"
+          },
+          {
+            "type": "line",
+            "title": "Çekirdek ÜFE (yıllık)",
+            "sub": "Üretici fiyatları",
+            "unit": "%",
+            "labels": [
+              "Eyl 25",
+              "Eki 25",
+              "Kas 25",
+              "Ara 25",
+              "Oca 26",
+              "Şub 26",
+              "Mar 26",
+              "Nis 26",
+              "May 26",
+              "Haz 26",
+              "Tem 26",
+              "Ağu 26"
+            ],
+            "values": [
+              2.6,
+              2.9,
+              3,
+              3.3,
+              3.6,
+              3.9,
+              3.8,
+              5.2,
+              4.9,
+              4.7,
+              4.2,
+              4.6
+            ],
+            "last": "%4,6",
+            "trend": "Yeniden yükselişte",
+            "tone": "bad",
+            "note": "Üretici fiyatları tüketici fiyatlarından hızlı artıyor; bu maliyet baskısı ileride TÜFE'ye yansıyabilir.",
+            "prev": "%4,2",
+            "next": "15 Ara 16:30"
+          }
+        ],
+        "rows": [
+          {
+            "group": "Faiz"
+          },
+          {
+            "name": "Fed politika faizi",
+            "period": "9 Ara",
+            "actual": "%4,00–4,25",
+            "cons": "%4,00–4,25",
+            "prev": "%3,75–4,00",
+            "surprise": "+25 bp · 2027'de iki artırım daha",
+            "tone": "bad",
+            "next": "27-28 Oca (teyitsiz)"
+          },
+          {
+            "group": "Enflasyon"
+          },
+          {
+            "name": "TÜFE (yıllık)",
+            "period": "Kas",
+            "actual": "%3,7",
+            "cons": "%3,7",
+            "prev": "%3,7 (Eyl)",
+            "surprise": "= Beklentiyle uyumlu",
+            "tone": "bad",
+            "next": "Ocak ortası"
+          },
+          {
+            "name": "TÜFE (aylık)",
+            "period": "Kas",
+            "actual": "−%0,1",
+            "cons": "−%0,1",
+            "prev": "%0,4",
+            "surprise": "= Beklentiyle uyumlu",
+            "tone": "flat",
+            "next": "Ocak ortası"
+          },
+          {
+            "name": "Çekirdek TÜFE (yıllık)",
+            "period": "Kas",
+            "actual": "%2,9",
+            "cons": "%2,9",
+            "prev": "%2,6 (Eyl)",
+            "surprise": "= Beklentiyle uyumlu",
+            "tone": "bad",
+            "next": "Ocak ortası"
+          },
+          {
+            "name": "Çekirdek TÜFE (aylık)",
+            "period": "Kas",
+            "actual": "%0,2",
+            "cons": "%0,2",
+            "prev": "%0,3",
+            "surprise": "= Beklentiyle uyumlu",
+            "tone": "flat",
+            "next": "Ocak ortası"
+          },
+          {
+            "name": "Çekirdek PCE (yıllık)",
+            "period": "Eki",
+            "actual": "%3,3",
+            "cons": "%3,2",
+            "prev": "%3,1",
+            "surprise": "▲ Kötü",
+            "tone": "bad",
+            "next": "23 Ara 16:30"
+          },
+          {
+            "name": "Çekirdek PCE (aylık)",
+            "period": "Eki",
+            "actual": "%0,3",
+            "cons": "%0,3",
+            "prev": "%0,3",
+            "surprise": "= Beklentiyle uyumlu",
+            "tone": "flat",
+            "next": "23 Ara 16:30"
+          },
+          {
+            "group": "İstihdam"
+          },
+          {
+            "name": "Tarım dışı istihdam",
+            "period": "Kas",
+            "actual": "−6K",
+            "cons": "90K",
+            "prev": "165K",
+            "surprise": "▼ Çok zayıf",
+            "tone": "flat",
+            "next": "Ocak başı"
+          },
+          {
+            "name": "İşsizlik oranı",
+            "period": "Kas",
+            "actual": "%4,0",
+            "cons": "%4,1",
+            "prev": "%4,1",
+            "surprise": "▼ Düştü",
+            "tone": "flat",
+            "next": "Ocak başı"
+          },
+          {
+            "name": "ADP özel sektör istihdamı",
+            "period": "Kas",
+            "actual": "76K",
+            "cons": "80K",
+            "prev": "86K",
+            "surprise": "▼ Zayıf",
+            "tone": "flat",
+            "next": "6 Oca 16:15"
+          },
+          {
+            "name": "Ortalama saatlik kazanç (yıllık)",
+            "period": "Kas",
+            "actual": "%3,0",
+            "cons": "—",
+            "prev": "%3,1",
+            "surprise": "▼ Yavaşladı",
+            "tone": "good",
+            "next": "Ocak başı"
+          },
+          {
+            "name": "Haftalık işsizlik başvuruları",
+            "period": "28 Kas haftası",
+            "actual": "181K",
+            "cons": "—",
+            "prev": "189K",
+            "surprise": "▼ İyi",
+            "tone": "flat",
+            "next": "10 Ara 16:30"
+          },
+          {
+            "group": "Büyüme"
+          },
+          {
+            "name": "GSYH (3. çeyrek, 2. tahmin, yıllıklandırılmış)",
+            "period": "3. çeyrek",
+            "actual": "%4,3",
+            "cons": "%3,5",
+            "prev": "%3,4",
+            "surprise": "▲ İyi",
+            "tone": "good",
+            "next": "23 Ara (3. tahmin)"
+          },
+          {
+            "name": "Kişisel gelir (aylık)",
+            "period": "Eki",
+            "actual": "%0,7",
+            "cons": "%0,4",
+            "prev": "%0,2",
+            "surprise": "▲ Güçlü",
+            "tone": "flat",
+            "next": "23 Ara"
+          },
+          {
+            "name": "Reel kişisel harcamalar (aylık)",
+            "period": "Eki",
+            "actual": "≈%0,0",
+            "cons": "—",
+            "prev": "—",
+            "surprise": "Yatay",
+            "tone": "bad",
+            "next": "23 Ara"
+          },
+          {
+            "group": "Öncü göstergeler"
+          },
+          {
+            "name": "ISM imalat PMI",
+            "period": "Kas",
+            "actual": "55,4",
+            "cons": "55,0",
+            "prev": "55,5",
+            "surprise": "+0,4",
+            "tone": "flat",
+            "next": "Ocak başı"
+          },
+          {
+            "name": "ISM imalat ödenen fiyatlar",
+            "period": "Kas",
+            "actual": "70,2",
+            "cons": "72,0",
+            "prev": "75,2",
+            "surprise": "−1,8",
+            "tone": "good",
+            "next": "Ocak başı"
+          },
+          {
+            "name": "ISM hizmet PMI",
+            "period": "Kas",
+            "actual": "55,8",
+            "cons": "—",
+            "prev": "54,5",
+            "surprise": "+1,3",
+            "tone": "flat",
+            "next": "Ocak başı"
+          },
+          {
+            "name": "ISM hizmet istihdam",
+            "period": "Kas",
+            "actual": "48,9",
+            "cons": "—",
+            "prev": "51,4",
+            "surprise": "−2,5",
+            "tone": "flat",
+            "next": "Ocak başı"
+          },
+          {
+            "name": "ISM hizmet ödenen fiyatlar",
+            "period": "Kas",
+            "actual": "68,5",
+            "cons": "—",
+            "prev": "73,0",
+            "surprise": "−4,5",
+            "tone": "good",
+            "next": "Ocak başı"
+          },
+          {
+            "name": "S&P Global bileşik PMI (kesin)",
+            "period": "Eki",
+            "actual": "55,9",
+            "cons": "57,6",
+            "prev": "57,6",
+            "surprise": "▼ Kötü",
+            "tone": "flat",
+            "next": "Aralık başı"
+          },
+          {
+            "name": "S&P Global imalat PMI (öncü)",
+            "period": "Eki",
+            "actual": "56,0",
+            "cons": "55,6",
+            "prev": "55,9",
+            "surprise": "▲ İyi",
+            "tone": "good",
+            "next": "4 Kas"
+          },
+          {
+            "name": "S&P Global hizmet PMI (öncü)",
+            "period": "Eki",
+            "actual": "57,9",
+            "cons": "57,9",
+            "prev": "58,8",
+            "surprise": "= Beklentiyle uyumlu",
+            "tone": "flat",
+            "next": "4 Kas"
+          },
+          {
+            "name": "Dayanıklı mal siparişleri (aylık)",
+            "period": "Eyl",
+            "actual": "+%1,8",
+            "cons": "+%0,6",
+            "prev": "+%0,1",
+            "surprise": "▲ İyi",
+            "tone": "good",
+            "next": "Kasım sonu"
+          },
+          {
+            "name": "Michigan tüketici güveni",
+            "period": "Ara öncü",
+            "actual": "55,7",
+            "cons": "53,0",
+            "prev": "51,5",
+            "surprise": "▲ İyi",
+            "tone": "good",
+            "next": "18 Ara"
+          },
+          {
+            "name": "Michigan 1 yıllık enflasyon beklentisi",
+            "period": "Ara öncü",
+            "actual": "%3,5",
+            "cons": "%3,5",
+            "prev": "%3,7",
+            "surprise": "▼ İyi",
+            "tone": "good",
+            "next": "18 Ara"
+          },
+          {
+            "name": "JOLTS açık iş sayısı",
+            "period": "Eki",
+            "actual": "7,74 mn",
+            "cons": "7,46 mn",
+            "prev": "7,53 mn",
+            "surprise": "+0,28",
+            "tone": "bad",
+            "next": "Ocak başı"
+          }
+        ],
+        "note": "'—' henüz açıklanmamış ya da konsensüs yok demek. Kasım TÜFE (10 Aralık): aylık −%0,1, yıllık %3,7; çekirdek aylık %0,2, yıllık %2,9; barınma aylık %0,4 (haber aktarımı; beklentiler kaynaklar arasında küçük farklarla). Kasım istihdam: tarım dışı −6 bin, işsizlik %4,0, saatlik kazanç yıllık %3,0. Fed 9 Aralık'ta %4,00–4,25'e artırdı. Sıradaki büyük veriler: 15 Aralık ÜFE, 16 Aralık perakende satışlar, 23 Aralık çekirdek PCE."
+      },
+      "Euro Bölgesi": {
+        "charts": [],
+        "rows": [
+          {
+            "name": "Euro Bölgesi bileşik PMI (kesin)",
+            "period": "Eki",
+            "actual": "51,7",
+            "cons": "51,9",
+            "prev": "51,9",
+            "surprise": "▼ Hafif",
+            "tone": "flat",
+            "next": "Aralık başı"
+          },
+          {
+            "group": "Enflasyon"
+          },
+          {
+            "name": "Manşet HICP (yıllık)",
+            "period": "Kas (öncü)",
+            "actual": "%3,7",
+            "cons": "%3,8",
+            "prev": "%4,0",
+            "surprise": "▼ İyi",
+            "tone": "good",
+            "next": "17 Ara (kesin)"
+          },
+          {
+            "name": "Çekirdek HICP (yıllık)",
+            "period": "Kas (öncü)",
+            "actual": "%2,4",
+            "cons": "—",
+            "prev": "%2,5",
+            "surprise": "▼ İyi",
+            "tone": "good",
+            "next": "17 Ara (kesin)"
+          },
+          {
+            "name": "Almanya HICP (yıllık)",
+            "period": "Eyl",
+            "actual": "%3,3",
+            "cons": "%3,3",
+            "prev": "%3,3",
+            "surprise": "—",
+            "tone": "flat",
+            "next": "Kasım başı"
+          },
+          {
+            "name": "Üretici fiyatları (yıllık)",
+            "period": "Ağu",
+            "actual": "%8,2",
+            "cons": "—",
+            "prev": "%5,8",
+            "surprise": "▲ Kötü",
+            "tone": "bad",
+            "next": "Kasım başı"
+          },
+          {
+            "group": "Tüketim"
+          },
+          {
+            "name": "Tüketici güveni",
+            "period": "Eki (nihai)",
+            "actual": "−17,9",
+            "cons": "−17,9",
+            "prev": "−17,9",
+            "surprise": "= Beklentiyle uyumlu",
+            "tone": "flat",
+            "next": "Kasım sonu"
+          },
+          {
+            "name": "Perakende satışlar (yıllık)",
+            "period": "Ağu",
+            "actual": "%0,8",
+            "cons": "%1,0",
+            "prev": "%0,6",
+            "surprise": "▼ Zayıf",
+            "tone": "bad",
+            "next": "Kasım başı"
+          },
+          {
+            "name": "Perakende satışlar (aylık)",
+            "period": "Ağu",
+            "actual": "%0,1",
+            "cons": "%0,2",
+            "prev": "−%0,6",
+            "surprise": "▼ Hafif",
+            "tone": "bad",
+            "next": "Kasım başı"
+          },
+          {
+            "group": "Büyüme"
+          },
+          {
+            "name": "Ekonomik duyarlılık göstergesi",
+            "period": "Eki",
+            "actual": "96,9",
+            "cons": "97,5",
+            "prev": "97,5",
+            "surprise": "▼ Kötü",
+            "tone": "bad",
+            "next": "Kasım sonu"
+          },
+          {
+            "name": "GSYH (3. çeyrek, ön, çeyreklik)",
+            "period": "3. çeyrek",
+            "actual": "—",
+            "cons": "+%0,2",
+            "prev": "+%0,6",
+            "surprise": "—",
+            "tone": "flat",
+            "next": "30 Eki 13:00"
+          },
+          {
+            "name": "Almanya bileşik PMI (öncü)",
+            "period": "Eki",
+            "actual": "52,8",
+            "cons": "53,3",
+            "prev": "53,8",
+            "surprise": "▼ Kötü",
+            "tone": "bad",
+            "next": "Aralık başı"
+          },
+          {
+            "name": "Almanya sanayi siparişleri (aylık)",
+            "period": "Ağu",
+            "actual": "−%10,6",
+            "cons": "−%1,0",
+            "prev": "+%2,5",
+            "surprise": "▼ Kötü",
+            "tone": "bad",
+            "next": "Kasım başı"
+          },
+          {
+            "name": "Almanya sanayi üretimi (aylık)",
+            "period": "Ağu",
+            "actual": "+%2,0",
+            "cons": "%0,5",
+            "prev": "−%1,1",
+            "surprise": "▲ İyi",
+            "tone": "good",
+            "next": "Kasım başı"
+          },
+          {
+            "name": "Almanya dış ticaret dengesi (€ mlr)",
+            "period": "Eyl",
+            "actual": "15,6",
+            "cons": "19,2",
+            "prev": "17,8",
+            "surprise": "▼ Kötü",
+            "tone": "bad",
+            "next": "Aralık başı"
+          },
+          {
+            "name": "Euro Bölgesi sanayi üretimi (aylık)",
+            "period": "Ağu",
+            "actual": "—",
+            "cons": "—",
+            "prev": "−%0,1",
+            "surprise": "—",
+            "tone": "flat",
+            "next": "15 Eki 12:00"
+          }
+        ],
+        "note": "\"—\" henüz açıklanmamış ya da konsensüs yok demek. 12 aylık grafikler sonraki çalışmalarda eklenecek."
+      },
+      "Türkiye": {
+        "charts": [
+          {
+            "type": "line",
+            "title": "TÜFE (yıllık)",
+            "sub": "TÜİK manşet enflasyon",
+            "unit": "%",
+            "labels": [
+              "Kas 25",
+              "Ara 25",
+              "Oca 26",
+              "Şub 26",
+              "Mar 26",
+              "Nis 26",
+              "May 26",
+              "Haz 26",
+              "Tem 26",
+              "Ağu 26",
+              "Eyl 26",
+              "Eki 26",
+              "Kas 26"
+            ],
+            "values": [
+              31.07,
+              30.89,
+              30.65,
+              31.53,
+              30.87,
+              32.37,
+              32.61,
+              32.11,
+              31.75,
+              31.51,
+              29.73,
+              29.77,
+              30.08
+            ],
+            "last": "%30,08",
+            "trend": "Beklenti %30,10 · beklentiye uygun",
+            "tone": "bad",
+            "note": "Yıllık oran yeniden yüzde otuzun üstünde; ama aylık hız Kasım'da %1,11 ile ekime göre belirgin yavaşladı. Yıllık artışı geçen yılın düşük Kasım bazı taşıyor.",
+            "prev": "%29,77",
+            "next": "5 Oca 10:00"
+          }
+        ],
+        "rows": [
+          {
+            "group": "Faiz"
+          },
+          {
+            "name": "TCMB politika faizi",
+            "period": "10 Ara",
+            "actual": "%36,00",
+            "cons": "%36,00",
+            "prev": "%36,00",
+            "surprise": "Sabit",
+            "tone": "flat",
+            "next": "Ocak 2027"
+          },
+          {
+            "group": "Enflasyon"
+          },
+          {
+            "name": "TÜFE (yıllık)",
+            "period": "Kas",
+            "actual": "%30,08",
+            "cons": "%30,10",
+            "prev": "%29,77",
+            "surprise": "−0,02 puan",
+            "tone": "bad",
+            "next": "5 Oca 10:00"
+          },
+          {
+            "name": "ÜFE (yıllık)",
+            "period": "Kas",
+            "actual": "%28,00",
+            "cons": "—",
+            "prev": "%27,41",
+            "surprise": "—",
+            "tone": "bad",
+            "next": "5 Oca 10:00"
+          },
+          {
+            "group": "Büyüme"
+          },
+          {
+            "name": "GSYH (yıllık)",
+            "period": "3. çeyrek",
+            "actual": "%3,0",
+            "cons": "%2,7",
+            "prev": "%2,3",
+            "surprise": "▲ İyi",
+            "tone": "good",
+            "next": "Mart başı"
+          },
+          {
+            "name": "Sanayi üretimi (yıllık)",
+            "period": "Eyl",
+            "actual": "%2,6",
+            "cons": "—",
+            "prev": "−%1,7",
+            "surprise": "▲ İyi",
+            "tone": "good",
+            "next": "Aralık"
+          },
+          {
+            "name": "İSO imalat PMI",
+            "period": "Kas",
+            "actual": "46,8",
+            "cons": "—",
+            "prev": "47,3",
+            "surprise": "▼ Zayıf",
+            "tone": "bad",
+            "next": "Ocak başı"
+          },
+          {
+            "group": "İstihdam"
+          },
+          {
+            "name": "İşsizlik oranı",
+            "period": "Ağu",
+            "actual": "%7,8",
+            "cons": "—",
+            "prev": "%8,1",
+            "surprise": "—",
+            "tone": "flat",
+            "next": "30 Eki 10:00"
+          },
+          {
+            "group": "Dış denge"
+          },
+          {
+            "name": "Cari denge",
+            "period": "Ağu",
+            "actual": "+4,05 mlr $",
+            "cons": "+3,80 mlr $",
+            "prev": "−0,09 mlr $",
+            "surprise": "▲ İyi",
+            "tone": "good",
+            "next": "Kasım ortası"
+          },
+          {
+            "name": "Cari denge (12 aylık)",
+            "period": "Ağu",
+            "actual": "−42,1 mlr $",
+            "cons": "—",
+            "prev": "−41,5 mlr $",
+            "surprise": "▲ Kötü",
+            "tone": "bad",
+            "next": "Kasım ortası"
+          },
+          {
+            "name": "Dış ticaret dengesi",
+            "period": "Ağu",
+            "actual": "−5,24 mlr $",
+            "cons": "−5,24 mlr $",
+            "prev": "−7,34 mlr $",
+            "surprise": "—",
+            "tone": "flat",
+            "next": "30 Eki 10:00"
+          }
+        ],
+        "note": "Kaynak: TÜİK, İSO (haber aktarımı, Borsa MCP). Kasım: yıllık TÜFE %30,08 (beklenti %30,10), aylık %1,11 (beklenti %1,13); çekirdek B yıllık %28,17. 3. çeyrek GSYH yıllık %3,0. Kasım İSO imalat PMI 46,8."
+      },
+      "Japonya": {
+        "charts": [],
+        "rows": [
+          {
+            "group": "Faiz"
+          },
+          {
+            "name": "BoJ politika faizi",
+            "period": "30 Eki",
+            "actual": "%1,25",
+            "cons": "%1,25",
+            "prev": "%1,25",
+            "surprise": "Sabit (8-1 oy)",
+            "tone": "flat",
+            "next": "Aralık"
+          },
+          {
+            "group": "Enflasyon"
+          },
+          {
+            "name": "Ulusal TÜFE (taze gıda hariç, yıllık)",
+            "period": "Eyl",
+            "actual": "%2,1",
+            "cons": "%2,1",
+            "prev": "%1,8",
+            "surprise": "● Uyumlu",
+            "tone": "flat",
+            "next": "Kasım sonu"
+          },
+          {
+            "name": "Tokyo TÜFE (taze gıda hariç, yıllık)",
+            "period": "Kas",
+            "actual": "%2,9",
+            "cons": "%3,0",
+            "prev": "%2,6",
+            "surprise": "▼ Hafif",
+            "tone": "flat",
+            "next": "Aralık sonu"
+          },
+          {
+            "group": "İstihdam"
+          },
+          {
+            "name": "Nakit kazançlar (yıllık)",
+            "period": "Ağu",
+            "actual": "%3,8",
+            "cons": "%3,7",
+            "prev": "%4,7",
+            "surprise": "▲ Hafif",
+            "tone": "flat",
+            "next": "Kasım başı"
+          },
+          {
+            "name": "İşsizlik oranı",
+            "period": "Eyl",
+            "actual": "%2,4",
+            "cons": "%2,5",
+            "prev": "%2,5",
+            "surprise": "▼ İyi",
+            "tone": "good",
+            "next": "Kasım sonu"
+          },
+          {
+            "group": "Dış denge"
+          },
+          {
+            "name": "Cari denge (¥ milyar)",
+            "period": "Ağu",
+            "actual": "4.062",
+            "cons": "3.194,6",
+            "prev": "2.988",
+            "surprise": "▲ İyi",
+            "tone": "good",
+            "next": "Kasım başı"
+          },
+          {
+            "group": "Tüketim"
+          },
+          {
+            "name": "Perakende satışlar (yıllık)",
+            "period": "Eyl",
+            "actual": "%2,3",
+            "cons": "%3,3",
+            "prev": "%2,9",
+            "surprise": "▼ Zayıf",
+            "tone": "bad",
+            "next": "Kasım sonu"
+          }
+        ],
+        "note": "\"—\" henüz açıklanmamış ya da konsensüs yok demek. 12 aylık grafikler sonraki çalışmalarda eklenecek."
+      },
+      "Çin": {
+        "charts": [],
+        "rows": [
+          {
+            "group": "Enflasyon"
+          },
+          {
+            "name": "TÜFE (yıllık)",
+            "period": "Eki",
+            "actual": "%0,7",
+            "cons": "%0,8",
+            "prev": "%0,9",
+            "surprise": "▼ Hafif",
+            "tone": "flat",
+            "next": "Aralık başı"
+          },
+          {
+            "name": "ÜFE (yıllık)",
+            "period": "Eyl",
+            "actual": "%5,0",
+            "cons": "%4,5",
+            "prev": "%3,8",
+            "surprise": "▲ Yüksek",
+            "tone": "bad",
+            "next": "Kasım ortası"
+          },
+          {
+            "group": "Dış ticaret"
+          },
+          {
+            "name": "İhracat (yıllık, $)",
+            "period": "Eki",
+            "actual": "%35,2",
+            "cons": "—",
+            "prev": "%36,3",
+            "surprise": "—",
+            "tone": "flat",
+            "next": "Aralık başı"
+          },
+          {
+            "name": "İthalat (yıllık, $)",
+            "period": "Eki",
+            "actual": "%41,6",
+            "cons": "—",
+            "prev": "%31,0",
+            "surprise": "—",
+            "tone": "flat",
+            "next": "Aralık başı"
+          },
+          {
+            "name": "Dış ticaret dengesi ($ milyar)",
+            "period": "Eyl",
+            "actual": "133,5",
+            "cons": "118,1",
+            "prev": "119,1",
+            "surprise": "▲ İyi",
+            "tone": "good",
+            "next": "Kasım ortası"
+          },
+          {
+            "group": "Büyüme"
+          },
+          {
+            "name": "GSYH (yıllık)",
+            "period": "3. çeyrek",
+            "actual": "—",
+            "cons": "—",
+            "prev": "%4,3",
+            "surprise": "—",
+            "tone": "flat",
+            "next": "19 Eki 05:00"
+          },
+          {
+            "name": "Sanayi üretimi (yıllık)",
+            "period": "Eyl",
+            "actual": "—",
+            "cons": "—",
+            "prev": "%5,2",
+            "surprise": "—",
+            "tone": "flat",
+            "next": "19 Eki 05:00"
+          },
+          {
+            "name": "Perakende satışlar (yıllık)",
+            "period": "Eyl",
+            "actual": "—",
+            "cons": "—",
+            "prev": "%0,4",
+            "surprise": "—",
+            "tone": "flat",
+            "next": "19 Eki 05:00"
+          }
+        ],
+        "note": "\"—\" henüz açıklanmamış ya da konsensüs yok demek. 12 aylık grafikler sonraki çalışmalarda eklenecek."
+      }
+    },
+    "upcoming": [
+      {
+        "when": "15 Ara 16:30",
+        "country": "ABD",
+        "name": "ÜFE (Kasım, aylık)",
+        "impact": "high",
+        "cons": "—",
+        "prev": "%0,3",
+        "scen": [
+          {
+            "if": "Öncekinin üstünde",
+            "then": "Fiyat baskısının boru hattında sürdüğü okunur; ocak artırımı olasılığı artar, kısa faiz ve dolar yükselir, NQ'da finansman kaygısının üstüne faiz baskısı eklenir."
+          },
+          {
+            "if": "Öncekinin altında",
+            "then": "Enflasyonun yavaşlayacağı beklentisi güçlenir; faiz ve dolar geriler, altın ve gelişen piyasalar nefes alır, teknoloji için değerleme baskısı azalır."
+          }
+        ]
+      },
+      {
+        "when": "16 Ara 16:30",
+        "country": "ABD",
+        "name": "Perakende satışlar (Kasım, aylık)",
+        "impact": "high",
+        "cons": "—",
+        "prev": "%0,2",
+        "scen": [
+          {
+            "if": "Öncekinin üstünde",
+            "then": "Talebin güçlü olduğu teyit edilir; Fed artırım yolunu korur, faiz ve dolar yukarı, tüketici hisseleri olumlu ama genel değerleme baskısı artar."
+          },
+          {
+            "if": "Öncekinin altında",
+            "then": "Büyüme kaygısı finansman kaygısıyla birleşir; faiz düşer, Fed'in ocakta durması için gerekçe güçlenir, savunmacı sektörler göreli öne çıkar."
+          }
+        ]
+      },
+      {
+        "when": "16 Ara 17:45",
+        "country": "ABD",
+        "name": "Öncü imalat ve hizmet PMI (Aralık)",
+        "impact": "mid",
+        "cons": "—",
+        "prev": "—"
+      },
+      {
+        "when": "17 Ara 16:15",
+        "country": "Euro Bölgesi",
+        "name": "ECB faiz kararı",
+        "impact": "high",
+        "cons": "—",
+        "prev": "—",
+        "scen": [
+          {
+            "if": "İndirim ya da açık gevşeme sinyali",
+            "then": "Fed ile ayrışma büyür; euro zayıflar, dolar güçlenir. Avrupa bankaları baskı görür, ihracatçılar destek bulur; güçlü dolar gelişen piyasalara baskıyı artırır."
+          },
+          {
+            "if": "Bekle ve gör",
+            "then": "Euro dengede kalır; dolar endeksi Fed ve ABD verileriyle yönlenir, Avrupa hisseleri için nötr."
+          }
+        ]
+      },
+      {
+        "when": "17 Ara 15:00",
+        "country": "İngiltere",
+        "name": "İngiltere Merkez Bankası faiz kararı",
+        "impact": "mid",
+        "cons": "—",
+        "prev": "—"
+      },
+      {
+        "when": "17 Ara",
+        "country": "Türkiye",
+        "name": "TCMB PPK toplantı özeti",
+        "impact": "mid",
+        "cons": "—",
+        "prev": "—"
+      },
+      {
+        "when": "18 Ara",
+        "country": "Türkiye",
+        "name": "TCMB 2027 Para Politikası Metni",
+        "impact": "mid",
+        "cons": "—",
+        "prev": "—"
+      },
+      {
+        "when": "18 Ara",
+        "country": "Japonya",
+        "name": "Japonya Merkez Bankası faiz kararı",
+        "impact": "high",
+        "cons": "—",
+        "prev": "—",
+        "scen": [
+          {
+            "if": "Artırım",
+            "then": "Yen güçlenir; yenle borçlanıp başka varlıklara yatırım yapan pozisyonların çözülmesi, zaten kırılgan olan teknoloji ve kripto satışını derinleştirebilir."
+          },
+          {
+            "if": "Artırım yok",
+            "then": "Yen zayıf kalır; küresel likidite için kısa vadede rahatlatıcı, ama dolar gücü sürer."
+          }
+        ]
+      },
+      {
+        "when": "21 Ara 10:00",
+        "country": "Türkiye",
+        "name": "Tüketici güveni (Aralık)",
+        "impact": "mid",
+        "cons": "—",
+        "prev": "86,8"
+      },
+      {
+        "when": "23 Ara 16:30",
+        "country": "ABD",
+        "name": "Çekirdek PCE (Kasım, aylık)",
+        "impact": "high",
+        "cons": "—",
+        "prev": "%0,3",
+        "scen": [
+          {
+            "if": "Öncekinin üstünde",
+            "then": "Fed'in asıl göstergesi enflasyonun yapışkan olduğunu teyit eder; ocak artırımı fiyatlanır, faiz ve dolar yükselir, NQ baskı görür."
+          },
+          {
+            "if": "Öncekinin altında",
+            "then": "TÜFE'deki aylık yavaşlama teyit edilir; artırım beklentisi azalır, faiz düşer, teknoloji ve altın destek bulur."
+          }
+        ]
+      }
+    ],
+    "analysis": {
+      "headline": "Veriler sakin, fiyatlar hareketli: bu hafta enflasyon görünümünü değiştiren veri değil petrol oldu",
+      "chain": [
+        "Barış olasılığı petrolü düşürdü",
+        "Enflasyon beklentisi geriledi",
+        "Faiz iki haftanın dibine indi",
+        "Fed sert tonunu korudu"
+      ],
+      "paragraphs": [
+        "Son yedi günün verileri tabloyu değiştirmedi: talep güçlü, işgücü soğuyor, çekirdek enflasyon hedefin belirgin üzerinde ama hızlanmıyor. Cuma yeni bir ABD verisi gelmedi; haftanın makro haberi bir veri değil bir fiyattı. Petrolün ağustostan beri en düşük seviyeye inmesi, son aylarda enflasyonu yukarı iten en önemli dış etkenin geri çekildiğini gösteriyor.",
+        "Fed açısından bu iki yönlü bir bilgi. Kasım enflasyonunda manşeti zaten benzin aşağı çekmişti; petrol düşüşü kalıcı olursa önümüzdeki aylarda manşet daha da geriler ve enflasyon beklentileri soğur. Ama Fed üyeleri cuma çekirdek enflasyona baktıklarını açıkça gösterdi: Waller ocak artırımını destekledi. Yani petrol Fed'in elini doğrudan değil, beklentiler ve faiz üzerinden dolaylı olarak gevşetebilir; bunun için birkaç ay veri gerekir.",
+        "Diğer bölgeler için petrol düşüşü daha doğrudan bir rahatlama. Euro Bölgesi enerji ithalatçısı ve enflasyonunun önemli kısmı enerjiden geliyor; ECB'nin perşembe gevşemeye yakın bir mesaj vermesi kolaylaşır, bu da Fed ile ayrışmayı ve dolar gücünü sürdürür. Türkiye'de TCMB'nin vurguladığı enerji riski azaldı; aralık anketinde yıl sonu enflasyon beklentisi hafifçe geriledi. Japonya'da Merkez Bankası artırıma hazırlanıyor; petrol düşüşü bu kararı değiştirmez.",
+        "Bu tabloyu bu hafta üç veri değiştirebilir. Salı üretici fiyatları petrol düşüşünün boru hattına ne kadar girdiğini, çarşamba perakende satışlar tüketicinin gücünü, öncü PMI'lar aralık faaliyetini gösterecek. Talep yavaşlar ve fiyatlar gerilerse Fed'in ocakta durması için gerekçe oluşur; talep güçlü kalırsa petrol düşüşü Fed'in yolunu değiştirmeye yetmez."
+      ],
+      "effects": [
+        {
+          "asset": "Fed",
+          "dir": "up",
+          "why": "Üyeler ocak artırımını savunuyor; petrol düşüşü henüz çekirdek enflasyona yansımadı."
+        },
+        {
+          "asset": "ABD 10Y faiz",
+          "dir": "down",
+          "why": "Petrol düşüşü enflasyon beklentisini aşağı çekti; faiz iki haftanın dibinde."
+        },
+        {
+          "asset": "Dolar",
+          "dir": "flat",
+          "why": "Fed'in sert tonu destekliyor, ama ivme kayboldu.",
+          "hinge": "Perşembe ECB ve cuma Japonya kararları: ECB gevşer, Japonya beklemede kalırsa dolar yeniden güçlenir."
+        },
+        {
+          "asset": "NQ / ABD hisseleri",
+          "dir": "flat",
+          "why": "Faiz desteğe döndü, ama yapay zekâ finansmanı sorusu duruyor.",
+          "hinge": "Oracle ve Micron bilançoları: finansman planı netleşirse yön yukarı, borç ihtiyacı büyürse aşağı."
+        },
+        {
+          "asset": "Altın",
+          "dir": "flat",
+          "why": "Faiz düşüşü destek, güçlü dolar ve Fed artırımları baskı.",
+          "hinge": "Salı ÜFE: düşük gelirse faiz ve dolar geriler, altın toparlanır."
+        },
+        {
+          "asset": "Türkiye",
+          "dir": "up",
+          "why": "Petrol düşüşü cari açık ve enflasyon görünümünü rahatlatıyor."
+        }
+      ]
+    },
+    "regime": {
+      "note": "Büyüme ve enflasyonun yönü son 3 ayın verilerine göre. Bugün yön değişmedi. Cuma yeni veri gelmedi; petrolün sert düşüşü Euro Bölgesi ve Türkiye için enflasyon görünümünü önümüzdeki aylarda rahatlatabilir, ama son üç ayın yönünü henüz değiştirmiyor. ABD'de Fed üyeleri çekirdek enflasyonun yüksek kaldığını vurguladı.",
+      "items": [
+        {
+          "country": "ABD",
+          "growth": "up",
+          "inflation": "up",
+          "note": "3. çeyrek büyümesi %4,3'e revize edildi; Kasım ISM imalat 55,4 ve hizmet 55,8 ile güçlü. İşgücü soğuyor: Kasım tarım dışı istihdam −6 bin, ücret artışı yıllık %3,0. Kasım çekirdek TÜFE yıllık %2,9'a çıktı (önceki %2,6), aylık %0,2; çekirdek PCE %3,3. Yapay zekâ altyapısında finansman sıkıntısı yatırım harcaması için yeni risk."
+        },
+        {
+          "country": "Euro Bölgesi",
+          "growth": "down",
+          "inflation": "up",
+          "note": "Kasım öncü bileşik PMI yerinde saydı; Almanya imalatı güçlü, Fransa zayıf. Kasım enflasyonu %3,7'ye geriledi (önceki %4,0), çekirdek %2,4; düşüşü enerji taşıdı ama seviye hâlâ hedefin belirgin üzerinde. Hürmüz kaynaklı petrol sıçraması iyileşmeyi tehdit ediyor."
+        },
+        {
+          "country": "Türkiye",
+          "growth": "down",
+          "inflation": "down",
+          "note": "3. çeyrekte büyüme yıllık %3,0 ile beklentiyi aştı, ama yatırımlar geriledi ve Kasım İSO imalat PMI 46,8 ile nisandan beri en düşük. Kasım TÜFE aylık %1,11 ile belirgin yavaşladı; yıllık oran %30,08'e çıksa da üç aylık eğilim aşağı. TCMB 26 Kasım'da örtülü sıkılaştırdı, 10 Aralık'ta faizi %36'da sabit tuttu; sıkı duruş büyümeyi frenleyecek. Aralık anketinde yıl sonu enflasyon beklentisi %29,93'e geriledi, 2027 büyüme beklentisi %3,8'e indi (haber aktarımı)."
+        },
+        {
+          "country": "Japonya",
+          "growth": "down",
+          "inflation": "up",
+          "note": "3. çeyrekte büyüme durdu (yıllıklandırılmış −%0,1), tüketim zayıf; nominal ücretler 1997'den beri en hızlı artıyor. Tokyo Kasım çekirdek TÜFE %2,9 ile 16 ayın zirvesinde (beklenti %3,0); artışı enerji sübvansiyonlarının bitişi taşıyor. BoJ'un Aralık artırımı masada."
+        },
+        {
+          "country": "Çin",
+          "growth": "down",
+          "inflation": "down",
+          "note": "Kasım resmi imalat PMI 49,4 ile iki aydır daralmada; yeni ihracat siparişleri geriledi, girdi ve çıkış fiyat göstergeleri sert düştü. Ekimde sanayi, perakende ve yatırım beklentinin altındaydı; TÜFE %0,7. Yüksek teknoloji imalatı (50,9) tek parlak nokta."
+        }
+      ]
+    }
+  },
+  "sources": "Bigdata.com kredisi tükendiği için bugün de kullanılamadı; haberler, sebepler ve görüşler web aramasıyla tamamlandı. Borsa MCP (yfinance): ABD endeksleri (S&P 500, Nasdaq 100, Dow, Russell 2000, VIX, SOX), S&P sektör ETF'leri, Nvidia, Broadcom, Micron, AMD, Oracle, Microsoft, United, Coinbase, Strategy, Hazine getirileri (^TNX, ^FVX, ^TYX, ^IRX; 11 Aralık), Avrupa endeksleri (11 Aralık kapanışı), Asya endeksleri (14 Aralık ≈07:00 TSİ), Brent, WTI, altın, gümüş, bakır vadelileri, dolar endeksi, EUR/USD, USD/JPY, NQ ve ES vadelileri, TUR ETF; BIST 100, BIST 30 ve sektör endeksleri, büyük BIST hisseleri (11 Aralık), USD/TRY, EUR/TRY, gram altın; ekonomik takvim; kripto fiyatları. Kripto sektör verisi CoinGecko (GitHub Actions, 13 Aralık). Haberler web aramasıyla: CNBC, Portfolio Terminal, CEO Economy, Fidelity aktarımı, The Company Chronicle, 456x Research, TipRanks (ABD piyasası); Business Standard/Reuters, FXStreet, Kotak Neo (petrol); insiderfinance, Stocktwits (faiz ve dolar); NPR, Yahoo (bütçe); KuCoin, Yahoo Finance, TheStreet (Fed); Kaohoon, The Edge (Asya); Longbridge, mlq.ai (Avrupa); The Block, Motley Fool, KuCoin (kripto ve ETF); Dünya, BS Finans, Paratic, Yeni Ankara (Türkiye); Pomegra, Yahoo Finance (Oracle önizleme); Kiplinger, Investrade (takvim); TokenPost, Benzinga, investingLive, Bloomberg (görüşler). Web sayfalarına ağ kısıtı nedeniyle doğrudan erişilemedi; aktarımlar arama özetlerinden.",
+  "nq": {
+    "bias": "notr",
+    "paragraphs": [
+      "Makro rüzgâr 'engel'den 'nötr'e döndü. Perşembe NQ'yu vuran üç baskıdan ikisi hafifledi: faiz petrolle birlikte iki haftanın dibine indi ve yeniden değerlemeye destek oluyor; dolar ivmesini kaybetti. Çipler toparlanarak Nasdaq 100'ü diğer endekslerden ayırdı. Ama üçüncü ve en önemli baskı duruyor: yapay zekâ harcamasının finansmanı sorusu cevaplanmadı. Fed de artırım yolunu cuma bir kez daha savundu.",
+      "Denge bu akşam Oracle'da kırılabilir. Güçlü sipariş dönüşümü ve net bir finansman planı, perşembe satışını 'tek zayıf halka' hikâyesine indirir ve rüzgârı desteğe çevirir. Tersine, beklenenden büyük borç ihtiyacı ya da OpenAI kaynaklı siparişlere dair soru işaretleri satışı yeniden başlatır; bu durumda Nasdaq 100'ün en büyük ağırlıkları, yani bu harcamanın satıcıları, yeniden baskı görür. Korku endeksi geriledi ama hâlâ yüksek; bilanço gecesi oynaklık büyük olabilir. Vadeli bu sabah hafif artıda."
+    ],
+    "tailwinds": [
+      {
+        "title": "Faiz geriledi",
+        "note": "10Y iki haftanın dibinde; petrol enflasyon beklentisini düşürdü."
+      },
+      {
+        "title": "Çip toparlanması",
+        "note": "SOX perşembe kaybının neredeyse tamamını geri aldı."
+      },
+      {
+        "title": "Hükümet kapanmadı",
+        "note": "Geçici bütçe imzalandı; mart ortasına kadar bu risk yok."
+      },
+      {
+        "title": "Asya ve vadeliler artıda",
+        "note": "Pazartesi sabahı risk iştahı toparlanıyor."
+      }
+    ],
+    "headwinds": [
+      {
+        "title": "Yapay zekâ finansmanı",
+        "note": "Oracle bilançosu bu soruyu doğrudan test ediyor."
+      },
+      {
+        "title": "Fed artırım yolunda",
+        "note": "Waller ocak artırımını destekledi; Cook ve Goolsbee sert."
+      },
+      {
+        "title": "Nvidia'da manşet riski",
+        "note": "Finansal raporlamaya dair soruşturmalar sürüyor."
+      },
+      {
+        "title": "Dar toparlanma",
+        "note": "Alım çiplerle sınırlı; Dow ve küçük şirketler düştü."
+      }
+    ],
+    "vol_times": [
+      {
+        "time": "14 Ara 17:30",
+        "title": "ABD açılışı",
+        "note": "Çip toparlanması sürüyor mu",
+        "impact": "high"
+      },
+      {
+        "time": "15 Ara ≈00:05",
+        "title": "Oracle bilançosu",
+        "note": "Yapay zekâ borcunun sınavı; saat teyitsiz",
+        "impact": "high"
+      },
+      {
+        "time": "15 Ara 16:30",
+        "title": "ABD ÜFE (Kasım)",
+        "note": "Fiyat baskısı boru hattında mı",
+        "impact": "mid"
+      },
+      {
+        "time": "16 Ara 16:30",
+        "title": "ABD perakende satışlar · öncü PMI",
+        "note": "Tüketici talebi ve aralık faaliyeti",
+        "impact": "mid"
+      },
+      {
+        "time": "17 Ara kapanış sonrası",
+        "title": "Micron bilançosu",
+        "note": "Bellek talebi ve sipariş görünümü",
+        "impact": "high"
+      },
+      {
+        "time": "17-18 Ara",
+        "title": "ECB, İngiltere ve Japonya merkez bankaları",
+        "note": "Dolar ve küresel faiz",
+        "impact": "mid"
+      }
+    ],
+    "watch": "Bugün izlenecek tek şey: Oracle'ın harcama planı ile finansman planının birbirini tutup tutmadığı; NQ'nun perşembe satışını tek şirket hikâyesi mi, model sorunu mu sayacağı buna bağlı.",
+    "earnings": [
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "date": "2027-01-27",
+        "time": "after"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "date": "2027-01-27",
+        "time": "after"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "date": "2027-01-27",
+        "time": "after"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "date": "2027-01-28",
+        "time": "after"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "date": "2027-02-02",
+        "time": "after"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "date": "2027-02-04",
+        "time": "after"
+      }
+    ]
+  },
+  "sunum": {
+    "kapak": {
+      "hook": "Petrol neden barış gelmeden çöktü?",
+      "cues": [
+        "Barış olasılığı fiyatlandı",
+        "Çipler perşembe kaybını aldı",
+        "Bu akşam Oracle sınavı"
+      ],
+      "takeaway": "Barışın olasılığı, finansmanın sorusu."
+    },
+    "rakamlar": {
+      "hook": "Hangi rakam günün hikâyesini anlatıyor?",
+      "cues": [
+        "Nasdaq 100 ayrıştı",
+        "Petrol sert düştü",
+        "Faiz iki haftanın dibi",
+        "Hafta yine kayıpla bitti"
+      ],
+      "pitfall": "Cuma yükselişini toparlanma diye anlatma; haftalık kayıp büyük.",
+      "takeaway": "Günlük artı, haftalık eksi."
+    },
+    "dun": {
+      "hook": "Perşembe okumamız tuttu mu?",
+      "cues": [
+        "Satış ikinci gün sürmedi",
+        "Bankalar dirençli kaldı",
+        "Petrolü öngörmedik"
+      ],
+      "takeaway": "Yön doğru, sürprizi petrol yaptı."
+    },
+    "abd": {
+      "hook": "Çipler toparlandı; piyasa neden hâlâ temkinli?",
+      "cues": [
+        "Alım sadece çiplerde",
+        "Dow üçüncü gün düştü",
+        "Enerji en kötü sektör",
+        "Karar Oracle'a kaldı"
+      ],
+      "analogy": "Yangın söndü ama sigortacı henüz raporunu vermedi.",
+      "pitfall": "Yapay zekâ korkusu bitti deme; soru cevaplanmadı.",
+      "takeaway": "Seçici alım, düşük inanç."
+    },
+    "avrupa": {
+      "hook": "Asya bu sabah neden tersine döndü?",
+      "cues": [
+        "Avrupa ikinci gün düştü",
+        "Enerji devleri baskıda",
+        "Japonya ve Kore öncü",
+        "Çin yine ayrışık"
+      ],
+      "takeaway": "Yoğunlaşma iki yöne de çalışır."
+    },
+    "para": {
+      "hook": "Fed sertken faiz neden düştü?",
+      "cues": [
+        "Barış olasılığı arttı",
+        "Petrol primi eridi",
+        "Enflasyon beklentisi geriledi",
+        "Fed tonu değişmedi"
+      ],
+      "pitfall": "Fed yumuşadı deme; faizi petrol düşürdü.",
+      "takeaway": "Tahvil Fed'e değil petrole baktı."
+    },
+    "etki": {
+      "hook": "Aynı haber kimi kazandırdı, kimi kaybettirdi?",
+      "cues": [
+        "Enerji üreticileri düştü",
+        "Havayolları uçtu",
+        "Tüpraş ile THY ayrıştı",
+        "Çipler toparlandı"
+      ],
+      "analogy": "Benzin ucuzlayınca taksici sevinir, benzinci üzülür.",
+      "takeaway": "Emtiayı gider olarak taşıyan kazandı."
+    },
+    "nq": {
+      "hook": "NQ için rüzgâr neden nötre döndü?",
+      "cues": [
+        "Faiz yeniden destek",
+        "Dolar ivme kaybetti",
+        "Finansman sorusu duruyor"
+      ],
+      "pitfall": "Seviye ya da yön tavsiyesi verme; makro rüzgârı anlat.",
+      "takeaway": "Engelden nötre; karar Oracle'da."
+    },
+    "takvim": {
+      "hook": "Bu hafta hangi gün belirleyici?",
+      "cues": [
+        "Bu gece Oracle",
+        "Salı ÜFE, çarşamba perakende",
+        "Perşembe Micron ve ECB",
+        "Cuma Japonya ve TCMB metni"
+      ],
+      "takeaway": "Önce bilanço, sonra merkez bankaları."
+    },
+    "turkiye": {
+      "hook": "Borsa düşerken THY neden uçtu?",
+      "cues": [
+        "Petrol düştü",
+        "Havayolu yukarı, rafineri aşağı",
+        "Bankalar dirençli",
+        "Enerji riski azaldı"
+      ],
+      "pitfall": "TCMB indirim yapacak deme; metin hâlâ temkinli.",
+      "takeaway": "Türkiye için petrol, hisseden büyük haber."
+    },
+    "kripto": {
+      "hook": "ETF girişi döndü; neden heyecan yok?",
+      "cues": [
+        "Haftalık giriş, cuma çıkış",
+        "Hafta sonu ince likidite",
+        "Aşırı korku sürüyor"
+      ],
+      "analogy": "Pazar günü boş yolda hız yapmak trafiği göstermez.",
+      "takeaway": "Hafta sonunu pazartesi teyit eder."
+    },
+    "okuma": {
+      "hook": "Bugün ne olması en olası?",
+      "cues": [
+        "Olası: temkinli bekleyiş",
+        "Risk: Oracle'dan borç sürprizi",
+        "Sinyal: harcama ve finansman uyumu"
+      ],
+      "pitfall": "Al ya da sat önerisi verme; senaryoları anlat.",
+      "takeaway": "Talep var; kimin parasıyla?"
+    },
+    "gorusler": {
+      "hook": "Satış aşırı mı, yeni mi başlıyor?",
+      "cues": [
+        "Boğalar: değerleme ucuzladı",
+        "Ayılar: müşterinin parası soru",
+        "Hakem: Oracle ve Micron"
+      ],
+      "pitfall": "Görüşlerin bir kısmı kasım tarihli; tarihine dikkat çek.",
+      "takeaway": "Sipariş defteri, ödeme gücü kadar değerlidir."
+    },
+    "ders": {
+      "hook": "Savaş bitmeden petrol neden düşer?",
+      "cues": [
+        "Jeopolitik risk primi nedir",
+        "Olasılık değişince prim erir",
+        "Savaş öncesi fiyatla kıyasla"
+      ],
+      "analogy": "Fırtına uyarısı kalkınca şemsiye ucuzlar, yağmur beklenmeden.",
+      "takeaway": "Arz mı değişti, olasılık mı?"
+    },
+    "kapanis": {
+      "hook": "Bugünü tek cümleyle nasıl özetleriz?",
+      "cues": [
+        "Petrol primi eridi",
+        "Çipler nefes aldı",
+        "Sınav bu gece"
+      ],
+      "takeaway": "Faiz desteğe döndü, finansman sorusu duruyor."
+    }
+  }
+}
