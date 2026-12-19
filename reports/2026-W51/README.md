@@ -6,46 +6,46 @@ _Otomatik üretildi: 2026-12-18 kapanış verisiyle. Kaynak kod: [`analytics/`](
 - Nasdaq 100 düşüş trendinde (200 günlük ortalamanın altında) ve oynaklık uzun dönem normaline göre yüksek. Düşüş trendinde oynaklığın yüksek olması, satışın panik tarafına geçtiğini gösterebilir.
 - Son bir ayda en güçlü sektör Teknoloji, en zayıfı Ulaştırma. Para büyüme ve döngüsel tarafa kayıyor.
 - 10Y faiz ↔ Nasdaq 100 ilişkisi bir yıl öncesine göre belirgin güçlendi. İki varlık artık daha çok birlikte hareket ediyor; birini diğerine karşı çeşitlendirme aracı olarak kullanmak eskisi kadar işe yaramaz.
-- Bilanço açıklamalarından sonraki iki günde hisseler, sıradan iki günlük dönemlere göre yaklaşık 2,8 kat fazla oynuyor (960 bilanço). İlk tepkinin yönü sonraki iki ayı açıklamıyor (p=0,88): büyük şirketlerde bilanço haberi hızla fiyatlanıyor, sürüklenme görülmüyor.
+- Bilanço açıklamalarından sonraki iki günde hisseler, sıradan iki günlük dönemlere göre yaklaşık 2,8 kat fazla oynuyor (960 bilanço). İlk tepkinin yönü sonraki iki ayı açıklamıyor (p=0,87): büyük şirketlerde bilanço haberi hızla fiyatlanıyor, sürüklenme görülmüyor.
 - Yöneticilerin piyasadan alım yaptığı 18 olayda (18 şirket) hisse sonraki iki ayda piyasaya göre ortalama 10,1 puan fazla getiri sağladı; ancak örnek küçük ve fark istatistiksel olarak anlamlı değil, tek başına sinyal sayılmamalı.
-- Nasdaq 100 hisselerinin yaklaşık yüzde 51 kadarı 200 günlük ortalamasının üstünde. Katılım orta düzeyde.
+- Nasdaq 100 hisselerinin yaklaşık yüzde 56 kadarı 200 günlük ortalamasının üstünde. Katılım orta düzeyde.
 - Kümeleme modeline göre piyasa 23 işlem günüdür 'Stres' rejiminde. Geçmişte bu rejimdeki günlerin ardından gelen 20 işlem gününde Nasdaq 100 ortalama yüzde 4,6 değişti ve dönemlerin yüzde 73 kadarında yükseldi. Bu bir tahmin değil, benzer dönemlerin geçmiş davranışı.
 - Bir sonraki işlem günü için beklenen Nasdaq 100 aralığı (en yüksek ile en düşük arası) yaklaşık %1,81, yani 503 puan civarı; geçmiş isabete göre 10 günün 8'inde 273 ile 739 puan arasında kalır. Model, görmediği son dönemde basit kurallardan (dünün aralığı, son ayın ortalaması) yaklaşık yüzde 6 daha isabetli.
 - Takvim etkileri 2000 yılından bu yana 20 ayrı iddiayla test edildi: düzeltmesiz bakılınca 2 tanesi anlamlı görünüyor, çoklu test düzeltmesinden sonra 0 tanesi kalıyor. Yaygın takvim efsanelerinin hiçbiri bu veride doğrulanmıyor; çoğu, şans eseri anlamlı görünen sonuçlardan ibaret.
-- Son iki haftada getirisi ya da hacmi kendi normalinin çok dışına çıkan varlıklar: ADBE, CHTR, CMCSA, DDOG, FER, HONA. Bu günlerin arkasında genellikle bilanço, haber ya da endeks değişikliği olur.
+- Son iki haftada getirisi ya da hacmi kendi normalinin çok dışına çıkan varlıklar: AAPL, ADBE, ADP, ADSK, AMGN, AVGO. Bu günlerin arkasında genellikle bilanço, haber ya da endeks değişikliği olur.
 
 ## Sektörler
 ![Sektörler](sektorler.png)
 
 | Sektör | 1 hafta % | 1 ay % | 3 ay % | Öncü | Geride kalan |
 |---|---|---|---|---|---|
-| Teknoloji | 2,4 | 5,1 | 0,1 | PANW | MSTR |
-| İletişim | −1,8 | 4,4 | 0,4 | CHTR | TTWO |
-| Yarı iletken | 9,9 | 2,5 | −16,9 | MU | NVDA |
-| Sanayi | −1,0 | 1,8 | 1,2 | AXON | LULU |
-| Sağlık | −1,2 | 0,9 | 14,3 | BIIB | GEHC |
-| Havacılık ve uzay | −2,9 | −0,7 | 7,4 | HON | HON |
-| Tüketici hizmetleri | −3,4 | −0,8 | −1,4 | DASH | PYPL |
-| Otomotiv | 2,1 | −1,3 | −4,8 | PCAR | TSLA |
-| Perakende | 0,2 | −1,3 | 4,7 | PDD | ROST |
-| Seyahat ve eğlence | −4,4 | −2,7 | 4,7 | ABNB | MAR |
-| Enerji ve kamu hizmeti | 4,1 | −2,8 | 1,3 | CEG | EXC |
-| Gıda ve içecek | −0,7 | −4,0 | 5,8 | CCEP | KDP |
-| Ulaştırma | −1,6 | −5,9 | −0,7 | ODFL | CSX |
+| Teknoloji | 5,1 | 8,1 | 3,0 | FTNT | MSTR |
+| İletişim | 1,2 | 7,8 | 3,9 | CHTR | TTWO |
+| Sanayi | 0,7 | 3,8 | 2,8 | AXON | LULU |
+| Yarı iletken | 10,6 | 3,0 | −16,4 | MU | LRCX |
+| Havacılık ve uzay | −0,1 | 2,2 | 10,5 | HON | HON |
+| Otomotiv | 5,6 | 2,0 | −1,5 | TSLA | PCAR |
+| Sağlık | −0,7 | 1,4 | 14,8 | BIIB | GILD |
+| Tüketici hizmetleri | −2,4 | 0,2 | −0,3 | DASH | PYPL |
+| Perakende | 1,3 | −0,2 | 5,8 | PDD | ROST |
+| Seyahat ve eğlence | −2,6 | −0,9 | 6,5 | ABNB | MAR |
+| Enerji ve kamu hizmeti | 5,2 | −1,7 | 2,4 | CEG | EXC |
+| Gıda ve içecek | 0,2 | −3,2 | 6,6 | PEP | KHC |
+| Ulaştırma | −0,3 | −4,7 | 0,7 | ODFL | CSX |
 
 ## Haftanın en çok yükselen ve düşen hisseleri
 | Kod | Şirket | 1 hafta % | 1 ay % |
 |---|---|---|---|
-| ARM | ARM | 22,7 | 5,4 |
-| DDOG | Datadog | 21,7 | 20,4 |
-| AMD | Advanced Micro Devices | 20,7 | −4,3 |
-| CEG | Constellation Energy | 18,6 | 2,0 |
-| MU | Micron Technology | 13,6 | 21,9 |
-| TTWO | Take Two Interactive Software | −11,4 | −5,1 |
-| CSGP | Costar Group | −6,6 | 1,7 |
-| GILD | Gilead Sciences | −6,5 | −8,1 |
-| PDD | PDD | −5,7 | 11,4 |
-| CTSH | Cognizant Technology Solutions | −5,3 | 0,3 |
+| ARM | ARM | 24,4 | 6,8 |
+| DDOG | Datadog | 22,8 | 21,5 |
+| AMD | Advanced Micro Devices | 22,0 | −3,3 |
+| CEG | Constellation Energy | 21,1 | 4,2 |
+| PLTR | Palantir Technologies | 13,6 | 30,4 |
+| TTWO | Take Two Interactive Software | −9,5 | −3,0 |
+| CSGP | Costar Group | −6,5 | 1,9 |
+| AZN | Astrazeneca | −6,2 | −3,1 |
+| GILD | Gilead Sciences | −5,3 | −6,9 |
+| LULU | lululemon athletica | −5,2 | −18,2 |
 
 ## Varlıklar arası ilişki
 ![Korelasyon](korelasyon.png)
@@ -80,11 +80,11 @@ Getirisi ya da hacmi, önceki 63 günün ortalamasından en az 3 standart sapma 
 
 | Kod | Endekse katkı (puan) | Getiri % | Ağırlık % |
 |---|---|---|---|
-| AVGO | 0,32 | 7,3 | 4,3 |
-| PANW | 0,20 | 25,4 | 0,8 |
-| COST | 0,17 | 16,9 | 1,0 |
-| CSCO | 0,15 | 12,8 | 1,1 |
-| AMGN | 0,11 | 20,7 | 0,5 |
+| AVGO | 0,35 | 7,8 | 4,4 |
+| PANW | 0,24 | 31,1 | 0,8 |
+| CSCO | 0,20 | 18,0 | 1,1 |
+| COST | 0,19 | 19,3 | 1,0 |
+| TSLA | 0,18 | 4,8 | 3,8 |
 
 ## Piyasa rejimi (kümeleme)
 ![Rejimler](rejim.png)
@@ -124,14 +124,14 @@ Sınama: 2025-07-01 – 2026-12-17, ileriye doğru yürüyen pencere (aylık yen
 | İlk tepki grubu | Olay | Sonraki 2 ay ort. anormal getiri % | t | p |
 |---|---|---|---|---|
 | olumsuz | 320 | 0,34 | 0,33 | 0,745 |
-| nötr | 320 | −0,91 | −1,33 | 0,183 |
-| olumlu | 320 | 0,55 | 0,60 | 0,551 |
+| nötr | 320 | −0,90 | −1,31 | 0,190 |
+| olumlu | 320 | 0,56 | 0,61 | 0,540 |
 
-Olumlu ve olumsuz grup farkı: 0,20 puan (Welch t-testi p=0,883). Tepki ile sonraki getiri arasındaki sıra korelasyonu: 0,036 (p=0,264).
+Olumlu ve olumsuz grup farkı: 0,22 puan (Welch t-testi p=0,875). Tepki ile sonraki getiri arasındaki sıra korelasyonu: 0,037 (p=0,256).
 
 ## Veri kalitesi
-- Otomatik kontroller: 3/8 geçti.
-- Fiyat kaynakları uyuşuyor: 41 sorun (AAPL, NVDA, MSFT, AMZN, TSLA, MU)
+- Otomatik kontroller: 4/8 geçti.
+- Fiyat kaynakları uyuşuyor: geçti
 - Fiyatlar güncel: geçti
 - Günlük %50 üstü hareket yok: geçti
 - Finansallar güncel: geçti
