@@ -1169,6 +1169,28 @@
         "manset-riski",
         "sektor-rotasyonu"
       ]
+    },
+    "endekse-dahil-edilme": {
+      "name": "Endekse dahil edilme etkisi",
+      "cat": "Piyasa psikolojisi",
+      "learned": "2026-12-21",
+      "def": "Bir hisse büyük bir endekse alındığında, o endeksi birebir izleyen fonların hisseyi fiyat ve değerlemeye bakmadan almak zorunda kalması ve bu zorunlu talebin fiyatı yukarı itmesi. Alım genellikle girişten önceki son işlem gününün kapanışında yapılır; zorunlu talep bitince fiyatı taşıyan mekanik etki de biter.",
+      "analogy": "Düğün davetiyesiyle salona dolan misafir, düğün bitince evine döner; salonun kalabalığı düğünden, mekândan değil.",
+      "chain": [
+        "Hisse endekse alınır",
+        "Endeks fonları almak zorunda",
+        "Alım kapanışta yoğunlaşır",
+        "Diğer üyeler orantılı satılır",
+        "Zorunlu talep biter"
+      ],
+      "quote": "21 Aralık 2026'da Anthropic hızlı giriş kuralıyla Nasdaq 100'e katıldı; endeks fonlarının alımının 12 milyar doları aştığı tahmin edildi, hisse girişten önceki cuma +%12,8 ile rekor kapattı ve işlem hacmi önceki günlerin yaklaşık dört katına çıktı.",
+      "rule": "Endekse girişle gelen alım zorunlu ve tek seferliktir: giriş günü fiyatın şirketten değil fonlardan geldiğini hatırla, girişten sonraki hacme ve kilit açılımı satışlarına bak.",
+      "related": [
+        "yogunlasma",
+        "hisse-arzi-baskisi",
+        "piyasa-genisligi",
+        "sistematik-fonlar"
+      ]
     }
   }
 }
