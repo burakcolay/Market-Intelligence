@@ -2,6 +2,7 @@
 
 Her cumartesi GitHub Actions tarafından otomatik üretilir.
 
+- [2026-W52](2026-W52/README.md)
 - [2026-W51](2026-W51/README.md)
 - [2026-W50](2026-W50/README.md)
 - [2026-W49](2026-W49/README.md)
